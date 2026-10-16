@@ -1,0 +1,23 @@
+{
+  ".DS_Store": "6adf58c661f03acb96ecc1120ba5c756b280f9fbf841d28ce73b286377857de1",
+  "FireFLY-castellated-panel-3x3-BOM.csv": "e751937799e0d719de73eacf029ae5526e1447fd4fc5fb58d3c911d49ea1c22a",
+  "FireFLY-castellated-panel-3x3-CPL.csv": "94866a4d66410091459dbdc292248ef28dcd005484493bd0b4a9bc4dde559832",
+  "FireFLY-castellated-panel-3x3-Gerbers.zip": "5a1b0dff8caa2ae9be65b287cc023c69b7455eb088439b40bec29a7a56e6c8bf",
+  "FireFLY-castellated-panel-3x3-assembly.zip": "d08052278f0f93202de394a649fa1f52ffd4a81f6b082d2cfafd742d2322621e",
+  "FireFLY-castellated-panel-3x3.kicad_dru": "bbef6e119424cbf626d6fec0697069e203a9bde1d54f30517b179a0375f28b6b",
+  "FireFLY-castellated-panel-3x3.kicad_pcb": "be083936498805e1f3ce77f002c63fbf2b9939e3013b78a1876285021c3a187d",
+  "FireFLY-castellated-panel-3x3.kicad_pro": "ac6b3861161f362b7b3aa9a52db9e7c819aa6d0b6a43fd5033f1743d991b1eea",
+  "README.txt": "fed7e8aa6b4dd801b1e1621c3de3be6216a6beea4c1b679f1cc9dd848d328860",
+  "fp-lib-table": "8ec4d645b76716d8c51a611de9d2f4984aca95402d6990b5350aae754de5e195",
+  "gerbers/FireFLY-castellated-panel-3x3-B_Cu.gbl": "60d8b749317cf33a4fe3376fe6a0d98b04f506f987c3a70176080a6011e275f7",
+  "gerbers/FireFLY-castellated-panel-3x3-B_Mask.gbs": "92c23756bb8ac51c6fda9a43b6d9e94d749757184490c9019475f9848990a301",
+  "gerbers/FireFLY-castellated-panel-3x3-B_Silkscreen.gbo": "2497704b462d0d940cfca077d12535d12eea0fb15f3d0e60210eb68c4257168a",
+  "gerbers/FireFLY-castellated-panel-3x3-Edge_Cuts.gm1": "8ecdad509d200ae06714c32f9d73c5706b801e5ee4948224fb857704b100c485",
+  "gerbers/FireFLY-castellated-panel-3x3-F_Cu.gtl": "4ab27457c52fb0a047cdb254c7d9512ba09817d2a8ec6dd669b1a36a2c3655e6",
+  "gerbers/FireFLY-castellated-panel-3x3-F_Mask.gts": "5ac85e2400203f0b883e6722dc84068737b759debbdf22782051b926bd860f91",
+  "gerbers/FireFLY-castellated-panel-3x3-F_Paste.gtp": "4e568b69cbc53104874d2af92e2bdaa9728dba3b4996b86240a1d7e999232002",
+  "gerbers/FireFLY-castellated-panel-3x3-F_Silkscreen.gto": "d238d16a8ac1b1688a483372ee73c2bb7c580de300d5013de345f1d6b43f8fcb",
+  "gerbers/FireFLY-castellated-panel-3x3-NPTH.drl": "a77ad3437aa3539a2e180afd48b03c4b722c55179d8c012a4fc983466ec67277",
+  "gerbers/FireFLY-castellated-panel-3x3-PTH.drl": "e6c197a9cd7b56ade94866c12745ac51fac437b066cec664d67681b17db6db7c",
+  "gerbers/FireFLY-castellated-panel-3x3-job.gbrjob": "d2723abd5c9d74c07d8a00321342e75a0b7570838c396c53583ade1516f0187e"
+}

@@ -1,0 +1,83 @@
+"""DRC-check, export and package the current 2x2 and 3x3 tip-tab panels."""
+from pathlib import Path
+import argparse,hashlib,json,subprocess,zipfile
+ROOT=Path(__file__).resolve().parents[1]
+CLI='/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
+PYTHON='/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3'
+parser=argparse.ArgumentParser();parser.add_argument('--size',type=int,choices=[2,3],required=True);n=parser.parse_args().size
+out=ROOT/f'manufacturing/jlcpcb/castellated-panel-{n}x{n}';report=ROOT/f'reports/castellated-panel-{n}x{n}'
+name=f'FireFLY-castellated-panel-{n}x{n}';board=out/f'{name}.kicad_pcb';gerbers=out/'gerbers';gerbers.mkdir(exist_ok=True)
+def cli(*args):subprocess.run([CLI,*map(str,args)],check=True,cwd=ROOT)
+cli('pcb','drc','--refill-zones','--save-board','--format','json','-o',report/'drc.json',board)
+drc=json.loads((report/'drc.json').read_text());assert not drc['violations'] and not drc['unconnected_items'], 'Resolve panel DRC before packaging'
+cli('pcb','drc','-o',report/'drc.txt',board)
+with (report/'validation.txt').open('w') as f:
+ subprocess.run([PYTHON,str(ROOT/'scripts/validate_castellated_panel.py'),'--size',str(n)],stdout=f,check=True,cwd=ROOT)
+cli('pcb','export','gerbers','--layers','F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,Edge.Cuts','--exclude-refdes','--exclude-value','--subtract-soldermask','-o',str(gerbers)+'/',board)
+cli('pcb','export','drill','--excellon-separate-th','-o',str(gerbers)+'/',board)
+meta=json.loads((report/'geometry.json').read_text());w,h=meta['panel_mm']
+(out/'README.txt').write_text(f'''FireFLY castellated {n} x {n} — connector-tip tab PROTOTYPE
+
+{n*n} identical current 10 x 10 mm boards; panel {w} x {h} mm.
+Two copper layers, 0.8 mm thick, top-only assembly; {12*n*n} placements.
+Five-mm outer handling frame, three-mm internal vertical supports,
+two-mm routing gaps. Each board attaches ONLY at its USB insertion tip.
+The castellated edges are free. Board circuits/contact geometry are unchanged.
+Bottom contact copper is 1.4 mm diameter; top remains 1.1 mm; drill 0.6 mm.
+
+TAB GEOMETRY
+One 5 mm wide tab per unit, with five 0.8 mm NPTH mouse-bite holes at
+1.05 mm pitch (0.25 mm material webs). The hole row is 0.4 mm outside
+the finished USB tip: holes are tangent to, not inside, the nominal edge.
+Three 2 mm tooling holes; three 1 mm fiducials per face, no paste.
+
+IMPORTANT FINISHING / ASSEMBLY REVIEW
+This is a single-ended, cantilevered prototype panel. KiCad DRC cannot
+validate stiffness during printing, placement, reflow or depaneling.
+Ask JLCPCB to approve the tab/support arrangement before fabrication.
+Support each unit during separation. Cut/trim and dress the USB tip
+exactly to its nominal outline, removing all breakaway remnants and debris
+before insertion. Do not shorten the contact fingers or damage their finish.
+Mouse bites do NOT produce a finished USB mating edge. For production,
+prefer fabricator-controlled routing/fixture depaneling of this tip.
+Existing USB contact/fit and LED-land-pattern validation holds still apply.
+
+FILES
+{name}-Gerbers.zip — fabrication layers plus separate PTH/NPTH drills.
+{name}-assembly.zip — same layers plus matched panel BOM/CPL and this note.
+Use the panel BOM/CPL, not the single-board assembly files.
+Unit B0 starts at the upper left; numbering runs left-to-right then downward.
+CPL coordinates are absolute mm, X right / Y up; all components are on top.
+Q1 uses the existing JLC-specific 0 degree rotation correction.
+Diode D3: B5819WT / C7502714. Confirm parts and placement at order review.
+
+CHECKS
+DRC: zero violations and zero unconnected items.
+Replication check: all tracks/vias/nets/pads match the current single board;
+BOM/CPL contain exactly {12*n*n} unique components; all 3D model paths resolve.
+Checks and preview: reports/castellated-panel-{n}x{n}/ in the repository.
+
+REBUILD (using KiCad's bundled Python for the first command)
+python3 scripts/build_castellated_panels.py --size {n}
+python3 scripts/export_castellated_panels.py --size {n}
+
+Manufacturer references checked 2026-10-16:
+https://jlcpcb.com/capabilities/pcb-
+JLCPCB lists 5 mm minimum mouse-bite tab width, 0.5–0.8 mm holes,
+0.2–0.3 mm inter-hole webs, 2 mm spacing and 5 mm SMT handling rails.
+These dimensional checks do not constitute acceptance of tip-only support.
+https://jlcpcb.com/help/article/panelizing-your-pcb-for-assembly
+''')
+files=sorted(f for f in gerbers.iterdir() if f.is_file())
+for kind in ['Gerbers','assembly']:
+ zip_path=out/f'{name}-{kind}.zip'
+ with zipfile.ZipFile(zip_path,'w',zipfile.ZIP_DEFLATED) as z:
+  for f in files:z.write(f,f.name if kind=='Gerbers' else 'gerbers/'+f.name)
+  if kind=='assembly':
+   for leaf in [f'{name}-BOM.csv',f'{name}-CPL.csv','README.txt']:z.write(out/leaf,leaf)
+ with zipfile.ZipFile(zip_path) as z:
+  assert z.testzip() is None
+  for leaf in z.namelist():assert z.read(leaf)==((gerbers/leaf) if kind=='Gerbers' else (out/leaf)).read_bytes()
+manifest={str(f.relative_to(out)):hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(out.rglob('*')) if f.is_file() and f.suffix not in ['.kicad_prl','.lck']}
+(report/'manufacturing-sha256.json').write_text(json.dumps(manifest,indent=2)+'\n')
+print(f'Exported and verified {n} x {n} panel archives.')

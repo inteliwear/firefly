@@ -1,6 +1,6 @@
 FireFLY
 =======
-Tiny CH32X035 USB board. Open hardware/FireFLY.kicad_pro in KiCad 10.
+Tiny CH32X035 USB board. KiCad 10 project.
 
 WEBSITE AND ARDUINO
 website/dist/ contains the static website, interactive pinout and downloads.
@@ -24,7 +24,17 @@ references/            Datasheets and original PCB USB connector resources.
 archive/               Earlier revisions, routing trials and downloaded tools.
                        Preserved locally; excluded from Git.
 
-CURRENT FILES
+CURRENT CASTELLATED BOARD AND PANELS
+Board: hardware/variants/castellated-10x10/FireFLY-castellated.kicad_pcb
+10 x 10 mm overall, including USB; two layers, 0.8 mm thick.
+Single-board outputs: manufacturing/jlcpcb/castellated-10x10/
+2 x 2 panel: manufacturing/jlcpcb/castellated-panel-2x2/ (41 x 36 mm)
+3 x 3 panel: manufacturing/jlcpcb/castellated-panel-3x3/ (58 x 48 mm)
+Each panel folder has its own matching Gerbers, BOM, CPL and assembly ZIP.
+These prototype panels attach only at the USB tip. Read their README before
+ordering: tip trimming is required and single-ended support needs JLC review.
+
+ORIGINAL SOLDER-PAD FILES
 Board: hardware/FireFLY.kicad_pcb
 Schematic: hardware/FireFLY.kicad_sch
 BOM: manufacturing/jlcpcb/FireFLY-BOM.csv

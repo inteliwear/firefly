@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "Tiny") (type "KiCad") (uri "${KIPRJMOD}/../../../hardware/Tiny.pretty") (options "") (descr "")) (lib (name "FireFLY") (type "KiCad") (uri "${KIPRJMOD}/../../../hardware/variants/castellated-10x10/FireFLY.pretty") (options "") (descr "")))

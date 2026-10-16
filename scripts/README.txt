@@ -29,3 +29,12 @@ The active PCB and manufacturing files keep all vias.
 
 Rounded-outline regression fixture: fixtures/rounded-outline.json.
 USB contact dimensions still compare against the historical connector fixture.
+
+CASTELLATED TIP-TAB PANELS
+Using KiCad bundled Python, run build_castellated_panels.py --size 2
+or --size 3. Then run export_castellated_panels.py with the same --size
+using ordinary Python. The export checks DRC and circuit replication,
+then creates the matched Gerber and assembly ZIPs.
+validate_castellated_panel.py (KiCad Python) checks routing, pads, nets,
+mouse-bite geometry, BOM/CPL and model paths. Mechanical handling and
+USB tip finishing still require manufacturer review; see panel README.

@@ -1,0 +1,86 @@
+{
+  "source": "hardware/variants/castellated-10x10/FireFLY-castellated.kicad_pcb",
+  "source_sha256": "ffabe54c7c3eec91f96afbe68c7eab86c96bfaf7aaa8f087cf4405be474427f1",
+  "size": [
+    3,
+    3
+  ],
+  "panel_mm": [
+    58,
+    48
+  ],
+  "unit_mm": [
+    10,
+    10
+  ],
+  "tab_width_mm": 5,
+  "mouse_bite_drill_mm": 0.8,
+  "mouse_bite_pitch_mm": 1.05,
+  "mouse_bites_per_unit": 5,
+  "tip_row_offset_mm": 0.4,
+  "units": [
+    {
+      "index": 0,
+      "x": 7,
+      "y": 7,
+      "dx": -87.45,
+      "dy": -88
+    },
+    {
+      "index": 1,
+      "x": 24,
+      "y": 7,
+      "dx": -70.45,
+      "dy": -88
+    },
+    {
+      "index": 2,
+      "x": 41,
+      "y": 7,
+      "dx": -53.45,
+      "dy": -88
+    },
+    {
+      "index": 3,
+      "x": 7,
+      "y": 19,
+      "dx": -87.45,
+      "dy": -76
+    },
+    {
+      "index": 4,
+      "x": 24,
+      "y": 19,
+      "dx": -70.45,
+      "dy": -76
+    },
+    {
+      "index": 5,
+      "x": 41,
+      "y": 19,
+      "dx": -53.45,
+      "dy": -76
+    },
+    {
+      "index": 6,
+      "x": 7,
+      "y": 31,
+      "dx": -87.45,
+      "dy": -64
+    },
+    {
+      "index": 7,
+      "x": 24,
+      "y": 31,
+      "dx": -70.45,
+      "dy": -64
+    },
+    {
+      "index": 8,
+      "x": 41,
+      "y": 31,
+      "dx": -53.45,
+      "dy": -64
+    }
+  ]
+}
