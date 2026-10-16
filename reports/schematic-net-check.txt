@@ -1,0 +1,7 @@
+PASS: every connected schematic pad matches the routed PCB.
+D0=PA3, D1=PA6, D2=PB0, D3=PB3, D4=PC19.
+Five GPIO nets renamed on PCB; all copper geometry and connectivity unchanged.
+Original sheet and fitted-component UUIDs retained.
+KiCad ERC: zero violations. PCB DRC: zero violations, zero unconnected.
+Ground symbols throughout; wired power selector and LED ground paths.
+Bottom-pad constellation: direct underside, USB tongue up; GND BAT D4 VCC / D3 D2 D1 D0.

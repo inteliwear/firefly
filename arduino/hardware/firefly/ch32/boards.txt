@@ -1,0 +1,33 @@
+firefly.name=FireFLY (CH32X035F8U6, USB Serial)
+firefly.build.core=arduino
+firefly.build.board=FIREFLY
+firefly.build.variant=FireFLY
+firefly.build.variant_h=variant_FIREFLY.h
+firefly.build.series=CH32X035
+firefly.build.chip=CH32X035F8U6
+firefly.build.mcu=QingKe-V4C
+firefly.build.march=rv32imacxw
+firefly.build.mabi=ilp32
+firefly.build.flags.clock=-DSYSCLK_FREQ_48MHz_HSI=48000000 -DF_CPU=48000000
+firefly.build.flags.optimize=-Os
+firefly.build.flags.debug=-DNDEBUG
+firefly.build.flags.ldflags=--specs=nano.specs --specs=nosys.specs
+firefly.build.ch_extra_lib=-lprintf -lm
+firefly.build.extra_flags=-DFIREFLY_USB_CDC=1
+firefly.upload.maximum_size=63488
+firefly.upload.maximum_data_size=20480
+firefly.upload.tool=wchisp
+firefly.upload.tool.default=wchisp
+firefly.upload.protocol=wchisp
+firefly.upload.use_1200bps_touch=true
+firefly.upload.wait_for_upload_port=false
+firefly.upload.vid=0x1209
+firefly.upload.pid=0x0001
+firefly.vid.0=0x1209
+firefly.pid.0=0x0001
+
+menu.upload_mode=Upload mode
+firefly.menu.upload_mode.auto=USB automatic (1200-baud reset)
+firefly.menu.upload_mode.auto.upload.use_1200bps_touch=true
+firefly.menu.upload_mode.recovery=USB recovery (hold BOOT while plugging in)
+firefly.menu.upload_mode.recovery.upload.use_1200bps_touch=false

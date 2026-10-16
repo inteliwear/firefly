@@ -1,0 +1,157 @@
+(footprint "R1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+	(tags "resistor")
+	(property "Reference" "R1"
+		(at 0 -1.17 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "686a6829-4175-456d-b753-fc777d8845dd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "5.1k 1%"
+		(at 0 1.17 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "85a53828-8287-422b-b18e-e59a9d44a2b5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bb385628-265e-4908-bc5d-0e75aefcd01d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c8898d6c-f03d-4eb1-b249-fd0e27a9a802")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5a1835ca-848c-423c-9c35-c21244849202")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "tiny-ch32x035.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.74 -0.3)
+		(end 0.74 -0.3)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "580fca59-9257-4551-8ab8-79085513b374")
+	)
+	(fp_line
+		(start -0.74 0.3)
+		(end -0.74 -0.3)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "de0b3392-b4b0-46f4-9dd2-113feebf5fab")
+	)
+	(fp_line
+		(start 0.74 -0.3)
+		(end 0.74 0.3)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "561c2962-32e0-47e1-93ef-9a20b7ad3336")
+	)
+	(fp_line
+		(start 0.74 0.3)
+		(end -0.74 0.3)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "0bb0a92b-a3ff-4f8d-acb7-7fb97f200f2e")
+	)
+	(fp_rect
+		(start -0.525 -0.27)
+		(end 0.525 0.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4af51d5d-ef40-4b5c-bb0d-6bb08be2146f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f1e3bda2-1e02-4089-8455-07e053eeb3aa")
+		(effects
+			(font
+				(size 0.26 0.26)
+				(thickness 0.04)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.44 0)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "ad9d2008-e8f6-4cb1-95eb-491833f586ea")
+	)
+	(pad "2" smd roundrect
+		(at 0.44 0)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "c1674357-e85d-4f82-9b98-4bbf39b9f284")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/R_0402_1005Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

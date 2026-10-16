@@ -1,0 +1,367 @@
+{
+  "date": "2026-10-15",
+  "parts": [
+    {
+      "references": [
+        "U1"
+      ],
+      "lcsc": "C42442062",
+      "quantity": 1,
+      "mpn": "CH32X035F8U6",
+      "package": "QFN-20-EP(3x3)",
+      "class": "expand",
+      "available": 2885,
+      "url": "https://jlcpcb.com/partdetail/CH32X035F8U6/C42442062",
+      "tiers": [
+        {
+          "quantity": 1,
+          "unit_usd": 0.5414
+        },
+        {
+          "quantity": 10,
+          "unit_usd": 0.4256
+        },
+        {
+          "quantity": 30,
+          "unit_usd": 0.3767
+        },
+        {
+          "quantity": 100,
+          "unit_usd": 0.3147
+        },
+        {
+          "quantity": 500,
+          "unit_usd": 0.287
+        },
+        {
+          "quantity": 1000,
+          "unit_usd": 0.2707
+        }
+      ],
+      "assembly": "Economic and Standard"
+    },
+    {
+      "references": [
+        "D1",
+        "D2"
+      ],
+      "lcsc": "C22371530",
+      "quantity": 2,
+      "mpn": "WS2816A-1313",
+      "package": "SMD1313-4P",
+      "class": "expand",
+      "available": 8185,
+      "url": "https://jlcpcb.com/partdetail/WS2816A-1313/C22371530",
+      "tiers": [
+        {
+          "quantity": 1,
+          "unit_usd": 0.106
+        },
+        {
+          "quantity": 50,
+          "unit_usd": 0.0826
+        },
+        {
+          "quantity": 150,
+          "unit_usd": 0.0708
+        },
+        {
+          "quantity": 500,
+          "unit_usd": 0.062
+        },
+        {
+          "quantity": 2500,
+          "unit_usd": 0.055
+        },
+        {
+          "quantity": 5000,
+          "unit_usd": 0.0514
+        }
+      ],
+      "assembly": "Economic and Standard"
+    },
+    {
+      "references": [
+        "SW1"
+      ],
+      "lcsc": "C41398745",
+      "quantity": 1,
+      "mpn": "GT-TC194A-H0055-L1",
+      "package": "SMD,2.5x1.6mm",
+      "class": "expand",
+      "available": 9641,
+      "url": "https://jlcpcb.com/partdetail/GT-TC194A-H0055-L1/C41398745",
+      "tiers": [
+        {
+          "quantity": 1,
+          "unit_usd": 0.153
+        },
+        {
+          "quantity": 50,
+          "unit_usd": 0.1201
+        },
+        {
+          "quantity": 150,
+          "unit_usd": 0.106
+        },
+        {
+          "quantity": 500,
+          "unit_usd": 0.0884
+        },
+        {
+          "quantity": 2500,
+          "unit_usd": 0.0806
+        },
+        {
+          "quantity": 5000,
+          "unit_usd": 0.0759
+        }
+      ],
+      "assembly": "Economic and Standard"
+    },
+    {
+      "references": [
+        "Q1"
+      ],
+      "lcsc": "C6488156",
+      "quantity": 1,
+      "mpn": "SI2101A-TP",
+      "package": "SOT-323",
+      "class": "expand",
+      "available": 706,
+      "url": "https://jlcpcb.com/partdetail/SI2101A-TP/C6488156",
+      "tiers": [
+        {
+          "quantity": 1,
+          "unit_usd": 0.0345
+        },
+        {
+          "quantity": 200,
+          "unit_usd": 0.027
+        },
+        {
+          "quantity": 600,
+          "unit_usd": 0.0229
+        },
+        {
+          "quantity": 3000,
+          "unit_usd": 0.0204
+        },
+        {
+          "quantity": 9000,
+          "unit_usd": 0.0181
+        },
+        {
+          "quantity": 21000,
+          "unit_usd": 0.017
+        }
+      ],
+      "assembly": "Economic and Standard"
+    },
+    {
+      "references": [
+        "D3"
+      ],
+      "lcsc": "C22470854",
+      "quantity": 1,
+      "mpn": "RB521S-30",
+      "package": "SOD-523",
+      "class": "expand",
+      "available": 38356,
+      "url": "https://jlcpcb.com/partdetail/RB521S30/C22470854",
+      "tiers": [
+        {
+          "quantity": 1,
+          "unit_usd": 0.0156
+        },
+        {
+          "quantity": 500,
+          "unit_usd": 0.0122
+        },
+        {
+          "quantity": 3000,
+          "unit_usd": 0.0104
+        },
+        {
+          "quantity": 6000,
+          "unit_usd": 0.0092
+        },
+        {
+          "quantity": 30000,
+          "unit_usd": 0.0083
+        },
+        {
+          "quantity": 45000,
+          "unit_usd": 0.0078
+        }
+      ],
+      "assembly": "Economic and Standard"
+    },
+    {
+      "references": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "lcsc": "C25905",
+      "quantity": 3,
+      "mpn": "0402WGF5101TCE",
+      "package": "0402",
+      "class": "base",
+      "available": 4480563,
+      "url": "https://jlcpcb.com/partdetail/0402WGF5101TCE/C25905",
+      "tiers": [
+        {
+          "quantity": 1,
+          "unit_usd": 0.0024
+        },
+        {
+          "quantity": 1000,
+          "unit_usd": 0.0018
+        },
+        {
+          "quantity": 3000,
+          "unit_usd": 0.0015
+        },
+        {
+          "quantity": 10000,
+          "unit_usd": 0.0014
+        },
+        {
+          "quantity": 50000,
+          "unit_usd": 0.0012
+        },
+        {
+          "quantity": 50200,
+          "unit_usd": 0.0012
+        }
+      ],
+      "assembly": "Economic and Standard"
+    },
+    {
+      "references": [
+        "R3"
+      ],
+      "lcsc": "C25900",
+      "quantity": 1,
+      "mpn": "0402WGF4701TCE",
+      "package": "0402",
+      "class": "base",
+      "available": 14287996,
+      "url": "https://jlcpcb.com/partdetail/0402WGF4701TCE/C25900",
+      "tiers": [
+        {
+          "quantity": 1,
+          "unit_usd": 0.0023
+        },
+        {
+          "quantity": 1000,
+          "unit_usd": 0.0018
+        },
+        {
+          "quantity": 3000,
+          "unit_usd": 0.0015
+        },
+        {
+          "quantity": 10000,
+          "unit_usd": 0.0014
+        },
+        {
+          "quantity": 50000,
+          "unit_usd": 0.0011
+        },
+        {
+          "quantity": 50200,
+          "unit_usd": 0.0011
+        }
+      ],
+      "assembly": "Economic and Standard"
+    },
+    {
+      "references": [
+        "C1"
+      ],
+      "lcsc": "C1525",
+      "quantity": 1,
+      "mpn": "CL05B104KO5NNNC",
+      "package": "0402",
+      "class": "base",
+      "available": 14754179,
+      "url": "https://jlcpcb.com/partdetail/CL05B104KO5NNNC/C1525",
+      "tiers": [
+        {
+          "quantity": 1,
+          "unit_usd": 0.0049
+        },
+        {
+          "quantity": 1000,
+          "unit_usd": 0.0038
+        },
+        {
+          "quantity": 3000,
+          "unit_usd": 0.0034
+        },
+        {
+          "quantity": 10000,
+          "unit_usd": 0.003
+        },
+        {
+          "quantity": 50000,
+          "unit_usd": 0.0029
+        },
+        {
+          "quantity": 100000,
+          "unit_usd": 0.0028
+        }
+      ],
+      "assembly": "Economic and Standard"
+    },
+    {
+      "references": [
+        "C2"
+      ],
+      "lcsc": "C52923",
+      "quantity": 1,
+      "mpn": "CL05A105KA5NQNC",
+      "package": "0402",
+      "class": "base",
+      "available": 7247628,
+      "url": "https://jlcpcb.com/partdetail/CL05A105KO5NNNC/C52923",
+      "tiers": [
+        {
+          "quantity": 1,
+          "unit_usd": 0.0067
+        },
+        {
+          "quantity": 1000,
+          "unit_usd": 0.0051
+        },
+        {
+          "quantity": 3000,
+          "unit_usd": 0.0044
+        },
+        {
+          "quantity": 10000,
+          "unit_usd": 0.0038
+        },
+        {
+          "quantity": 50000,
+          "unit_usd": 0.0036
+        },
+        {
+          "quantity": 100000,
+          "unit_usd": 0.0035
+        }
+      ],
+      "assembly": "Economic and Standard"
+    }
+  ],
+  "components_usd_per_board": {
+    "1": 0.9776,
+    "10": 0.8618,
+    "30": 0.7661,
+    "50": 0.7332,
+    "100": 0.6476
+  },
+  "excludes": "PCB, assembly, feeder fees, attrition, panelization, shipping and tax"
+}

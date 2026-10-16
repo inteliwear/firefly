@@ -1,0 +1,62 @@
+(footprint "TP3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "TP3"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5e1d0a4a-6692-4703-8b16-4c80ca63b659")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "D2 / PB0"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8e4d9c11-6af2-4e93-bdc8-240d2aefa5b1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "303afaf2-ca10-4b52-8ea3-acb324a70650")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c597585c-74f3-4ab0-890e-380be76b0797")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetfile "tiny-ch32x035.kicad_sch")
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 1 1.1)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.35)
+		(thermal_bridge_angle 45)
+		(uuid "12a02d4f-7f9c-4bc1-8092-6892f3110802")
+	)
+	(embedded_fonts no)
+)

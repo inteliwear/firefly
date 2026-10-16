@@ -1,0 +1,165 @@
+(footprint "Q1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
+	(tags "SOT TO_SOT_SMD SC-70 SOT-323")
+	(property "Reference" "Q1"
+		(at 0 -1.8 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b8f2fcd1-022e-4799-b4f4-f06c59f782ea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SI2101A-TP C6488156"
+		(at 0 1.8 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "edf9d0be-26e2-4043-905f-5838cd8ce6f5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "551f82dc-3065-4765-9661-cbfa428b6e6a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dbcd6610-cca8-4082-bf96-78b545967702")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "package/gullwing"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "467a97fc-d91c-4b8b-b3ee-7163d548c7b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "tiny-ch32x035.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.4 -1.05)
+		(end 1.400001 -1.05)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "1600f005-cfda-450b-a74c-39b1c6124fe2")
+	)
+	(fp_line
+		(start -1.4 1.05)
+		(end -1.4 -1.05)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "b32ddf64-b32d-4fea-94ef-9b03dbcb1350")
+	)
+	(fp_line
+		(start 1.400001 -1.05)
+		(end 1.400001 1.05)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "92453679-685a-4bcd-8950-549f9f29fa37")
+	)
+	(fp_line
+		(start 1.400001 1.05)
+		(end -1.4 1.05)
+		(stroke
+			(width 0.01)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "a220b23a-e62f-499d-8617-af7a74112bc8")
+	)
+	(fp_poly
+		(pts
+			(xy -0.3125 -1) (xy 0.625 -1) (xy 0.625 1) (xy -0.625 1) (xy -0.625 -0.6875)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "694834dd-b34c-4a43-909c-bf92be58d887")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(uuid "687f2328-c6f9-47c8-a8fd-07525eb59bac")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.8875 -0.65)
+		(size 0.925 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "310aee0e-5f3d-4316-88bf-f0e0560c0b0d")
+	)
+	(pad "2" smd roundrect
+		(at -0.8875 0.65)
+		(size 0.925 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "915cc8ab-6d02-4886-8942-c09ccdc1070a")
+	)
+	(pad "3" smd roundrect
+		(at 0.8875 0)
+		(size 0.925 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "c5fe78e3-b463-4247-a409-8e3f42767c5e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/SOT-323_SC-70.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

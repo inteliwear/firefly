@@ -1,0 +1,1141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/user/pgit/firefly/hardware/FireFLY.kicad_sch</source>
+    <date>2026-10-16T02:38:50</date>
+    <tool>Eeschema 10.0.4</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>FireFLY - circuit reference</title>
+        <company/>
+        <rev>9p5-economy / review</rev>
+        <date>2026-10-16</date>
+        <source>FireFLY.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100nF / 16V</value>
+      <footprint>Tiny:C1</footprint>
+      <fields>
+        <field name="LCSC">C1525</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="Footprint">Tiny:C1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="C1" description="Unpolarized capacitor"/>
+      <property name="LCSC" value="C1525"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dc34d385-2132-4d5c-a58a-f18b23dfb12b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>1uF / 25V</value>
+      <footprint>Tiny:C2</footprint>
+      <fields>
+        <field name="LCSC">C52923</field>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="Footprint">Tiny:C2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="C2" description="Unpolarized capacitor"/>
+      <property name="LCSC" value="C52923"/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c24a9c8d-6fe4-4286-9764-40efa4908c7f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>WS2816A-1313</value>
+      <footprint>Tiny:D1</footprint>
+      <fields>
+        <field name="LCSC">C22371530</field>
+        <field name="MPN">WS2816A-1313</field>
+        <field name="Footprint">Tiny:D1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="D1" description=""/>
+      <property name="LCSC" value="C22371530"/>
+      <property name="MPN" value="WS2816A-1313"/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2b415986-dc8b-44d8-989a-52a55c88a285</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>WS2816A-1313</value>
+      <footprint>Tiny:D2</footprint>
+      <fields>
+        <field name="LCSC">C22371530</field>
+        <field name="MPN">WS2816A-1313</field>
+        <field name="Footprint">Tiny:D2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="D2" description=""/>
+      <property name="LCSC" value="C22371530"/>
+      <property name="MPN" value="WS2816A-1313"/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9b7fe484-0f0c-475c-967c-1ec23c44ae0b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>RB521S-30</value>
+      <footprint>Tiny:D3</footprint>
+      <fields>
+        <field name="LCSC">C22470854</field>
+        <field name="MPN">RB521S-30</field>
+        <field name="Footprint">Tiny:D3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="D3" description="Schottky diode"/>
+      <property name="LCSC" value="C22470854"/>
+      <property name="MPN" value="RB521S-30"/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3151286c-b052-4c19-985a-c263c32c7da5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="E1">
+      <value>Masked electrode</value>
+      <footprint>Tiny:E1</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">Tiny:E1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="E1" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa12ecee-2d59-4389-abef-fef69bc0d03d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>PCB USB-C</value>
+      <footprint>Tiny:J1</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">Tiny:J1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="J1" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ee8a4c63-9da2-4245-a225-0a9841065200</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A12"/>
+            <pin num="A4"/>
+            <pin num="A9"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="B1"/>
+            <pin num="B12"/>
+            <pin num="B4"/>
+            <pin num="B9"/>
+            <pin num="B5"/>
+            <pin num="B6"/>
+            <pin num="B7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>SI2101A-TP</value>
+      <footprint>Tiny:Q1</footprint>
+      <fields>
+        <field name="LCSC">C6488156</field>
+        <field name="MPN">SI2101A-TP</field>
+        <field name="Footprint">Tiny:Q1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="Q1" description="P-MOSFET transistor, gate/source/drain"/>
+      <property name="LCSC" value="C6488156"/>
+      <property name="MPN" value="SI2101A-TP"/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="ki_keywords" value="transistor PMOS P-MOS P-MOSFET"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1b13d78a-0378-4adc-a8e4-44ef733b2d13</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>5.1k</value>
+      <footprint>Tiny:R1</footprint>
+      <fields>
+        <field name="LCSC">C25905</field>
+        <field name="MPN">0402WGF5101TCE</field>
+        <field name="Footprint">Tiny:R1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="R1" description="Resistor"/>
+      <property name="LCSC" value="C25905"/>
+      <property name="MPN" value="0402WGF5101TCE"/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b8339256-365b-4a90-8258-88e9653f593e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>5.1k</value>
+      <footprint>Tiny:R2</footprint>
+      <fields>
+        <field name="LCSC">C25905</field>
+        <field name="MPN">0402WGF5101TCE</field>
+        <field name="Footprint">Tiny:R2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="R2" description="Resistor"/>
+      <property name="LCSC" value="C25905"/>
+      <property name="MPN" value="0402WGF5101TCE"/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>20d9708e-cf35-4154-8f14-3cb96c88fd9e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>4.7k</value>
+      <footprint>Tiny:R3</footprint>
+      <fields>
+        <field name="LCSC">C25900</field>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="Footprint">Tiny:R3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="R3" description="Resistor"/>
+      <property name="LCSC" value="C25900"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f321a41-3c3b-458d-975b-fa6f40e58177</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>5.1k</value>
+      <footprint>Tiny:R4</footprint>
+      <fields>
+        <field name="LCSC">C25905</field>
+        <field name="MPN">0402WGF5101TCE</field>
+        <field name="Footprint">Tiny:R4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="R4" description="Resistor"/>
+      <property name="LCSC" value="C25905"/>
+      <property name="MPN" value="0402WGF5101TCE"/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>52c97487-9678-4f6b-b8de-992c2797f6e1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>BOOT</value>
+      <footprint>Tiny:SW1</footprint>
+      <fields>
+        <field name="LCSC">C41398745</field>
+        <field name="MPN">GT-TC194A-H0055-L1</field>
+        <field name="Footprint">Tiny:SW1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="SW1" description="Push button switch, generic, two pins"/>
+      <property name="LCSC" value="C41398745"/>
+      <property name="MPN" value="GT-TC194A-H0055-L1"/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0396f92f-cb80-4153-ad26-0f8be2bdffd0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>VCC</value>
+      <footprint>Tiny:TP1</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">Tiny:TP1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="TP1" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cce6b657-db84-4107-ac10-7e8c06dd1494</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>D1 / PA6</value>
+      <footprint>Tiny:TP2</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">Tiny:TP2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="TP2" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f4c009d-ab7c-436c-895a-b0577b6ceeaa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>D2 / PB0</value>
+      <footprint>Tiny:TP3</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">Tiny:TP3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="TP3" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ad7b235a-d250-4820-833e-6b8c113ea307</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>D3 / PB3</value>
+      <footprint>Tiny:TP4</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">Tiny:TP4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="TP4" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>227dca1c-3e6b-4a99-a3a7-3f81c6fe9dc6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>D4 / PC19</value>
+      <footprint>Tiny:TP5</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">Tiny:TP5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="TP5" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d3ea34b2-b0b4-42b5-98ac-1954c0e2a98a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>D0 / PA3</value>
+      <footprint>Tiny:TP6</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">Tiny:TP6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="TP6" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4631d87a-2b50-4c8f-b5a4-fe1f1da987da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP9">
+      <value>GND</value>
+      <footprint>Tiny:TP9</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">Tiny:TP9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="TP9" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4a1bb9f3-0659-4dc4-b258-f20b2c51249c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP10">
+      <value>BAT</value>
+      <footprint>Tiny:TP10</footprint>
+      <fields>
+        <field name="LCSC"/>
+        <field name="MPN"/>
+        <field name="Footprint">Tiny:TP10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="TP10" description=""/>
+      <property name="LCSC" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cae6d548-57ca-408d-8a56-7d3a4cf0b0d9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>CH32X035F8U6</value>
+      <footprint>Tiny:U1</footprint>
+      <fields>
+        <field name="LCSC">C42442062</field>
+        <field name="MPN">CH32X035F8U6</field>
+        <field name="Footprint">Tiny:U1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Tiny" part="U1" description=""/>
+      <property name="LCSC" value="C42442062"/>
+      <property name="MPN" value="CH32X035F8U6"/>
+      <property name="Sheetname" value="FireFLY"/>
+      <property name="Sheetfile" value="FireFLY.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f3422474-639d-467d-b6e9-06474c9533df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="1"/>
+            <pin num="21"/>
+            <pin num="5"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="12"/>
+            <pin num="16"/>
+            <pin num="6"/>
+            <pin num="13"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Tiny" part="C1">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="C2">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="D1">
+      <fields>
+        <field name="Reference">D1</field>
+        <field name="Value">D1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="DI" type="input"/>
+        <pin num="3" name="BI" type="input"/>
+        <pin num="4" name="DO" type="output"/>
+        <pin num="5" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="D2">
+      <fields>
+        <field name="Reference">D2</field>
+        <field name="Value">D2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="DI" type="input"/>
+        <pin num="3" name="BI" type="input"/>
+        <pin num="4" name="DO" type="output"/>
+        <pin num="5" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="D3">
+      <description>Schottky diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="E1">
+      <fields>
+        <field name="Reference">E1</field>
+        <field name="Value">E1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TOUCH" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="J1">
+      <fields>
+        <field name="Reference">J1</field>
+        <field name="Value">J1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="D+" type="passive"/>
+        <pin num="A7" name="D-" type="passive"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="D+" type="passive"/>
+        <pin num="B7" name="D-" type="passive"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="Q1">
+      <description>P-MOSFET transistor, gate/source/drain</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_PMOS_GSD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">P-MOSFET transistor, gate/source/drain</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="R1">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="R2">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="R3">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="R4">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="SW1">
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="TP1">
+      <fields>
+        <field name="Reference">TP1</field>
+        <field name="Value">TP1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="TP10">
+      <fields>
+        <field name="Reference">TP10</field>
+        <field name="Value">TP10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="TP2">
+      <fields>
+        <field name="Reference">TP2</field>
+        <field name="Value">TP2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="TP3">
+      <fields>
+        <field name="Reference">TP3</field>
+        <field name="Value">TP3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="TP4">
+      <fields>
+        <field name="Reference">TP4</field>
+        <field name="Value">TP4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="TP5">
+      <fields>
+        <field name="Reference">TP5</field>
+        <field name="Value">TP5</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="TP6">
+      <fields>
+        <field name="Reference">TP6</field>
+        <field name="Value">TP6</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="TP9">
+      <fields>
+        <field name="Reference">TP9</field>
+        <field name="Value">TP9</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Tiny" part="U1">
+      <fields>
+        <field name="Reference">U1</field>
+        <field name="Value">U1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="PA0" type="bidirectional"/>
+        <pin num="3" name="PA1" type="bidirectional"/>
+        <pin num="4" name="PA2" type="bidirectional"/>
+        <pin num="5" name="PA3_/_D0" type="bidirectional"/>
+        <pin num="6" name="PA4_/_LED2" type="bidirectional"/>
+        <pin num="7" name="PA5" type="bidirectional"/>
+        <pin num="8" name="PA6_/_D1" type="bidirectional"/>
+        <pin num="9" name="PA7" type="bidirectional"/>
+        <pin num="10" name="PB0_/_D2" type="bidirectional"/>
+        <pin num="11" name="PB1_/_TOUCH" type="bidirectional"/>
+        <pin num="12" name="PB3_/_D3" type="bidirectional"/>
+        <pin num="13" name="PB11_/_LED1" type="bidirectional"/>
+        <pin num="14" name="PB12" type="bidirectional"/>
+        <pin num="15" name="PC18_/_SDI" type="bidirectional"/>
+        <pin num="16" name="PC19_/_D4" type="bidirectional"/>
+        <pin num="17" name="PC16_/_USB-" type="bidirectional"/>
+        <pin num="18" name="PC17_/_USB+" type="bidirectional"/>
+        <pin num="19" name="PC14" type="bidirectional"/>
+        <pin num="20" name="PC15" type="bidirectional"/>
+        <pin num="21" name="EP_/_GND" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Tiny">
+      <uri>${KIPRJMOD}/Tiny.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/BAT+" class="Default">
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="TP10" pin="1" pintype="passive"/>
+    </net>
+    <net code="2" name="/BOOT_PULL" class="Default">
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="3" name="/CC1" class="Default">
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="/CC2" class="Default">
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/D0" class="Default">
+      <node ref="TP6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="PA3_/_D0_5" pintype="bidirectional"/>
+    </net>
+    <net code="6" name="/D1" class="Default">
+      <node ref="TP2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="PA6_/_D1_8" pintype="bidirectional"/>
+    </net>
+    <net code="7" name="/D2" class="Default">
+      <node ref="TP3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="PB0_/_D2_10" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="/D3" class="Default">
+      <node ref="TP4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="PB3_/_D3_12" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="/D4" class="Default">
+      <node ref="TP5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="PC19_/_D4_16" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="/LED1_IN" class="Default">
+      <node ref="D1" pin="2" pinfunction="DI_2" pintype="input"/>
+      <node ref="U1" pin="13" pinfunction="PB11_/_LED1_13" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="/LED2_IN" class="Default">
+      <node ref="D2" pin="2" pinfunction="DI_2" pintype="input"/>
+      <node ref="U1" pin="6" pinfunction="PA4_/_LED2_6" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="/TOUCH_PB1" class="Default">
+      <node ref="E1" pin="1" pinfunction="TOUCH_1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="PB1_/_TOUCH_11" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="/USB_DM" class="Default">
+      <node ref="J1" pin="A7" pinfunction="D-_A7" pintype="passive"/>
+      <node ref="J1" pin="B7" pinfunction="D-_B7" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="PC16_/_USB-_17" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="/USB_DP" class="Default">
+      <node ref="J1" pin="A6" pinfunction="D+_A6" pintype="passive"/>
+      <node ref="J1" pin="B6" pinfunction="D+_B6" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="PC17_/_USB+_18" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="/VBUS" class="Default">
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+    <net code="16" name="/VSYS" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+      <node ref="D2" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+    </net>
+    <net code="17" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="D1" pin="3" pinfunction="BI_3" pintype="input"/>
+      <node ref="D1" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="D2" pin="3" pinfunction="BI_3" pintype="input"/>
+      <node ref="D2" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="J1" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J1" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="TP9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="EP_/_GND_21" pintype="power_in"/>
+    </net>
+    <net code="18" name="unconnected-(D1-DO-Pad4)" class="Default">
+      <node ref="D1" pin="4" pinfunction="DO_4" pintype="output+no_connect"/>
+    </net>
+    <net code="19" name="unconnected-(D2-DO-Pad4)" class="Default">
+      <node ref="D2" pin="4" pinfunction="DO_4" pintype="output+no_connect"/>
+    </net>
+    <net code="20" name="unconnected-(U1-PA0-Pad2)" class="Default">
+      <node ref="U1" pin="2" pinfunction="PA0_2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="21" name="unconnected-(U1-PA1-Pad3)" class="Default">
+      <node ref="U1" pin="3" pinfunction="PA1_3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="22" name="unconnected-(U1-PA2-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="PA2_4" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="23" name="unconnected-(U1-PA5-Pad7)" class="Default">
+      <node ref="U1" pin="7" pinfunction="PA5_7" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="24" name="unconnected-(U1-PA7-Pad9)" class="Default">
+      <node ref="U1" pin="9" pinfunction="PA7_9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="25" name="unconnected-(U1-PB12-Pad14)" class="Default">
+      <node ref="U1" pin="14" pinfunction="PB12_14" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="26" name="unconnected-(U1-PC14-Pad19)" class="Default">
+      <node ref="U1" pin="19" pinfunction="PC14_19" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="27" name="unconnected-(U1-PC15-Pad20)" class="Default">
+      <node ref="U1" pin="20" pinfunction="PC15_20" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="28" name="unconnected-(U1-PC18_{slash}_SDI-Pad15)" class="Default">
+      <node ref="U1" pin="15" pinfunction="PC18_/_SDI_15" pintype="bidirectional+no_connect"/>
+    </net>
+  </nets>
+</export>

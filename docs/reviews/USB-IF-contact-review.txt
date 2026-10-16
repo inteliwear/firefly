@@ -1,0 +1,85 @@
+USB-IF CONTACT REVIEW - 16 October 2026
+
+RESULT: Nominal planar finger geometry matches the USB-IF alternate receptacle
+contact drawing. The complete PCB-only connector is NOT demonstrated compliant,
+and has known mismatches. Do not release the current design on the strength of
+its zero-error KiCad DRC report.
+
+SOURCE
+USB Type-C Cable and Connector Specification, Release 2.5, March 2026,
+downloaded from the official USB-IF release archive:
+https://www.usb.org/sites/default/files/USB%20Type-C%202.5%20Release%20202603.zip
+Local source: ../references/USB-Type-C-R2.5.pdf
+Relevant sections: 3.2.1, Figure 3-1 pp.48-51, p.64, Table 3-5 p.77,
+3.8.2.1 p.142. This review reads the complete drawing pages.
+
+BOARD CHECKED
+Current tiny-ch32x035.kicad_pcb in design-9p5-economy, after contact-mask fix.
+Datum correspondence: board x=100 mm corresponds to receptacle Datum A;
+board y=100 mm is the tongue centerline. Insertion direction is along x.
+This is a receptacle tongue intended to enter a cable plug, not a USB-C plug.
+
+NOMINAL PLANAR DIMENSIONS THAT MATCH
+- 0.50 mm contact-position grid; 0.25 mm contact width. USB-IF width tolerance
+  is +/-0.04 mm and contact positional tolerance is separately specified.
+- A1/A12/B1/B12 are GND; A4/A9/B4/B9 VBUS; A5 CC1; B5 CC2;
+  A6/B6 D+; A7/B7 D-. Assignments and mirrored bottom-side ordering agree.
+- Signal/CC tips x=103.45: 3.45 mm from Datum A, matching alternate drawing.
+- VBUS tips x=103.65: 0.20 mm ahead of signals, matching alternate drawing.
+- Ground tips x=104.00: 0.35 mm ahead of VBUS, matching alternate drawing.
+- Tongue front x=104.45: 4.45 mm from Datum A.
+- Tongue nominal width 6.690 mm; latch shoulders at x=101.7 and 103.2;
+  notch depth about 0.249 mm. Plan-view front corner chamfers 0.30 x 0.75 mm.
+- All contact copper starts at x=101.6. Per-pad mask openings retain full
+  contact lengths. The common opening starts at x=101.85 and is free of stray
+  tracks/vias. Ground fill is excluded from x=101.45 onward on both sides.
+These are CAD nominal comparisons, not validation of manufacturing tolerances.
+
+KNOWN FAILURES / MISSING FEATURES
+1. Thickness: Figure 3-1 Detail D, p.51, requires 0.70 +/-0.05 mm between
+   opposing contact surfaces. Current stackup is 0.035 + 0.730 + 0.035 =
+   0.800 mm, before any added contact finish. This exceeds the 0.750 mm maximum.
+   The 0.6 and 0.8 mm recommendations from the third-party footprint are
+   prototype advice, not proof of USB-IF dimensional compliance. Simply choosing
+   a nominal 0.6 mm finished board does not prove compliance either; actual
+   contact-to-contact finished thickness and tolerance must be controlled.
+2. Missing SBU contacts: p.64 requires all non-SuperSpeed contact positions in a
+   USB 2.0 receptacle, including A8 and B8. Table 3-5 says unused SBU must be
+   unconnected. The present 14-contact footprint omits both; it needs 16 physical
+   contacts for that interface requirement. The optional SBU omission for the
+   power-only receptacle does not apply to this USB data device.
+3. EMC return path: section 3.2.1 item 6 requires shell contacts, internal EMC
+   pads, or both. With no shell, internal shielding pads must connect to ground.
+   This board has neither a conductive shell-contact system nor the specified
+   exposed EMC pads. Masked ground fill and the four GND signal fingers do not
+   establish that required interface. The removed stray ground wedges were not
+   a correctly dimensioned EMC-pad implementation; do not restore them as a fix.
+4. Contact finish: current stackup says lead-free HASL. Section 3.8.2.1 is headed
+   Reference Materials (Informative) and says materials are performance-based,
+   but lists gold/nickel-palladium/nickel or gold/nickel contact-plating options.
+   HASL does not match those listed options, and no contact resistance, wear or
+   durability test has been performed. Do not describe HASL as validated contact
+   plating. ENIG alone also does not prove compliance with those stacks/tests.
+5. Tip and guidance: the planar chamfer matches, but Detail D's through-thickness
+   0.1 mm minimum x45-degree lead-in and burr-free contact edges have not been
+   specified or verified. Shell-less receptacles are expressly allowed in
+   section 3.2.1 item 8; lack of shell alone is NOT a violation. However the
+   guide/lead-in, effective shell geometry and mechanical tests still matter.
+   Current bare board has no surrounding alignment guide or enclosure.
+
+ADDITIONAL ELECTRICAL OBSERVATIONS
+R1/R2 are separate 5.1k 1% CC pulldowns to GND. Both VBUS pairs and both GND
+pairs are connected. D+ and D- duplicate contact pairs are joined. A centerline
+routing estimate gives 1.513 mm planar trace + one 0.8 mm via for D+ and
+2.884 mm planar trace + one 0.8 mm via for D-. Table 3-5 note 2 recommends
+maximum shorting trace length 3.5 mm. Planar lengths are below that; D- is
+3.684 mm when its via barrel is included, so shortening it below 3.5 mm total
+is prudent. This is not an impedance or signal-integrity validation.
+
+DISPOSITION
+Keep the existing PCB as a prototype review candidate, not a USB-IF-compliant
+connector or manufacturing release. Correct contact-surface thickness, add
+isolated SBU lands, design a proper EMC return, specify the lead-in/finish,
+and validate mating/durability before claiming compliance. These decisions
+conflict with assumptions behind the current 0.8 mm HASL Economy target;
+no thickness, finish, contact or routing changes were made during this review.

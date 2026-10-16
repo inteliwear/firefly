@@ -1,0 +1,16 @@
+JLCPCB assembly preferences - 16 October 2026
+
+User preference: lowest-cost two-layer, top-only assembly.
+Via drill: 0.25 mm, copper via land 0.45 mm (DRC validated).
+No optional X-ray inspection requested or included in the revised budget.
+JLCPCB may require QFN inspection independently of this preference. There is
+no factory waiver or accepted assembly quote yet.
+
+All fitted resistors and capacitors already use JLCPCB Basic parts:
+R1/R2/R4  5.1k, 0402    C25905
+R3        4.7k, 0402    C25900
+C1        100nF, 0402   C1525
+C2        1uF, 0402     C52923
+
+MCU, two RGB LEDs, switch, MOSFET and Schottky diode are Extended parts.
+This file records preferences only; it is not a submitted manufacturing order.

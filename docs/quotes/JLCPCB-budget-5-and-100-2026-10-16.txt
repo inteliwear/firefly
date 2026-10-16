@@ -1,0 +1,52 @@
+JLCPCB revised budget — 2026-10-16 (USD)
+Destination requested: USA; shipping remains a country-level calculator allowance.
+Estimate, not an accepted factory quote. No final Gerbers uploaded, no order placed.
+
+Current prototype: 9.5 x 9.5 mm, two layers, 0.8 mm, green, lead-free HASL,
+top-only Economy assembly, 0.25 mm via drills / 0.45 mm lands.
+Four Basic passive types; five Extended types; twelve fitted parts per board.
+No optional X-ray allowance. Factory waiver of mandatory QFN X-ray is NOT confirmed.
+
+Panel assumptions, not yet engineered or approved:
+5 units: five framed 20 x 20 mm panels, one board per panel.
+100 units: five 70 x 70 mm panels, twenty identical boards per panel.
+
+5 assembled boards:
+  PCB baseline: $5.40
+  Fitted components: $4.89
+  Setup $8.18 + stencil $1.53 + 5 feeders at $3.07: $25.06
+  Placement (52 joints/board): $0.42
+  Parts attrition/MOQ allowance: $8.00
+  Placement confirmation: $0.45
+  Manufacturing estimate: $44.22
+  US express shipping allowance: $31.44
+  Total excluding optional X-ray: $75.66 ($15.13/board)
+  If JLC requires QFN X-ray: add $8.20; total $83.86.
+
+100 assembled boards:
+  PCB baseline: $7.60
+  Fitted components: $64.81
+  Setup $8.18 + stencil $1.53 + 5 feeders at $3.07: $25.06
+  Placement (52 joints/board): $8.32
+  Parts attrition/MOQ allowance: $10.00
+  Placement confirmation: $0.45
+  Manufacturing estimate: $116.24
+  US express shipping allowance: $31.44
+  Total excluding optional X-ray: $147.68 ($1.48/board)
+  If JLC requires QFN X-ray: add $49.00; total $196.68.
+
+Assumptions and outstanding confirmation:
+- 0.25/0.45 mm vias are outside the published small-via surcharge condition, which applies to 0.20/0.25 mm holes with lands LESS THAN 0.45 mm. No small-via surcharge reserve included. Uploaded-Gerber pricing still controls.
+- Published PCBA policy requires QFN X-ray. A false catalogue xray_flag does not confirm a waiver. Requested no optional X-ray; mandatory cost shown separately.
+- Passive types were already Basic: no further savings attributed to that request.
+- Component prices use the saved live catalogue snapshot from today. A repeat refresh encountered network errors; no newer prices were substituted.
+- Panel engineering, fixtures, depaneling and connector-specific processing excluded.
+- Actual procurement losses, checkout taxes, assembled weight and ZIP-specific shipping remain unconfirmed. No coupon assumed.
+- Economy acceptance of the PCB-only connector is unconfirmed. Connector thickness, contact layout, finish and physical fit remain on engineering hold; see USB-IF-contact-review.txt. LED supplier land pattern also needs verification. This is not a production release.
+
+Sources:
+https://cart.jlcpcb.com/quote
+https://jlcpcb.com/help/article/pcb-assembly-price
+https://jlcpcb.com/capabilities/pcb-capabilities/
+https://jlcpcb.com/capabilities/pcb-assembly-capabilities
+Component snapshot: quote-parts-2026-10-16.json

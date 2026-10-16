@@ -1,0 +1,73 @@
+FireFLY - 9.5 mm CH32X035 board
+
+USB-IF REVIEW HOLD: Known connector mismatches found on 16 October.
+Read docs/reviews/USB-IF-contact-review.txt before fabrication. DRC does not validate these.
+
+CURRENT REVIEW DESIGN — 16 October 2026
+
+Open hardware/FireFLY.kicad_pro or hardware/FireFLY.kicad_pcb in KiCad 10.
+The active hardware folder supersedes the older two-layer, clear-connector and four-layer trials.
+
+9.5 x 9.5 mm overall including the connector tongue; 0.8 mm, two copper layers.
+12 fitted parts, all on the top. No component body or solder land enters the
+connector insertion zone x >= 100 mm. Standard through vias: 0.45 / 0.25 mm.
+The 0402 parts and all other component bodies have at least 0.15 mm separation.
+
+Latest correction: ground fill is excluded from the contact region on BOTH
+copper layers, starting at x=101.45 mm. The broad solder-mask opening begins
+at x=101.85 mm; individual pad apertures preserve the original full contact
+lengths. The rear strip between contacts is masked to cover routing/via
+transitions. Copper pad sizes, locations, nets and board outline are unchanged.
+The contact routing keepout is a board rule area, rather than the incorrectly
+positioned embedded footprint rule area in earlier files.
+
+CHECKS
+KiCad DRC: zero violations, zero unconnected items (reports/drc.json).
+Independent copper/mask audit: no exposed ground fill and no stray tracks or
+vias in the common contact opening, both sides (reports/contact-audit.json).
+Schematic and PCB net assignments agree. No via drill intersects top paste.
+Top and bottom 3D renders and STEP model regenerated after this correction.
+
+PIN MAP
+D0 PA3 (U1 pin 5); D1 PA6 (8); D2 PB0 (10); D3 PB3 (12); D4 PC19 (16).
+Touch: PB1 / ADC9 (11). Upper LED D2: PA4 (6). Lower LED D1: PB11 (13).
+LEDs use separate GPIOs; their DO outputs are unused. Configure PC19 as GPIO.
+VCC is the VSYS rail; BAT is the battery input; GND is common ground.
+Eight bottom pads: seven are 1.0 x 1.1 mm, D4 is 1.0 x 0.9 mm.
+Four rows have 2.633333 mm pitch. Touch electrode is 1.5 mm and masked.
+
+MANUFACTURING STATUS
+Engineering prototype, not a production release. Target is JLCPCB Economy,
+2-layer 0.8 mm green HASL, top-only assembly. The small board needs panelization.
+Supplier review of the PCB-only contact finish and panel/assembly geometry is
+still required; Economy acceptance is not confirmed. No hardware fit, USB,
+battery, touch or LED operation has been tested. The trimmed PCB connector
+needs a physical fit test with cables. Do not use older fabrication exports.
+Part sourcing in hardware/data/bom.json is from 15 October; recheck stock before ordering.
+
+FILES
+Paths below are relative to the repository root.
+docs/renders/review-top.png and review-bottom.png: 3D views.
+hardware/exports/FireFLY.step: assembled model.
+hardware/: active KiCad project, local libraries, and component models.
+archive/development/: preserved earlier boards and routing experiments.
+
+DOCUMENTATION UPDATE - 16 October 2026
+Readable KiCad schematic grouped into six functional sections; original symbol
+UUIDs retained. KiCad ERC: zero violations. Schematic netlist matches PCB.
+Visual guide: docs/pdf/FireFLY-visual-guide.pdf (four US Letter pages).
+Circuit sheet: docs/pdf/FireFLY-schematic.pdf (A3 vector drawing).
+Standalone pinout: docs/pinout/pinout.svg and docs/pinout/pinout.png.
+
+COST UPDATE
+Via drills enlarged from 0.20 to 0.25 mm, retaining 0.45 mm lands (0.10 mm
+annular ring). JLCPCB published surcharge applies to 0.20/0.25 mm drills with
+lands smaller than 0.45 mm. Do not select the calculator 0.25/(0.35/0.40)
+option as though it described this board. Factory quote remains unconfirmed.
+All resistors and capacitors are Basic parts. No optional QFN X-ray requested;
+mandatory factory inspection is not waived. See manufacturing/jlcpcb/assembly-preferences.txt.
+
+Final enlarged-via audit: 35 vias, 0.25 mm drills / 0.45 mm lands.
+Small centre adjustments (all under 0.081 mm) clear solder-paste openings.
+Final KiCad DRC: zero violations, zero unconnected items.
+Independent paste, placement and connector-contact audits passed.
