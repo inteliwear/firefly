@@ -2,6 +2,7 @@ PASS: KiCad DRC: 0 violations, 0 unconnected items.
 PASS: scripts/validate_final.py.
 Touch electrode: 1.5 mm diameter, masked bottom copper, at (97.60, 100.15) mm.
 Pad-area midpoint: (97.50, 100.00) mm; residual offset clears adjacent vias.
-Perimeter label bounding boxes centered vertically on pad rows, with 0.18 mm inward gap.
+Perimeter label visible stroke outlines centered vertically on pad rows, with 0.13 mm inward gap.
+Underside wordmark enlarged to 0.58 x 1.00 mm font size, positioned to clear the board edge.
 Copper layers: 2; thickness: 0.8 mm; 35 vias at 0.45/0.25 mm; top-only assembly.
 All existing USB and LED manufacturing review holds remain.

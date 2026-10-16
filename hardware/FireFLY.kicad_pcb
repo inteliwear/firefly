@@ -4559,20 +4559,8 @@
 			)
 		)
 	)
-	(gr_text "D0"
-		(at 96.817916 96.05 0)
-		(layer "B.SilkS")
-		(uuid "23761d2d-a12a-44ec-926d-a0ec3026804d")
-		(effects
-			(font
-				(size 0.8 0.35)
-				(thickness 0.12)
-			)
-			(justify mirror)
-		)
-	)
 	(gr_text "D1"
-		(at 96.817916 98.683333 0)
+		(at 96.64791 98.719478 0)
 		(layer "B.SilkS")
 		(uuid "d16d03be-67f2-480b-b57e-212962e0de29")
 		(effects
@@ -4583,8 +4571,20 @@
 			(justify mirror)
 		)
 	)
+	(gr_text "D0"
+		(at 96.648751 96.086145 0)
+		(layer "B.SilkS")
+		(uuid "23761d2d-a12a-44ec-926d-a0ec3026804d")
+		(effects
+			(font
+				(size 0.8 0.35)
+				(thickness 0.12)
+			)
+			(justify mirror)
+		)
+	)
 	(gr_text "D2"
-		(at 96.817916 101.316666 0)
+		(at 96.648751 101.352811 0)
 		(layer "B.SilkS")
 		(uuid "cf402c91-c3d0-4d1c-9c8a-36f8e47119d0")
 		(effects
@@ -4596,7 +4596,7 @@
 		)
 	)
 	(gr_text "D3"
-		(at 96.817916 103.95 0)
+		(at 96.648751 103.986145 0)
 		(layer "B.SilkS")
 		(uuid "2cba88e9-6ae4-40db-9a81-4678c26b196f")
 		(effects
@@ -4608,7 +4608,7 @@
 		)
 	)
 	(gr_text "GND"
-		(at 97.990416 103.95 0)
+		(at 98.159584 103.986145 0)
 		(layer "B.SilkS")
 		(uuid "bdecf997-99f3-4bc6-ad71-6e28934c0acf")
 		(effects
@@ -4620,7 +4620,7 @@
 		)
 	)
 	(gr_text "VCC"
-		(at 98.02375 96.05 0)
+		(at 98.159642 96.086145 0)
 		(layer "B.SilkS")
 		(uuid "436bf221-05ec-4956-91e6-738fbe9e4943")
 		(effects
@@ -4632,7 +4632,7 @@
 		)
 	)
 	(gr_text "BAT"
-		(at 98.065416 101.316666 0)
+		(at 98.251251 101.352811 0)
 		(layer "B.SilkS")
 		(uuid "85e4ae3b-2bb4-4375-832d-03870c3f4979")
 		(effects
@@ -4644,7 +4644,7 @@
 		)
 	)
 	(gr_text "D4"
-		(at 98.182083 98.683333 0)
+		(at 98.367918 98.738497 0)
 		(layer "B.SilkS")
 		(uuid "d91da667-c1b3-43a5-974b-edf1f9eb8b69")
 		(effects
@@ -4656,12 +4656,12 @@
 		)
 	)
 	(gr_text "FireFLY"
-		(at 100.65 101.87 90)
+		(at 100.65 101.5 90)
 		(layer "B.SilkS")
 		(uuid "f4f53f1b-c183-4be4-ac94-236a55d2abc2")
 		(effects
 			(font
-				(size 0.8 0.42)
+				(size 1 0.58)
 				(thickness 0.12)
 				(italic yes)
 			)

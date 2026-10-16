@@ -6,5 +6,6 @@ FireFLY-CPL.csv: 12 top-side placements. KiCad absolute coordinates in mm, X rig
 Both variants are single boards, not assembly panels. The same BOM/CPL applies to both because component positions are unchanged.
 Existing LED land-pattern and USB connector review holds remain unresolved.
 
-Top and bottom FireFLY wordmarks share the same board position and rotation.
+Top and bottom FireFLY wordmarks occupy the same connector-base strip.
+The enlarged underside wordmark is shifted 0.37 mm along the strip to clear the edge.
 Bottom silkscreen and both ZIP variants updated 2026-10-16.

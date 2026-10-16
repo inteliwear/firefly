@@ -85,3 +85,8 @@ remaining offset from the pad-area center clears adjacent D2 and CC2 vias.
 All eight labels are vertically centered on their pads, with a 0.18 mm inward
 gap. Both board variants, copper/silk exports and ZIP packages are updated.
 KiCad DRC: zero violations and zero unconnected items.
+
+OPTICAL LABEL REFINEMENT - 16 October 2026
+Pad labels now use the actual stroke outlines for vertical centering, with a
+0.13 mm ink-to-pad gap. Bottom FireFLY enlarged from 0.42 x 0.80 mm to
+0.58 x 1.00 mm, at (100.65, 101.50) mm to clear the edge. DRC remains clear.
