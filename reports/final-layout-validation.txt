@@ -19,3 +19,9 @@ Existing USB and LED review holds remain.
 silkscreen layers at (100.65, 97.66) mm. Overall diameter 0.92 mm,
 0.12 mm round-ended strokes. Copper, placements and outline unchanged.
 KiCad DRC remains 0 violations / 0 unconnected items.
+
+2026-10-16 symmetric LEDs / panel: D1 (96,103.93), D2 (96,96.07) mm,
+mirrored about y=100 mm. Q1 (98.22,103.55) mm. One GND via relocated
+to (96.73,104.32) mm. LED1 data/power/GND escape rerouted.
+Single board and 16-up 58 x 58 mm panel: DRC 0 violations / 0 unconnected.
+Gerbers, drills, BOM/CPL, STEP, geometry and website model refreshed.
