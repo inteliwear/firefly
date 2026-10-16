@@ -98,3 +98,8 @@ Q1 moved from (98.35, 103.65) to (98.31, 103.61) mm for edge/paste clearance;
 CPL files and both manufacturing ZIP variants updated.
 KiCad DRC: 0 violations, 0 unconnected items; independent layout validation passes.
 Existing USB and LED review holds remain.
+
+2026-10-16 logo revision: rounded eight-ray website spark added to both
+silkscreen layers at (100.65, 97.66) mm. Overall diameter 0.92 mm,
+0.12 mm round-ended strokes. Copper, placements and outline unchanged.
+KiCad DRC remains 0 violations / 0 unconnected items.
