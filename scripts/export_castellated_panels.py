@@ -68,7 +68,7 @@ JLCPCB lists 5 mm minimum mouse-bite tab width, 0.5–0.8 mm holes,
 These dimensional checks do not constitute acceptance of tip-only support.
 https://jlcpcb.com/help/article/panelizing-your-pcb-for-assembly
 ''')
-files=sorted(f for f in gerbers.iterdir() if f.is_file())
+files=sorted(f for f in gerbers.iterdir() if f.is_file() and not f.name.startswith('.'))
 for kind in ['Gerbers','assembly']:
  zip_path=out/f'{name}-{kind}.zip'
  with zipfile.ZipFile(zip_path,'w',zipfile.ZIP_DEFLATED) as z:
@@ -78,6 +78,6 @@ for kind in ['Gerbers','assembly']:
  with zipfile.ZipFile(zip_path) as z:
   assert z.testzip() is None
   for leaf in z.namelist():assert z.read(leaf)==((gerbers/leaf) if kind=='Gerbers' else (out/leaf)).read_bytes()
-manifest={str(f.relative_to(out)):hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(out.rglob('*')) if f.is_file() and f.suffix not in ['.kicad_prl','.lck']}
+manifest={str(f.relative_to(out)):hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(out.rglob('*')) if f.is_file() and not f.name.startswith('.') and f.suffix not in ['.kicad_prl','.lck']}
 (report/'manufacturing-sha256.json').write_text(json.dumps(manifest,indent=2)+'\n')
 print(f'Exported and verified {n} x {n} panel archives.')
