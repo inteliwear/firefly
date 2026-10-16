@@ -9,3 +9,11 @@ Existing LED land-pattern and USB connector review holds remain unresolved.
 Top and bottom FireFLY wordmarks occupy the same connector-base strip.
 The enlarged underside wordmark is shifted 0.37 mm along the strip to clear the edge.
 Bottom silkscreen and both ZIP variants updated 2026-10-16.
+
+2026-10-16 rounded-outline revision: all four body corners use R0.60 mm arcs.
+Six marked connector transitions have nominal R0.10 mm in-plane fillets.
+The 9.5 x 9.5 mm envelope and USB contact copper are unchanged.
+Q1 moved from (98.35, 103.65) to (98.31, 103.61) mm for edge/paste clearance;
+CPL files and both manufacturing ZIP variants updated.
+KiCad DRC: 0 violations, 0 unconnected items; independent layout validation passes.
+Existing USB and LED review holds remain.

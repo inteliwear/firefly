@@ -36,6 +36,14 @@ def pads(board):
  return sorted((p.GetNumber(),p.GetPosition().x,p.GetPosition().y,p.GetSize().x,p.GetSize().y,p.GetNetname(),p.GetLayerSet().FmtBin()) for p in j.Pads())
 assert pads(orig)==pads(b),'USB contacts changed'
 def edges(board):
- return sorted((d.GetShape(),d.GetStart().x,d.GetStart().y,d.GetEnd().x,d.GetEnd().y) for d in board.GetDrawings() if d.GetLayer()==k.Edge_Cuts)
-assert edges(orig)==edges(b),'Outline changed'
-print('PASS: two layers, 0.8 mm, eight bottom pads, top-only assembly, 0.45/0.25 vias, no drills in solder paste, masked 1.5 mm touch electrode, matching schematic/PCB nets, unchanged outline and USB contacts.')
+ result=[]
+ for d in board.GetDrawings():
+  if d.GetLayer()!=k.Edge_Cuts:continue
+  mid=d.GetArcMid() if d.GetShape()==k.SHAPE_T_ARC else k.VECTOR2I(0,0)
+  result.append([int(d.GetShape()),d.GetStart().x,d.GetStart().y,d.GetEnd().x,d.GetEnd().y,mid.x,mid.y])
+ return sorted(result)
+# The contact fixture remains historical; the outline was separately rounded
+# at the user's request without changing the contact positions or dimensions.
+approved=json.loads((ROOT/'scripts/fixtures/rounded-outline.json').read_text())
+assert edges(b)==approved['edges_nm'],'Outline differs from approved rounded revision'
+print('PASS: two layers, 0.8 mm, eight bottom pads, top-only assembly, 0.45/0.25 vias, no drills in solder paste, masked 1.5 mm touch electrode, matching schematic/PCB nets, approved rounded outline and unchanged USB contacts.')

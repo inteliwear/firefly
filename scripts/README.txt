@@ -26,3 +26,6 @@ Restores custom STEP component colors from matching local WRL models.
 The website hosts model-viewer 4.4.0 locally with its Apache-2.0 license.
 The web export omits via holes in a temporary presentation copy only.
 The active PCB and manufacturing files keep all vias.
+
+Rounded-outline regression fixture: fixtures/rounded-outline.json.
+USB contact dimensions still compare against the historical connector fixture.

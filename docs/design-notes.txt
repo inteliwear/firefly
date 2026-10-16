@@ -90,3 +90,11 @@ OPTICAL LABEL REFINEMENT - 16 October 2026
 Pad labels now use the actual stroke outlines for vertical centering, with a
 0.13 mm ink-to-pad gap. Bottom FireFLY enlarged from 0.42 x 0.80 mm to
 0.58 x 1.00 mm, at (100.65, 101.50) mm to clear the edge. DRC remains clear.
+
+2026-10-16 rounded-outline revision: all four body corners use R0.60 mm arcs.
+Six marked connector transitions have nominal R0.10 mm in-plane fillets.
+The 9.5 x 9.5 mm envelope and USB contact copper are unchanged.
+Q1 moved from (98.35, 103.65) to (98.31, 103.61) mm for edge/paste clearance;
+CPL files and both manufacturing ZIP variants updated.
+KiCad DRC: 0 violations, 0 unconnected items; independent layout validation passes.
+Existing USB and LED review holds remain.

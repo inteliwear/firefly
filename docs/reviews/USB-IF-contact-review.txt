@@ -83,3 +83,8 @@ isolated SBU lands, design a proper EMC return, specify the lead-in/finish,
 and validate mating/durability before claiming compliance. These decisions
 conflict with assumptions behind the current 0.8 mm HASL Economy target;
 no thickness, finish, contact or routing changes were made during this review.
+
+2026-10-16: user-requested nominal R0.10 mm in-plane fillets added at six
+connector shoulder/tip transitions. Contact positions and dimensions unchanged.
+This changes the board outline; it does not establish a through-thickness bevel,
+mechanical fit, or USB-IF compliance. Existing connector review holds remain.
