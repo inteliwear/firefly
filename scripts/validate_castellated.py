@@ -40,7 +40,8 @@ for f in fs.values():
  if not f.GetReference().startswith('TP'):continue
  p=list(f.Pads())[0]
  assert p.GetAttribute()==k.PAD_ATTRIB_PTH and p.GetProperty()==k.PAD_PROP_CASTELLATED
- assert abs(k.ToMM(p.GetDrillSize().x)-.6)<1e-6 and abs(k.ToMM(p.GetSize().x)-1.1)<1e-6
+ assert abs(k.ToMM(p.GetDrillSize().x)-.6)<1e-6 and abs(k.ToMM(p.GetSize(k.F_Cu).x)-1.1)<1e-6
+ assert abs(k.ToMM(p.GetSize(k.B_Cu).x)-1.4)<1e-6
  assert all(p.IsOnLayer(layer) for layer in [k.F_Cu,k.B_Cu,k.F_Mask,k.B_Mask])
  assert not p.IsOnLayer(k.F_Paste)
  x,y=k.ToMM(p.GetPosition().x),k.ToMM(p.GetPosition().y)
@@ -54,5 +55,5 @@ assert abs(rear[0]+rear[3]-200)<1e-5 and abs(rear[1]+rear[2]-200)<1e-5
 bb=b.GetBoardEdgesBoundingBox()
 stroke=max(k.ToMM(d.GetWidth()) for d in b.GetDrawings() if d.GetLayer()==k.Edge_Cuts)
 assert abs(k.ToMM(bb.GetWidth())-stroke-10)<.002 and abs(k.ToMM(bb.GetHeight())-stroke-10)<.002
-print('PASS: 10 x 10 mm, two layers, 0.8 mm, eight castellations on three edges, symmetric 2 mm side pairs, 0.6 mm drills / 0.25 mm rings, top-only assembly, 0.45/0.25 vias, no drills in solder paste, matching schematic nets, unchanged USB contacts.',flush=True)
+print('PASS: 10 x 10 mm, two layers, 0.8 mm, eight castellations on three edges, symmetric 2 mm side pairs, 0.6 mm drills / 0.25 mm top and 0.40 mm bottom rings, top-only assembly, 0.45/0.25 vias, no drills in solder paste, matching schematic nets, unchanged USB contacts.',flush=True)
 os._exit(0)

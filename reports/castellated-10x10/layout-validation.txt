@@ -1,1 +1,1 @@
-PASS: 10 x 10 mm, two layers, 0.8 mm, eight castellations on three edges, symmetric 2 mm side pairs, 0.6 mm drills / 0.25 mm rings, top-only assembly, 0.45/0.25 vias, no drills in solder paste, matching schematic nets, unchanged USB contacts.
+PASS: 10 x 10 mm, two layers, 0.8 mm, eight castellations on three edges, symmetric 2 mm side pairs, 0.6 mm drills / 0.25 mm top and 0.40 mm bottom rings, top-only assembly, 0.45/0.25 vias, no drills in solder paste, matching schematic nets, unchanged USB contacts.

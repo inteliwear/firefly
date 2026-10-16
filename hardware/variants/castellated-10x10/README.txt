@@ -4,8 +4,8 @@ Eight plated half-holes on the three free edges; the USB tongue is unchanged.
 Overall board envelope including tongue: 10.0 x 10.0 mm. Two copper layers,
 0.8 mm board thickness. This is a separate variant of the 9.5 mm solder-pad PCB.
 
-Contact construction: 0.6 mm plated drill, 1.1 mm copper diameter, 0.25 mm
-annular ring. Drill centers lie on the routed board outline. Copper and mask
+Contact construction: 0.6 mm plated drill. Top copper diameter is 1.1 mm
+(0.25 mm ring); bottom copper diameter is 1.4 mm (0.40 mm ring). Drill centers lie on the routed board outline. Copper and mask
 openings are on both faces; no paste on the castellations. Side pairs have
 2.0 mm pitch and now align across the board, centered on the component body.
 The four contacts opposite USB have 2.333333 mm pitch.
