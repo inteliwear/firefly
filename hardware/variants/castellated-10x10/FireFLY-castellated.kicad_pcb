@@ -4324,13 +4324,13 @@
 		)
 	)
 	(gr_text "FireFLY"
-		(at 100.45 100.762501 90)
+		(at 100.3 100.807501 90)
 		(layer "B.SilkS")
 		(uuid "2c468755-f8a9-4d2c-b7e5-61b3c8953fd2")
 		(effects
 			(font
-				(size 1 0.82)
-				(thickness 0.12)
+				(size 1.4 0.9)
+				(thickness 0.15)
 				(italic yes)
 			)
 			(justify mirror)
