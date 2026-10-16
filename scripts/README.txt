@@ -18,3 +18,11 @@ build_readable_schematic.py regenerates the native schematic and symbol library;
 it saves the first previous schematic under hardware/.history/.
 build_visual_guide.py generates docs/pdf/FireFLY-visual-guide.pdf using ReportLab.
 Generator scripts overwrite their outputs; run only when regeneration is intended.
+
+WEB 3D MODEL
+python3 scripts/export_web_model.py
+Exports the active board to website/dist/assets/FireFLY.glb using KiCad 10.
+Restores custom STEP component colors from matching local WRL models.
+The website hosts model-viewer 4.4.0 locally with its Apache-2.0 license.
+The web export omits via holes in a temporary presentation copy only.
+The active PCB and manufacturing files keep all vias.
