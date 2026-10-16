@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.4*%
-%TF.CreationDate,2026-10-16T10:53:08-07:00*%
+%TF.CreationDate,2026-10-16T11:36:36-07:00*%
 %TF.ProjectId,FireFLY-panel-3x3,46697265-464c-4592-9d70-616e656c2d33,rev?*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Soldermask,Top*%
 %TF.FilePolarity,Negative*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.4) date 2026-10-16 10:53:08*
+G04 Created by KiCad (PCBNEW 10.0.4) date 2026-10-16 11:36:36*
 %MOMM*%
 %LPD*%
 G01*
