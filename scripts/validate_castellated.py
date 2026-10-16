@@ -45,8 +45,14 @@ for f in fs.values():
  assert not p.IsOnLayer(k.F_Paste)
  x,y=k.ToMM(p.GetPosition().x),k.ToMM(p.GetPosition().y)
  assert min(abs(x-94.45),abs(y-95),abs(y-105))<1e-5
+# Side contacts are mirrored across the body centerline, with matching 2 mm pitch.
+for ref,position in {'TP5':(96.225,95), 'TP1':(98.225,95), 'TP9':(96.225,105), 'TP10':(98.225,105)}.items():
+ p=fs[ref].GetPosition()
+ assert all(abs(k.ToMM(v)-target)<1e-5 for v,target in zip(p,position)),(ref,position)
+rear=[k.ToMM(fs[ref].GetPosition().y) for ref in ['TP6','TP2','TP3','TP4']]
+assert abs(rear[0]+rear[3]-200)<1e-5 and abs(rear[1]+rear[2]-200)<1e-5
 bb=b.GetBoardEdgesBoundingBox()
 stroke=max(k.ToMM(d.GetWidth()) for d in b.GetDrawings() if d.GetLayer()==k.Edge_Cuts)
 assert abs(k.ToMM(bb.GetWidth())-stroke-10)<.002 and abs(k.ToMM(bb.GetHeight())-stroke-10)<.002
-print('PASS: 10 x 10 mm, two layers, 0.8 mm, eight castellations on three edges, 0.6 mm drills / 0.25 mm rings, top-only assembly, 0.45/0.25 vias, no drills in solder paste, matching schematic nets, unchanged USB contacts.',flush=True)
+print('PASS: 10 x 10 mm, two layers, 0.8 mm, eight castellations on three edges, symmetric 2 mm side pairs, 0.6 mm drills / 0.25 mm rings, top-only assembly, 0.45/0.25 vias, no drills in solder paste, matching schematic nets, unchanged USB contacts.',flush=True)
 os._exit(0)

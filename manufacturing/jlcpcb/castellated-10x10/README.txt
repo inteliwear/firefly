@@ -7,7 +7,15 @@ Overall board envelope including tongue: 10.0 x 10.0 mm. Two copper layers,
 Contact construction: 0.6 mm plated drill, 1.1 mm copper diameter, 0.25 mm
 annular ring. Drill centers lie on the routed board outline. Copper and mask
 openings are on both faces; no paste on the castellations. Side pairs have
-2.0 mm pitch; the four contacts opposite USB have 2.333333 mm pitch.
+2.0 mm pitch and now align across the board, centered on the component body.
+The four contacts opposite USB have 2.333333 mm pitch.
+
+Placement revision: C1 moves 0.10 mm inward; D3 moves 0.08 mm inward
+and 0.04 mm along its edge. Q1 and the adjacent resistors move 0.045 mm
+inward, limited by the switch courtyard. R3, R4 and C2 retain their positions
+to preserve power/boot routing and standard vias. The LEDs retain their
+symmetric placement. USB outline tessellation is cleaned within 0.003 mm;
+the contact geometry and overall dimensions are unchanged.
 
 Pinout, direct underside view with USB pointing upward:
 
