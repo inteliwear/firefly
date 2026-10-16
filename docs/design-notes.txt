@@ -77,3 +77,11 @@ Bottom FireFLY wordmark moved to the top wordmark position (100.65, 101.87 mm),
 90 degrees, retaining underside mirroring. Copper, parts and outline unchanged.
 Both prototype and quote-only fabrication packages contain the revised bottom
 silkscreen. KiCad DRC and ERC remain clear; prior manufacturing holds remain.
+
+BOTTOM LAYOUT REFINEMENT - 16 October 2026
+Touch electrode moved from (97.475, 100.400) to (97.600, 100.150) mm.
+It remains 1.5 mm, masked and connected through its existing via. The small
+remaining offset from the pad-area center clears adjacent D2 and CC2 vias.
+All eight labels are vertically centered on their pads, with a 0.18 mm inward
+gap. Both board variants, copper/silk exports and ZIP packages are updated.
+KiCad DRC: zero violations and zero unconnected items.
