@@ -1,0 +1,18 @@
+{
+  "FireFLY-castellated-10x10-prototype-Gerbers.zip": "d9e2b50b9507f9361e24f894541e9a6f0e55fe7c33e0ea6c12b7c15cdb72bb56",
+  "FireFLY-castellated-10x10-prototype-assembly.zip": "bdabe19e1386edcbda8aea785fa795287bc57881b905fc60ed88e1db94258698",
+  "FireFLY-castellated-BOM.csv": "a1ce128f444a84ec4fe56bbb6f118b31ef74786c121959bdc689c9447df8f1f3",
+  "FireFLY-castellated-CPL.csv": "503557ae4e477bedc72843aa6876497d3114900be2114336a5614863e7d205ec",
+  "README.txt": "183be0b150e2c92da8d9998a77c39573aee4031599d7ebdfd44a884294fd7804",
+  "gerbers/FireFLY-castellated-B_Cu.gbl": "57ea28ef1a39756e28386bd7832023fb32c0756fe93305c5d3de88a0c659aed3",
+  "gerbers/FireFLY-castellated-B_Mask.gbs": "52403ae1a2fed8e1b8847348ff2fc66b71483cade26cde7f9bbdeab24b85457b",
+  "gerbers/FireFLY-castellated-B_Silkscreen.gbo": "3b57fbeb7dea3d1aa58ae3187bbfac777a7b340c4dc17f994af7d08ace90f6ee",
+  "gerbers/FireFLY-castellated-Edge_Cuts.gm1": "b648914c88381724281165d09ad64d4c3802b4438e6a70108861b005edbffc99",
+  "gerbers/FireFLY-castellated-F_Cu.gtl": "8caf31ba1c85d042ae7d0e9be10e5c8dfdee3f3a7824c33ce47861d9172dd88b",
+  "gerbers/FireFLY-castellated-F_Mask.gts": "28b7c1e0e53990f4ab796b68af5e9d07499506963c82db0678761ab22cc6ad82",
+  "gerbers/FireFLY-castellated-F_Paste.gtp": "4f0983470e93f2d5d0e61724d65eb1a3fe897dfda09d777f79257a7eed2a45fc",
+  "gerbers/FireFLY-castellated-F_Silkscreen.gto": "142126b5133f8763d28d7606fdc10fa9240408407a6610c8c8cf4876a32e88c0",
+  "gerbers/FireFLY-castellated-NPTH.drl": "02249bd57167fa4def8ee601e93bd4058aa1e92b996d75a3f3ff057522648f38",
+  "gerbers/FireFLY-castellated-PTH.drl": "48cb988918194234ae9d447ce9544150c4c4c5d2356359633b2b0341caddff75",
+  "gerbers/FireFLY-castellated-job.gbrjob": "9ee10d339889815eab78c630a94959b8a8f6f3e294eb216f8fa2efe74a924d3f"
+}

@@ -1,0 +1,606 @@
+{
+  "D3": {
+    "x_mm": 98.75,
+    "y_mm": 95.85,
+    "angle_deg": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "VSYS",
+        "x_mm": 98.05,
+        "y_mm": 95.85
+      },
+      {
+        "number": "2",
+        "net": "VBUS",
+        "x_mm": 99.45,
+        "y_mm": 95.85
+      }
+    ]
+  },
+  "D2": {
+    "x_mm": 95.9,
+    "y_mm": 96.27,
+    "angle_deg": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "VSYS",
+        "x_mm": 95.5,
+        "y_mm": 96.67
+      },
+      {
+        "number": "2",
+        "net": "LED2_IN",
+        "x_mm": 95.9,
+        "y_mm": 96.27
+      },
+      {
+        "number": "3",
+        "net": "GND",
+        "x_mm": 95.5,
+        "y_mm": 95.87
+      },
+      {
+        "number": "4",
+        "net": "NC_LED2_DO",
+        "x_mm": 96.3,
+        "y_mm": 96.67
+      },
+      {
+        "number": "5",
+        "net": "GND",
+        "x_mm": 96.3,
+        "y_mm": 95.87
+      }
+    ]
+  },
+  "C2": {
+    "x_mm": 95.425,
+    "y_mm": 100.45,
+    "angle_deg": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "VSYS",
+        "x_mm": 95.425,
+        "y_mm": 100.89
+      },
+      {
+        "number": "2",
+        "net": "GND",
+        "x_mm": 95.425,
+        "y_mm": 100.01
+      }
+    ]
+  },
+  "R2": {
+    "x_mm": 98.75,
+    "y_mm": 102.2,
+    "angle_deg": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "CC1",
+        "x_mm": 99.19,
+        "y_mm": 102.2
+      },
+      {
+        "number": "2",
+        "net": "GND",
+        "x_mm": 98.31,
+        "y_mm": 102.2
+      }
+    ]
+  },
+  "R3": {
+    "x_mm": 95.425,
+    "y_mm": 102.0,
+    "angle_deg": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "VSYS",
+        "x_mm": 95.425,
+        "y_mm": 101.56
+      },
+      {
+        "number": "2",
+        "net": "BOOT_PULL",
+        "x_mm": 95.425,
+        "y_mm": 102.44
+      }
+    ]
+  },
+  "J1": {
+    "x_mm": 100.0,
+    "y_mm": 100.0,
+    "angle_deg": 0.0,
+    "pads": [
+      {
+        "number": "A1",
+        "net": "GND",
+        "x_mm": 102.8,
+        "y_mm": 102.75
+      },
+      {
+        "number": "A4",
+        "net": "VBUS",
+        "x_mm": 102.625,
+        "y_mm": 101.25
+      },
+      {
+        "number": "A5",
+        "net": "CC1",
+        "x_mm": 102.525,
+        "y_mm": 100.75
+      },
+      {
+        "number": "A6",
+        "net": "USB_DP",
+        "x_mm": 102.525,
+        "y_mm": 100.25
+      },
+      {
+        "number": "A7",
+        "net": "USB_DM",
+        "x_mm": 102.525,
+        "y_mm": 99.75
+      },
+      {
+        "number": "A9",
+        "net": "VBUS",
+        "x_mm": 102.625,
+        "y_mm": 98.75
+      },
+      {
+        "number": "A12",
+        "net": "GND",
+        "x_mm": 102.8,
+        "y_mm": 97.25
+      },
+      {
+        "number": "B1",
+        "net": "GND",
+        "x_mm": 102.8,
+        "y_mm": 97.25
+      },
+      {
+        "number": "B4",
+        "net": "VBUS",
+        "x_mm": 102.625,
+        "y_mm": 98.75
+      },
+      {
+        "number": "B5",
+        "net": "CC2",
+        "x_mm": 102.525,
+        "y_mm": 99.25
+      },
+      {
+        "number": "B6",
+        "net": "USB_DP",
+        "x_mm": 102.525,
+        "y_mm": 99.75
+      },
+      {
+        "number": "B7",
+        "net": "USB_DM",
+        "x_mm": 102.525,
+        "y_mm": 100.25
+      },
+      {
+        "number": "B9",
+        "net": "VBUS",
+        "x_mm": 102.625,
+        "y_mm": 101.25
+      },
+      {
+        "number": "B12",
+        "net": "GND",
+        "x_mm": 102.8,
+        "y_mm": 102.75
+      }
+    ]
+  },
+  "Q1": {
+    "x_mm": 98.22,
+    "y_mm": 103.55,
+    "angle_deg": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "VBUS",
+        "x_mm": 99.1075,
+        "y_mm": 104.2
+      },
+      {
+        "number": "2",
+        "net": "VSYS",
+        "x_mm": 99.1075,
+        "y_mm": 102.9
+      },
+      {
+        "number": "3",
+        "net": "BAT+",
+        "x_mm": 97.3325,
+        "y_mm": 103.55
+      }
+    ]
+  },
+  "R4": {
+    "x_mm": 95.425,
+    "y_mm": 98.9,
+    "angle_deg": 90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "VBUS",
+        "x_mm": 95.425,
+        "y_mm": 99.34
+      },
+      {
+        "number": "2",
+        "net": "GND",
+        "x_mm": 95.425,
+        "y_mm": 98.46
+      }
+    ]
+  },
+  "D1": {
+    "x_mm": 95.9,
+    "y_mm": 103.73,
+    "angle_deg": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "VSYS",
+        "x_mm": 96.3,
+        "y_mm": 103.33
+      },
+      {
+        "number": "2",
+        "net": "LED1_IN",
+        "x_mm": 95.9,
+        "y_mm": 103.73
+      },
+      {
+        "number": "3",
+        "net": "GND",
+        "x_mm": 96.3,
+        "y_mm": 104.13
+      },
+      {
+        "number": "4",
+        "net": "NC_LED1_DO",
+        "x_mm": 95.5,
+        "y_mm": 103.33
+      },
+      {
+        "number": "5",
+        "net": "GND",
+        "x_mm": 95.5,
+        "y_mm": 104.13
+      }
+    ]
+  },
+  "C1": {
+    "x_mm": 95.35,
+    "y_mm": 97.5,
+    "angle_deg": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "VSYS",
+        "x_mm": 94.95,
+        "y_mm": 97.5
+      },
+      {
+        "number": "2",
+        "net": "GND",
+        "x_mm": 95.75,
+        "y_mm": 97.5
+      }
+    ]
+  },
+  "U1": {
+    "x_mm": 98.175,
+    "y_mm": 98.42,
+    "angle_deg": -90.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "VSYS",
+        "x_mm": 98.975,
+        "y_mm": 97.02
+      },
+      {
+        "number": "2",
+        "net": "NC_PA0",
+        "x_mm": 98.575,
+        "y_mm": 97.02
+      },
+      {
+        "number": "3",
+        "net": "NC_PA1",
+        "x_mm": 98.175,
+        "y_mm": 97.02
+      },
+      {
+        "number": "4",
+        "net": "D4",
+        "x_mm": 97.775,
+        "y_mm": 97.02
+      },
+      {
+        "number": "5",
+        "net": "D0",
+        "x_mm": 97.375,
+        "y_mm": 97.02
+      },
+      {
+        "number": "6",
+        "net": "LED2_IN",
+        "x_mm": 96.775,
+        "y_mm": 97.62
+      },
+      {
+        "number": "7",
+        "net": "NC_PA5",
+        "x_mm": 96.775,
+        "y_mm": 98.02
+      },
+      {
+        "number": "8",
+        "net": "D1",
+        "x_mm": 96.775,
+        "y_mm": 98.42
+      },
+      {
+        "number": "9",
+        "net": "NC_PA7",
+        "x_mm": 96.775,
+        "y_mm": 98.82
+      },
+      {
+        "number": "10",
+        "net": "D2",
+        "x_mm": 96.775,
+        "y_mm": 99.22
+      },
+      {
+        "number": "11",
+        "net": "TOUCH_PB1",
+        "x_mm": 97.375,
+        "y_mm": 99.82
+      },
+      {
+        "number": "12",
+        "net": "D3",
+        "x_mm": 97.775,
+        "y_mm": 99.82
+      },
+      {
+        "number": "13",
+        "net": "LED1_IN",
+        "x_mm": 98.175,
+        "y_mm": 99.82
+      },
+      {
+        "number": "14",
+        "net": "NC_PB12",
+        "x_mm": 98.575,
+        "y_mm": 99.82
+      },
+      {
+        "number": "15",
+        "net": "NC_PC18",
+        "x_mm": 98.975,
+        "y_mm": 99.82
+      },
+      {
+        "number": "16",
+        "net": "NC_PC19",
+        "x_mm": 99.575,
+        "y_mm": 99.22
+      },
+      {
+        "number": "17",
+        "net": "USB_DM",
+        "x_mm": 99.575,
+        "y_mm": 98.82
+      },
+      {
+        "number": "18",
+        "net": "USB_DP",
+        "x_mm": 99.575,
+        "y_mm": 98.42
+      },
+      {
+        "number": "19",
+        "net": "NC_PC14",
+        "x_mm": 99.575,
+        "y_mm": 98.02
+      },
+      {
+        "number": "20",
+        "net": "NC_PC15",
+        "x_mm": 99.575,
+        "y_mm": 97.62
+      },
+      {
+        "number": "21",
+        "net": "GND",
+        "x_mm": 98.175,
+        "y_mm": 98.42
+      }
+    ]
+  },
+  "R1": {
+    "x_mm": 97.2,
+    "y_mm": 102.2,
+    "angle_deg": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "CC2",
+        "x_mm": 97.64,
+        "y_mm": 102.2
+      },
+      {
+        "number": "2",
+        "net": "GND",
+        "x_mm": 96.76,
+        "y_mm": 102.2
+      }
+    ]
+  },
+  "SW1": {
+    "x_mm": 98.15,
+    "y_mm": 101.0,
+    "angle_deg": 180.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "USB_DP",
+        "x_mm": 99.475,
+        "y_mm": 101.375
+      },
+      {
+        "number": "1",
+        "net": "USB_DP",
+        "x_mm": 99.475,
+        "y_mm": 100.625
+      },
+      {
+        "number": "2",
+        "net": "BOOT_PULL",
+        "x_mm": 96.825,
+        "y_mm": 101.375
+      },
+      {
+        "number": "2",
+        "net": "BOOT_PULL",
+        "x_mm": 96.825,
+        "y_mm": 100.625
+      }
+    ]
+  },
+  "E1": {
+    "x_mm": 97.6,
+    "y_mm": 100.15,
+    "angle_deg": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "TOUCH_PB1",
+        "x_mm": 97.6,
+        "y_mm": 100.15
+      }
+    ]
+  },
+  "TP2": {
+    "x_mm": 94.45,
+    "y_mm": 98.8333,
+    "angle_deg": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "D1",
+        "x_mm": 94.45,
+        "y_mm": 98.8333
+      }
+    ]
+  },
+  "TP6": {
+    "x_mm": 94.45,
+    "y_mm": 96.5,
+    "angle_deg": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "D0",
+        "x_mm": 94.45,
+        "y_mm": 96.5
+      }
+    ]
+  },
+  "TP9": {
+    "x_mm": 95.9,
+    "y_mm": 105.0,
+    "angle_deg": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "GND",
+        "x_mm": 95.9,
+        "y_mm": 105.0
+      }
+    ]
+  },
+  "TP1": {
+    "x_mm": 98.7,
+    "y_mm": 95.0,
+    "angle_deg": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "VSYS",
+        "x_mm": 98.7,
+        "y_mm": 95.0
+      }
+    ]
+  },
+  "TP4": {
+    "x_mm": 94.45,
+    "y_mm": 103.5,
+    "angle_deg": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "D3",
+        "x_mm": 94.45,
+        "y_mm": 103.5
+      }
+    ]
+  },
+  "TP10": {
+    "x_mm": 97.9,
+    "y_mm": 105.0,
+    "angle_deg": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "BAT+",
+        "x_mm": 97.9,
+        "y_mm": 105.0
+      }
+    ]
+  },
+  "TP3": {
+    "x_mm": 94.45,
+    "y_mm": 101.1667,
+    "angle_deg": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "D2",
+        "x_mm": 94.45,
+        "y_mm": 101.1667
+      }
+    ]
+  },
+  "TP5": {
+    "x_mm": 96.7,
+    "y_mm": 95.0,
+    "angle_deg": 0.0,
+    "pads": [
+      {
+        "number": "1",
+        "net": "D4",
+        "x_mm": 96.7,
+        "y_mm": 95.0
+      }
+    ]
+  }
+}

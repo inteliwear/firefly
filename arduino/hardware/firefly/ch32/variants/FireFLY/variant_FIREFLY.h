@@ -10,7 +10,11 @@
 #define PA6 D1
 #define PB0 D2
 #define PB3 D3
+#ifdef FIREFLY_CASTELLATED
+#define PA2 D4
+#else
 #define PC19 D4
+#endif
 #define TOUCH 5
 #define PB1 TOUCH
 #define LED_LEFT 6

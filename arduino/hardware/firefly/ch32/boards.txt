@@ -31,3 +31,9 @@ firefly.menu.upload_mode.auto=USB automatic (1200-baud reset)
 firefly.menu.upload_mode.auto.upload.use_1200bps_touch=true
 firefly.menu.upload_mode.recovery=USB recovery (hold BOOT while plugging in)
 firefly.menu.upload_mode.recovery.upload.use_1200bps_touch=false
+
+menu.revision=PCB version
+firefly.menu.revision.standard=Original solder pads (D4 = PC19)
+firefly.menu.revision.standard.build.extra_flags=-DFIREFLY_USB_CDC=1
+firefly.menu.revision.castellated=10 mm castellated (D4 = PA2)
+firefly.menu.revision.castellated.build.extra_flags=-DFIREFLY_USB_CDC=1 -DFIREFLY_CASTELLATED=1
