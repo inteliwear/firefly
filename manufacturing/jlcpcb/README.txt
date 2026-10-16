@@ -38,3 +38,8 @@ Both retain five tangent 0.5 mm mouse-bite holes at 0.8 mm pitch and
 The previous panel-4x4/ remains available; rebuild it with --size 4.
 Side-by-side review only: ../../docs/cad/FireFLY-panel-comparison.kicad_pcb.
 Order from the individual panel packages, not the comparison file.
+
+2026-10-16 diode update: D3 = B5819WT / C7502714 (SOD-523).
+Existing footprint retained: 0.6 x 0.7 mm pads, 1.4 mm center spacing.
+Cathode is pad 1 / VSYS (board VCC); anode is pad 2 / VBUS.
+Q1 JLC CPL rotation is 0 degrees; verify orientation in JLC assembly preview.

@@ -35,3 +35,8 @@ https://jlcpcb.com/capabilities/Capab
 JLCPCB specifies 2 mm spacing, 5 mm assembly rails, 0.5–0.8 mm mouse-bite
 holes, and a 4 mm minimum tab width. This requested narrower 3.2 mm tab
 is an exception and requires JLCPCB panel-handling review.
+
+2026-10-16 diode update: D3 = B5819WT / C7502714 (SOD-523).
+Existing footprint retained: 0.6 x 0.7 mm pads, 1.4 mm center spacing.
+Cathode is pad 1 / VSYS (board VCC); anode is pad 2 / VBUS.
+Q1 JLC CPL rotation is 0 degrees; verify orientation in JLC assembly preview.

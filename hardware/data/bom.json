@@ -162,40 +162,42 @@
       "references": [
         "D3"
       ],
-      "lcsc": "C22470854",
+      "lcsc": "C7502714",
       "quantity": 1,
-      "mpn": "RB521S-30",
+      "mpn": "B5819WT",
       "package": "SOD-523",
       "class": "expand",
-      "available": 38356,
-      "url": "https://jlcpcb.com/partdetail/RB521S30/C22470854",
+      "available": 66031,
+      "url": "https://jlcpcb.com/partdetail/B5819WT/C7502714",
       "tiers": [
         {
           "quantity": 1,
-          "unit_usd": 0.0156
+          "unit_usd": 0.0158
         },
         {
           "quantity": 500,
-          "unit_usd": 0.0122
+          "unit_usd": 0.0129
         },
         {
           "quantity": 3000,
-          "unit_usd": 0.0104
+          "unit_usd": 0.011
         },
         {
           "quantity": 6000,
+          "unit_usd": 0.0101
+        },
+        {
+          "quantity": 24000,
           "unit_usd": 0.0092
         },
         {
-          "quantity": 30000,
-          "unit_usd": 0.0083
-        },
-        {
-          "quantity": 45000,
-          "unit_usd": 0.0078
+          "quantity": 51000,
+          "unit_usd": 0.0088
         }
       ],
-      "assembly": "Economic and Standard"
+      "assembly": "Economic and Standard",
+      "selection_note": "Selected by user as Preferred Extended on 2026-10-16; generic catalog API class is expand.",
+      "stock_checked": "2026-10-16"
     },
     {
       "references": [
@@ -357,11 +359,12 @@
     }
   ],
   "components_usd_per_board": {
-    "1": 0.9776,
-    "10": 0.8618,
-    "30": 0.7661,
-    "50": 0.7332,
-    "100": 0.6476
+    "1": 0.9778,
+    "10": 0.862,
+    "30": 0.7663,
+    "50": 0.7334,
+    "100": 0.6478
   },
-  "excludes": "PCB, assembly, feeder fees, attrition, panelization, shipping and tax"
+  "excludes": "PCB, assembly, feeder fees, attrition, panelization, shipping and tax",
+  "updated": "2026-10-16"
 }

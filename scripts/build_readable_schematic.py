@@ -142,7 +142,7 @@ stub('E1',1,'TOUCH_PB1')
 text(291,128,'E1: PB1 / ADC9 / TouchKey. No exposed touch copper.',1.15)
 text(291,137,'LED five-pad mapping retained; verify supplier land pattern.',1.1)
 # Connected power selection circuit: shared VBUS input and VSYS output rails.
-place('D3',standard('Device','D_Schottky','D3'),76.2,179.07,'RB521S-30',angle=180,prop=(66,173,66,176))
+place('D3',standard('Device','D_Schottky','D3'),76.2,179.07,'B5819WT',angle=180,prop=(66,173,66,176))
 wire((25.4,179.07),(43.18,179.07),point('D3',2));label(25.4,179.07,'VBUS')
 wire(point('D3',1),(111.76,179.07),(111.76,223.52),(114.3,223.52));label(114.3,223.52,'VSYS')
 place('Q1',standard('Transistor_FET','Q_PMOS_GSD','Q1'),78.74,213.36,'SI2101A-TP',prop=(85,209,85,212))

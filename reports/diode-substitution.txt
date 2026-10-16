@@ -1,0 +1,14 @@
+2026-10-16: D3 changed from RB521S-30 / C22470854 to B5819WT / C7502714.
+User-selected Preferred Extended part; JLC API generic class remains expand.
+Datasheet: https://datasheet.lcsc.com/datasheet/pdf/d9cf9b0d17376ed300a5695852c85ac5.pdf?productCode=C7502714
+Package drawing checked visually on page 3; polarity on page 1.
+Existing pad X=0.60 mm, Y=0.70 mm, center pitch=1.40 mm all fall within
+suggested X=0.55-0.65, Y=0.65-0.75, Z=1.37-1.47 mm.
+Cathode stripe maps to pad 1 / VSYS; anode to pad 2 / VBUS.
+40 V, 350 mA rating; maximum Vf 0.6 V at 200 mA and PD 200 mW.
+No routing, footprint geometry, placement coordinates or rotations changed.
+MOSFET JLC rotation correction (0 degrees) retained in every CPL.
+All current BOMs and assembly packages updated. Prior dated quotations,
+stock snapshots, migration manifest and connector baseline preserve history.
+Online JLC cart is not updated by these local file edits. Re-import new BOM
+and corrected CPL, and verify polarity against the pads in the preview.

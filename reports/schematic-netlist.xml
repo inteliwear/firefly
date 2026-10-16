@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/Users/user/pgit/firefly/hardware/FireFLY.kicad_sch</source>
-    <date>2026-10-16T02:38:50</date>
+    <date>2026-10-16T11:34:56</date>
     <tool>Eeschema 10.0.4</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -139,18 +139,18 @@
       </units>
     </comp>
     <comp ref="D3">
-      <value>RB521S-30</value>
+      <value>B5819WT</value>
       <footprint>Tiny:D3</footprint>
       <fields>
-        <field name="LCSC">C22470854</field>
-        <field name="MPN">RB521S-30</field>
+        <field name="LCSC">C7502714</field>
+        <field name="MPN">B5819WT</field>
         <field name="Footprint">Tiny:D3</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Tiny" part="D3" description="Schottky diode"/>
-      <property name="LCSC" value="C22470854"/>
-      <property name="MPN" value="RB521S-30"/>
+      <property name="LCSC" value="C7502714"/>
+      <property name="MPN" value="B5819WT"/>
       <property name="Sheetname" value="FireFLY"/>
       <property name="Sheetfile" value="FireFLY.kicad_sch"/>
       <property name="ki_keywords" value="diode Schottky"/>
