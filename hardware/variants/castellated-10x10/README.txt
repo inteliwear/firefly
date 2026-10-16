@@ -21,9 +21,12 @@ Pinout, direct underside view with USB pointing upward:
 
     BAT                          VCC
     GND                          D4
-          D3    D2    D1    D0
+          D0    D1    D2    D3
 
-D0 = PA3; D1 = PA6; D2 = PB0; D3 = PB3; D4 = PA2.
+D0 = PB3; D1 = PB0; D2 = PA6; D3 = PA3; D4 = PA2.
+A0 = D2 / PA6; A1 = D1 / PB0; A2 = TOUCH / PB1.
+Numbering starts at the GND-side corner and runs toward D4.
+Update the Arduino support when using this renumbered revision.
 IMPORTANT: D4 is PA2 in this variant, not PC19 as on the original board.
 LED_LEFT = PB11; LED_RIGHT = PA4; touch = PB1. USB and BOOT are unchanged.
 VCC is the selected system rail (VSYS), not a regulated 3.3 V output.

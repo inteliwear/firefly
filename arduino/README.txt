@@ -60,7 +60,7 @@ recovery remains available. FireFLY_enterBootloader() schedules a reset directly
 USB D- (PC16) and D+ (PC17) never appear in the Arduino pin list.
 The PHY uses WCH's 5 V mode because USB feeds VSYS through the board's diode.
 
-PINS
+PINS — original solder-pad PCB
 Arduino name    MCU pin    Purpose
 D0              PA3       Bottom pad D0
 D1 / A0         PA6       Bottom pad D1; ADC
@@ -70,6 +70,13 @@ D4              PC19      Bottom pad D4; debug function released at startup
 TOUCH / A2      PB1       Central underside electrode; raw GPIO/ADC
 LED_LEFT        PB11      First onboard addressable LED data
 LED_RIGHT       PA4       Second onboard addressable LED data
+
+CASTELLATED PCB
+Select Tools > PCB version > 10 mm castellated (D4 = PA2).
+For the renumbered board, starting at the GND-side corner:
+D0 = PB3, D1 = PB0, D2 = PA6, D3 = PA3, D4 = PA2.
+A0 = D2 / PA6; A1 = D1 / PB0. TOUCH and both LED pins stay the same.
+Reinstall this support package after updating from the earlier castellated pinout.
 
 Touch sensing and the selected addressable LED protocol need separate drivers;
 this release exposes their pins but does not claim those drivers are validated.

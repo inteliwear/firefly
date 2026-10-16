@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/Users/user/pgit/firefly/hardware/variants/castellated-10x10/FireFLY-castellated.kicad_sch</source>
-    <date>2026-10-16T15:27:01</date>
+    <date>2026-10-16T16:10:38</date>
     <tool>Eeschema 10.0.4</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -425,7 +425,7 @@
       </units>
     </comp>
     <comp ref="TP2">
-      <value>D1 / PA6</value>
+      <value>D2 / PA6</value>
       <footprint>FireFLY:Castellated_D0.6_P1.1</footprint>
       <fields>
         <field name="LCSC"/>
@@ -451,7 +451,7 @@
       </units>
     </comp>
     <comp ref="TP3">
-      <value>D2 / PB0</value>
+      <value>D1 / PB0</value>
       <footprint>FireFLY:Castellated_D0.6_P1.1</footprint>
       <fields>
         <field name="LCSC"/>
@@ -477,7 +477,7 @@
       </units>
     </comp>
     <comp ref="TP4">
-      <value>D3 / PB3</value>
+      <value>D0 / PB3</value>
       <footprint>FireFLY:Castellated_D0.6_P1.1</footprint>
       <fields>
         <field name="LCSC"/>
@@ -529,7 +529,7 @@
       </units>
     </comp>
     <comp ref="TP6">
-      <value>D0 / PA3</value>
+      <value>D3 / PA3</value>
       <footprint>FireFLY:Castellated_D0.6_P1.1</footprint>
       <fields>
         <field name="LCSC"/>
@@ -982,14 +982,14 @@
         <pin num="2" name="PA0" type="bidirectional"/>
         <pin num="3" name="PA1" type="bidirectional"/>
         <pin num="4" name="PA2_/_D4" type="bidirectional"/>
-        <pin num="5" name="PA3_/_D0" type="bidirectional"/>
+        <pin num="5" name="PA3_/_D3" type="bidirectional"/>
         <pin num="6" name="PA4_/_LED2" type="bidirectional"/>
         <pin num="7" name="PA5" type="bidirectional"/>
-        <pin num="8" name="PA6_/_D1" type="bidirectional"/>
+        <pin num="8" name="PA6_/_D2" type="bidirectional"/>
         <pin num="9" name="PA7" type="bidirectional"/>
-        <pin num="10" name="PB0_/_D2" type="bidirectional"/>
+        <pin num="10" name="PB0_/_D1" type="bidirectional"/>
         <pin num="11" name="PB1_/_TOUCH" type="bidirectional"/>
-        <pin num="12" name="PB3_/_D3" type="bidirectional"/>
+        <pin num="12" name="PB3_/_D0" type="bidirectional"/>
         <pin num="13" name="PB11_/_LED1" type="bidirectional"/>
         <pin num="14" name="PB12" type="bidirectional"/>
         <pin num="15" name="PC18_/_SDI" type="bidirectional"/>
@@ -1025,20 +1025,20 @@
       <node ref="R1" pin="1" pintype="passive"/>
     </net>
     <net code="5" name="/D0" class="Default">
-      <node ref="TP6" pin="1" pintype="passive"/>
-      <node ref="U1" pin="5" pinfunction="PA3_/_D0_5" pintype="bidirectional"/>
+      <node ref="TP4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="PB3_/_D0_12" pintype="bidirectional"/>
     </net>
     <net code="6" name="/D1" class="Default">
-      <node ref="TP2" pin="1" pintype="passive"/>
-      <node ref="U1" pin="8" pinfunction="PA6_/_D1_8" pintype="bidirectional"/>
+      <node ref="TP3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="PB0_/_D1_10" pintype="bidirectional"/>
     </net>
     <net code="7" name="/D2" class="Default">
-      <node ref="TP3" pin="1" pintype="passive"/>
-      <node ref="U1" pin="10" pinfunction="PB0_/_D2_10" pintype="bidirectional"/>
+      <node ref="TP2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="PA6_/_D2_8" pintype="bidirectional"/>
     </net>
     <net code="8" name="/D3" class="Default">
-      <node ref="TP4" pin="1" pintype="passive"/>
-      <node ref="U1" pin="12" pinfunction="PB3_/_D3_12" pintype="bidirectional"/>
+      <node ref="TP6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="PA3_/_D3_5" pintype="bidirectional"/>
     </net>
     <net code="9" name="/D4" class="Default">
       <node ref="TP5" pin="1" pintype="passive"/>

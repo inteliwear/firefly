@@ -6,13 +6,17 @@
 #define NUM_DIGITAL_PINS 8
 #define NUM_ANALOG_INPUTS 3
 #define ADC_RESOLUTION 12
+#ifdef FIREFLY_CASTELLATED
+#define PB3 D0
+#define PB0 D1
+#define PA6 D2
+#define PA3 D3
+#define PA2 D4
+#else
 #define PA3 D0
 #define PA6 D1
 #define PB0 D2
 #define PB3 D3
-#ifdef FIREFLY_CASTELLATED
-#define PA2 D4
-#else
 #define PC19 D4
 #endif
 #define TOUCH 5

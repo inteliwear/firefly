@@ -1,10 +1,10 @@
 from pathlib import Path
 import pcbnew as k,wx,json,math,os,xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parent.parent;P=ROOT/'hardware/variants/castellated-10x10';app=wx.AppConsole();b=k.LoadBoard(str(P/'FireFLY-castellated.kicad_pcb'));fs={f.GetReference():f for f in b.GetFootprints()};bad=[]
-expected={'TP6':'D0','TP2':'D1','TP3':'D2','TP4':'D3','TP5':'D4','E1':'TOUCH_PB1','TP1':'VSYS','TP9':'GND','TP10':'BAT+'}
+expected={'TP6':'D3','TP2':'D2','TP3':'D1','TP4':'D0','TP5':'D4','E1':'TOUCH_PB1','TP1':'VSYS','TP9':'GND','TP10':'BAT+'}
 for ref,net in expected.items():assert all(p.GetNetname()==net for p in fs[ref].Pads())
 u={p.GetNumber():p.GetNetname() for p in fs['U1'].Pads() if p.GetNumber()}
-for pin,net in {'5':'D0','6':'LED2_IN','8':'D1','10':'D2','11':'TOUCH_PB1','12':'D3','13':'LED1_IN','4':'D4','17':'USB_DM','18':'USB_DP'}.items():assert u[pin]==net,(pin,u[pin],net)
+for pin,net in {'5':'D3','6':'LED2_IN','8':'D2','10':'D1','11':'TOUCH_PB1','12':'D0','13':'LED1_IN','4':'D4','17':'USB_DM','18':'USB_DP'}.items():assert u[pin]==net,(pin,u[pin],net)
 assert b.GetCopperLayerCount()==2 and abs(k.ToMM(b.GetDesignSettings().GetBoardThickness())-.8)<1e-6
 assert len([f for f in fs.values() if f.GetReference().startswith('TP')])==8
 assert not any(p.IsOnLayer(k.B_Paste) for f in fs.values() for p in f.Pads())
