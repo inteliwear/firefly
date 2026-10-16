@@ -9,6 +9,6 @@ class BodyTabs(TabsPlugin):
             x0, y0, x1, y1 = s.bounds()
             x = x0 + fromMm(2.525)
             s.annotations.extend([
-                TabAnnotation(None, (x, y0), (0, 1), fromMm(4)),
-                TabAnnotation(None, (x, y1), (0, -1), fromMm(4)),
+                TabAnnotation(None, (x, y0), (0, 1), fromMm(3.2)),
+                TabAnnotation(None, (x, y1), (0, -1), fromMm(3.2)),
             ])

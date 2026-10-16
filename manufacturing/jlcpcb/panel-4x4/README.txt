@@ -3,11 +3,12 @@ FireFLY 4 x 4 assembly panel — 16 identical boards
 Panel: 58 x 58 mm; two copper layers; 0.8 mm nominal thickness.
 Boards: 9.5 x 9.5 mm including USB tongue; 2 mm spacing.
 Handling frame: 5 mm wide, with 2 mm space to the boards.
-Tabs: 4 mm wide, on the upper/lower body edges only; no USB contact tabs.
-Mouse bites: five 0.5 mm NPTH holes per tab, at 1 mm pitch across 4 mm.
+Tabs: 3.2 mm wide, on the upper/lower body edges only; no USB contact tabs.
+Mouse bites: five 0.5 mm NPTH holes per tab, at 0.8 mm pitch across 3.2 mm.
 The first and last hole centers meet the routed tab sides. Hole rows sit
-0.30 mm outside the finished board edge to protect nearby copper and pads.
-A small residual tab lip will need trimming after separation.
+0.25 mm outside the finished board edge: the drill circles are tangent
+to the nominal outline. Hole-to-hole material web is 0.3 mm.
+Minor breakaway burrs may still need trimming after separation.
 Three 2 mm tooling holes; three top and three bottom 1 mm fiducials.
 Fiducials are copper features, not fitted components.
 
@@ -32,4 +33,5 @@ The local fp-lib-table and relative model paths require the repository layout.
 Manufacturer reference, checked 2026-10-16:
 https://jlcpcb.com/capabilities/Capab
 JLCPCB specifies 2 mm spacing, 5 mm assembly rails, 0.5–0.8 mm mouse-bite
-holes, and a 4 mm minimum tab width. Confirm panel handling with JLCPCB.
+holes, and a 4 mm minimum tab width. This requested narrower 3.2 mm tab
+is an exception and requires JLCPCB panel-handling review.

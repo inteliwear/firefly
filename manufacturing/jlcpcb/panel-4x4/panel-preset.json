@@ -62,7 +62,7 @@
     "textoffset": "3mm",
     "template": "V-CUT",
     "layer": "Cmts_User",
-    "offset": "-0.30mm",
+    "offset": "-0.25mm",
     "prolong": "0mm",
     "drill": "0.5mm",
     "spacing": "0.8mm",

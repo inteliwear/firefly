@@ -40,23 +40,26 @@ for d in shapes:
  for get,setter in [(d.GetStart,d.SetStart),(d.GetEnd,d.SetEnd)]:
   q=get()
   if (q.x,q.y) in snaps:setter(snaps[(q.x,q.y)])
-# Use five equally spaced holes across each 4 mm tab. The outer hole
-# centers meet the routed tab sides, avoiding solid end webs at breakaway.
+# Use five equally spaced holes across each 3.2 mm tab. The outer hole
+# centers meet the routed tab sides; each 0.5 mm hole is tangent to the
+# finished board edge (row offset = drill radius = 0.25 mm).
 mousebites=[f for f in b.GetFootprints() if f.GetReference().startswith('KiKit_MB_')]
 assert mousebites
 prototype=k.FOOTPRINT(mousebites[0])
 for f in mousebites:b.Remove(f)
 for board_index,(dx,dy) in enumerate(sorted(translations,key=lambda p:(p[1],p[0]))):
- for side,y in enumerate([94.95+dy,105.05+dy]):
+ for side,y in enumerate([95.0+dy,105.0+dy]):
   for hole in range(5):
    f=k.Cast_to_FOOTPRINT(prototype.Duplicate(False))
    f.SetReference(f'KiKit_MB_{board_index*2+side+1}_{hole+1}')
-   f.SetPosition(k.VECTOR2I(k.FromMM(95.475+dx+hole),k.FromMM(y)))
+   f.SetPosition(k.VECTOR2I(k.FromMM(95.875+dx+0.8*hole),k.FromMM(y)))
    b.Add(f)
 assert sum(f.GetReference().startswith('KiKit_MB_') for f in b.GetFootprints())==160
-for f in b.GetFootprints():
- for model in f.Models():model.m_Filename=model.m_Filename.replace('${KIPRJMOD}/models/','${KIPRJMOD}/../../../hardware/models/')
 k.ZONE_FILLER(b).Fill(b.Zones());k.SaveBoard(str(p),b)
+# Model wrappers returned by Models() are copies in this KiCad build.
+# Rewrite the saved paths so a fresh panel rebuild retains its 3D assembly.
+p.write_text(p.read_text().replace('${KIPRJMOD}/models/',
+    '${KIPRJMOD}/../../../hardware/models/'))
 (OUT/'fp-lib-table').write_text('(fp_lib_table (version 7) (lib (name "Tiny") (type "KiCad") (uri "${KIPRJMOD}/../../../hardware/Tiny.pretty") (options "") (descr "FireFLY footprints")))\n')
 base=list(csv.DictReader(io.StringIO((ROOT/'manufacturing/jlcpcb/FireFLY-CPL.csv').read_text())))
 placements={row['Designator']:row for row in base};result=[]
