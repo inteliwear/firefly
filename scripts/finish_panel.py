@@ -1,10 +1,15 @@
 """Restore precise corner arcs, portable models and assembly files after KiKit."""
 from pathlib import Path
-import pcbnew as k, wx, math, csv, io, re
+import pcbnew as k, wx, math, csv, io, re, argparse
 ROOT=Path(__file__).resolve().parents[1]
-OUT=ROOT/'manufacturing/jlcpcb/panel-4x4'
+parser=argparse.ArgumentParser()
+parser.add_argument('--size',type=int,choices=[2,3,4],default=3)
+args=parser.parse_args()
+PANEL=f'{args.size}x{args.size}'
+BOARD_COUNT=args.size**2
+OUT=ROOT/f'manufacturing/jlcpcb/panel-{PANEL}'
 app=wx.App(False)
-p=OUT/'FireFLY-panel-4x4.kicad_pcb'
+p=OUT/f'FireFLY-panel-{PANEL}.kicad_pcb'
 b=k.LoadBoard(str(p))
 source=k.LoadBoard(str(ROOT/'hardware/FireFLY.kicad_pcb'))
 u=next(f for f in source.GetFootprints() if f.GetReference()=='U1').GetPosition()
@@ -12,7 +17,7 @@ translations=[]
 for f in b.GetFootprints():
  if re.fullmatch(r'B\d+_U1',f.GetReference()):
   translations.append((k.ToMM(f.GetPosition().x-u.x),k.ToMM(f.GetPosition().y-u.y)))
-assert len(translations)==16
+assert len(translations)==BOARD_COUNT
 # KiKit approximates partial corner arcs at the tab junctions. Restore the
 # original circles and snap adjoining tab segments to their exact endpoints.
 shapes=[d for d in b.GetDrawings() if d.GetLayer()==k.Edge_Cuts]
@@ -54,7 +59,7 @@ for board_index,(dx,dy) in enumerate(sorted(translations,key=lambda p:(p[1],p[0]
    f.SetReference(f'KiKit_MB_{board_index*2+side+1}_{hole+1}')
    f.SetPosition(k.VECTOR2I(k.FromMM(95.875+dx+0.8*hole),k.FromMM(y)))
    b.Add(f)
-assert sum(f.GetReference().startswith('KiKit_MB_') for f in b.GetFootprints())==160
+assert sum(f.GetReference().startswith('KiKit_MB_') for f in b.GetFootprints())==BOARD_COUNT*10
 k.ZONE_FILLER(b).Fill(b.Zones());k.SaveBoard(str(p),b)
 # Model wrappers returned by Models() are copies in this KiCad build.
 # Rewrite the saved paths so a fresh panel rebuild retains its 3D assembly.
@@ -67,13 +72,13 @@ for f in b.GetFootprints():
  m=re.fullmatch(r'B(\d+)_(.+)',f.GetReference())
  if not m or m[2] not in placements:continue
  row=dict(placements[m[2]]);row['Designator']=f.GetReference();row['Mid X']=f'{k.ToMM(f.GetPosition().x):.6f}'.rstrip('0').rstrip('.');row['Mid Y']=f'{-k.ToMM(f.GetPosition().y):.6f}'.rstrip('0').rstrip('.');result.append(row)
-assert len(result)==192
+assert len(result)==BOARD_COUNT*len(base)
 result.sort(key=lambda row:(int(row['Designator'].split('_')[0][1:]),row['Designator']))
-with (OUT/'FireFLY-panel-4x4-CPL.csv').open('w',newline='') as out:
+with (OUT/f'FireFLY-panel-{PANEL}-CPL.csv').open('w',newline='') as out:
  w=csv.DictWriter(out,fieldnames=list(base[0]),quoting=csv.QUOTE_ALL);w.writeheader();w.writerows(result)
 bom=list(csv.DictReader(io.StringIO((ROOT/'manufacturing/jlcpcb/FireFLY-BOM.csv').read_text())))
-for row in bom:row['Designator']=','.join(f'B{i}_{ref}' for i in range(16) for ref in row['Designator'].split(','))
-assert sum(len(row['Designator'].split(',')) for row in bom)==192
-with (OUT/'FireFLY-panel-4x4-BOM.csv').open('w',newline='') as out:
+for row in bom:row['Designator']=','.join(f'B{i}_{ref}' for i in range(BOARD_COUNT) for ref in row['Designator'].split(','))
+assert sum(len(row['Designator'].split(',')) for row in bom)==len(result)
+with (OUT/f'FireFLY-panel-{PANEL}-BOM.csv').open('w',newline='') as out:
  w=csv.DictWriter(out,fieldnames=list(bom[0]),quoting=csv.QUOTE_ALL);w.writeheader();w.writerows(bom)
-print(f'Restored {count} corner arc segments; 16 boards / 192 top-side placements.')
+print(f'Restored {count} corner arc segments; {BOARD_COUNT} boards / {len(result)} top-side placements.')

@@ -28,3 +28,13 @@ mirrored about y=100 mm. Q1 (98.22,103.55) mm. One GND via relocated
 to (96.73,104.32) mm. LED1 data/power/GND escape rerouted.
 Single board and 16-up 58 x 58 mm panel: DRC 0 violations / 0 unconnected.
 Gerbers, drills, BOM/CPL, STEP, geometry and website model refreshed.
+
+2026-10-16 smaller panel options:
+Current default: panel-3x3/ — 9 boards, 46.5 x 46.5 mm, 108 top placements.
+Compact option: panel-2x2/ — 4 boards, 35 x 35 mm, 48 top placements.
+Each directory contains its own Gerbers, BOM, CPL and assembly-package ZIP.
+Both retain five tangent 0.5 mm mouse-bite holes at 0.8 mm pitch and
+3.2 mm tabs. Both pass KiCad DRC: 0 violations / 0 unconnected items.
+The previous panel-4x4/ remains available; rebuild it with --size 4.
+Side-by-side review only: ../../docs/cad/FireFLY-panel-comparison.kicad_pcb.
+Order from the individual panel packages, not the comparison file.

@@ -1,6 +1,11 @@
-"""Build the FireFLY 4 x 4 panel; run with KiCad's bundled Python."""
+"""Build the FireFLY panel (3 x 3 default); run with KiCad's bundled Python."""
 from pathlib import Path
-import subprocess,sys
+import argparse, subprocess, sys
 root=Path(__file__).resolve().parents[1]
-subprocess.run([sys.executable,'-m','kikit.ui','panelize','--preset','manufacturing/jlcpcb/panel-4x4/panel-preset.json','hardware/FireFLY.kicad_pcb','manufacturing/jlcpcb/panel-4x4/FireFLY-panel-4x4.kicad_pcb'],cwd=root,check=True)
-subprocess.run([sys.executable,'scripts/finish_panel.py'],cwd=root,check=True)
+parser=argparse.ArgumentParser()
+parser.add_argument('--size',type=int,choices=[2,3,4],default=3)
+args=parser.parse_args()
+name=f'{args.size}x{args.size}'
+folder=f'manufacturing/jlcpcb/panel-{name}'
+subprocess.run([sys.executable,'-m','kikit.ui','panelize','--preset',f'{folder}/panel-preset.json','hardware/FireFLY.kicad_pcb',f'{folder}/FireFLY-panel-{name}.kicad_pcb'],cwd=root,check=True)
+subprocess.run([sys.executable,'scripts/finish_panel.py','--size',str(args.size)],cwd=root,check=True)

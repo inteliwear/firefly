@@ -26,7 +26,7 @@ Existing USB connector fit/finish and LED land-pattern review holds remain.
 This is a prototype panel for fabricator/assembly review, not a released design.
 
 Rebuild from repository root with KiCad Python:
-  python3 scripts/build_panel.py
+  python3 scripts/build_panel.py --size 4
 Then rerun KiCad DRC and export the Gerbers and drills.
 The local fp-lib-table and relative model paths require the repository layout.
 
