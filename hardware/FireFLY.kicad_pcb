@@ -4656,7 +4656,7 @@
 		)
 	)
 	(gr_text "FireFLY"
-		(at 97.15 102.55 0)
+		(at 100.65 101.87 90)
 		(layer "B.SilkS")
 		(uuid "f4f53f1b-c183-4be4-ac94-236a55d2abc2")
 		(effects

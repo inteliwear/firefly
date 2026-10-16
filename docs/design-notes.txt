@@ -71,3 +71,9 @@ Final enlarged-via audit: 35 vias, 0.25 mm drills / 0.45 mm lands.
 Small centre adjustments (all under 0.081 mm) clear solder-paste openings.
 Final KiCad DRC: zero violations, zero unconnected items.
 Independent paste, placement and connector-contact audits passed.
+
+WORDMARK ALIGNMENT - 16 October 2026
+Bottom FireFLY wordmark moved to the top wordmark position (100.65, 101.87 mm),
+90 degrees, retaining underside mirroring. Copper, parts and outline unchanged.
+Both prototype and quote-only fabrication packages contain the revised bottom
+silkscreen. KiCad DRC and ERC remain clear; prior manufacturing holds remain.
