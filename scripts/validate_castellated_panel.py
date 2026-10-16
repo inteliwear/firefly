@@ -38,10 +38,10 @@ for u in meta['units']:
   pad=list(fs[f'MB{u["index"]}_{j+1}'].Pads())[0]
   assert pad.GetAttribute()==k.PAD_ATTRIB_NPTH
   assert abs(k.ToMM(pad.GetDrillSize().x)-.8)<1e-6
-  x,y=xy(pad.GetPosition());assert abs(x-u['x']-10.4)<1e-5
+  x,y=xy(pad.GetPosition());assert abs(x-u['x']-10.25)<1e-5
   assert abs(y-u['y']-(2.9+1.05*j))<1e-5
-  # Drill inner edge is tangent to nominal tip, never inside the unit.
-  assert x-.4>=u['x']+10-1e-5
+  # Drill inner edge enters the nominal tip by exactly 0.15 mm.
+  assert abs((u['x']+10)-(x-.4)-.15)<1e-5
 assert sum(ref.startswith('MB') for ref in fs)==5*n*n
 cpl=list(csv.DictReader((out/f'{name}-CPL.csv').open()))
 bom=list(csv.DictReader((out/f'{name}-BOM.csv').open()))
@@ -56,5 +56,5 @@ for row in cpl:
  for model in f.Models():
   path=Path(model.m_Filename.replace('${KIPRJMOD}',str(out)))
   assert path.exists(),path
-report=f'PASS: {n*n} exact circuit copies, unchanged contacts and both pad-ring sizes, 0.8 mm / two layers, {5*n*n} NPTH mouse bites outside finished tips, {12*n*n} top placements, BOM/CPL match, Q1 rotation corrected, all 3D models found. Mechanical handling and finished USB tip fit still require fabrication review.\n'
+report=f'PASS: {n*n} exact circuit copies, unchanged contacts and both pad-ring sizes, 0.8 mm / two layers, {5*n*n} NPTH mouse bites inset 0.15 mm into tips, {12*n*n} top placements, BOM/CPL match, Q1 rotation corrected, all 3D models found. Mechanical handling and finished USB tip fit still require fabrication review.\n'
 print(report,flush=True);os._exit(0)

@@ -17,7 +17,8 @@
   "mouse_bite_drill_mm": 0.8,
   "mouse_bite_pitch_mm": 1.05,
   "mouse_bites_per_unit": 5,
-  "tip_row_offset_mm": 0.4,
+  "tip_row_offset_mm": 0.25,
+  "tip_scallop_depth_mm": 0.15,
   "units": [
     {
       "index": 0,

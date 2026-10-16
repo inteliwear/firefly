@@ -1,2 +1,2 @@
-PASS: 4 exact circuit copies, unchanged contacts and both pad-ring sizes, 0.8 mm / two layers, 20 NPTH mouse bites outside finished tips, 48 top placements, BOM/CPL match, Q1 rotation corrected, all 3D models found. Mechanical handling and finished USB tip fit still require fabrication review.
+PASS: 4 exact circuit copies, unchanged contacts and both pad-ring sizes, 0.8 mm / two layers, 20 NPTH mouse bites inset 0.15 mm into tips, 48 top placements, BOM/CPL match, Q1 rotation corrected, all 3D models found. Mechanical handling and finished USB tip fit still require fabrication review.
 

@@ -47,9 +47,10 @@ def build(n):
   x,y=u['x'],u['y']
   panel.appendSubstrate(rect(x+9.999,y+2.5,x+12.001,y+7.5))
   # Five 0.8 mm drills, 1.05 mm pitch: 0.25 mm material webs.
-  # All circles lie outside or tangent to the finished connector tip.
+  # Shift the row 0.15 mm inward: 0.8 mm drills enter the nominal
+  # tip by 0.15 mm, leaving shallow scallops after separation.
   for j in range(5):
-   panel.addNPTHole(point(x+10.4,y+2.9+1.05*j),mm(.8),
+   panel.addNPTHole(point(x+10.25,y+2.9+1.05*j),mm(.8),
        ref=f'MB{u["index"]}_{j+1}',excludedFromPos=True,solderMaskMargin=0)
  for i,(x,y) in enumerate([(2.5,7),(width-7,2.5),(2.5,height-7)]):
   panel.addNPTHole(point(x,y),mm(2),ref=f'TOOL{i+1}',excludedFromPos=True)
@@ -69,7 +70,7 @@ def build(n):
  # Preserve the source's constraints without adding panel-specific exclusions.
  settings=json.loads(SOURCE.with_suffix('.kicad_pro').read_text())
  path.with_suffix('.kicad_pro').write_text(json.dumps(settings,indent=2)+'\n')
- metadata={'source':str(SOURCE.relative_to(ROOT)),'source_sha256':hashlib.sha256(SOURCE.read_bytes()).hexdigest(),'size':[n,n],'panel_mm':[width,height],'unit_mm':[10,10],'tab_width_mm':5,'mouse_bite_drill_mm':.8,'mouse_bite_pitch_mm':1.05,'mouse_bites_per_unit':5,'tip_row_offset_mm':.4,'units':units}
+ metadata={'source':str(SOURCE.relative_to(ROOT)),'source_sha256':hashlib.sha256(SOURCE.read_bytes()).hexdigest(),'size':[n,n],'panel_mm':[width,height],'unit_mm':[10,10],'tab_width_mm':5,'mouse_bite_drill_mm':.8,'mouse_bite_pitch_mm':1.05,'mouse_bites_per_unit':5,'tip_row_offset_mm':.25,'tip_scallop_depth_mm':.15,'units':units}
  (report/'geometry.json').write_text(json.dumps(metadata,indent=2)+'\n')
  # Use current single-board assembly data and native panel placement positions.
  b=k.LoadBoard(str(path));fs={f.GetReference():f for f in b.GetFootprints()}

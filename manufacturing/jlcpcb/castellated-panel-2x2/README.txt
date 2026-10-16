@@ -9,8 +9,9 @@ Bottom contact copper is 1.4 mm diameter; top remains 1.1 mm; drill 0.6 mm.
 
 TAB GEOMETRY
 One 5 mm wide tab per unit, with five 0.8 mm NPTH mouse-bite holes at
-1.05 mm pitch (0.25 mm material webs). The hole row is 0.4 mm outside
-the finished USB tip: holes are tangent to, not inside, the nominal edge.
+1.05 mm pitch (0.25 mm material webs). The hole row is 0.25 mm outside
+the nominal USB tip, moved 0.15 mm inward from the tangent arrangement.
+The drills enter the nominal tip by 0.15 mm, leaving shallow scallops.
 Three 2 mm tooling holes; three 1 mm fiducials per face, no paste.
 
 IMPORTANT FINISHING / ASSEMBLY REVIEW
@@ -18,8 +19,9 @@ This is a single-ended, cantilevered prototype panel. KiCad DRC cannot
 validate stiffness during printing, placement, reflow or depaneling.
 Ask JLCPCB to approve the tab/support arrangement before fabrication.
 Support each unit during separation. Cut/trim and dress the USB tip
-exactly to its nominal outline, removing all breakaway remnants and debris
-before insertion. Do not shorten the contact fingers or damage their finish.
+flush with the nominal outline, removing raised breakaway remnants and
+debris before insertion. The 0.15 mm recesses remain; do not shorten the
+whole tip to remove them. Do not shorten the contact fingers or damage their finish.
 Mouse bites do NOT produce a finished USB mating edge. For production,
 prefer fabricator-controlled routing/fixture depaneling of this tip.
 Existing USB contact/fit and LED-land-pattern validation holds still apply.
