@@ -1,0 +1,6 @@
+FireFLY website
+===============
+https://firefly.inteliwear.xyz/
+
+Static site files are in website/dist/. Keep hosting identifiers and DNS
+verification records in the hosting dashboard.
