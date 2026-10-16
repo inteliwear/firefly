@@ -16,7 +16,7 @@ parser.add_argument('--kicad-cli', default=shutil.which('kicad-cli') or '/Applic
 parser.add_argument('--kicad-python', default='/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3')
 args = parser.parse_args()
 output = ROOT / 'website/dist/assets/FireFLY.glb'
-board = ROOT / 'hardware/FireFLY.kicad_pcb'
+board = ROOT / 'hardware/variants/castellated-10x10/FireFLY-castellated.kicad_pcb'
 before = hashlib.sha256(board.read_bytes()).digest()
 preview = ROOT / '.build/web-model/FireFLY-preview.kicad_pcb'
 preview.parent.mkdir(parents=True, exist_ok=True)
@@ -24,14 +24,16 @@ shutil.copytree(ROOT / 'hardware/models', preview.parent / 'models', dirs_exist_
 # Omit drill holes only in this presentation copy. The manufacturing PCB is
 # never saved by this process and retains every electrically necessary via.
 subprocess.run([args.kicad_python, '-c', '''
-import pcbnew as k, wx, sys
-app = wx.App(False)
+import pcbnew as k, wx, sys, os
+app = wx.AppConsole()
 b = k.LoadBoard(sys.argv[1])
 vias = [t for t in b.GetTracks() if t.GetClass() == 'PCB_VIA']
 for via in vias: b.RemoveNative(via)
 k.SaveBoard(sys.argv[2], b)
-print('Presentation-only via holes omitted:', len(vias))
+print('Presentation-only via holes omitted:', len(vias), flush=True)
+os._exit(0)
 ''', str(board), str(preview)], check=True)
+preview.write_text(preview.read_text().replace('${KIPRJMOD}/../../models/', '${KIPRJMOD}/models/'))
 subprocess.run([args.kicad_cli, 'pcb', 'export', 'glb', '--force', '--subst-models',
     '--include-tracks', '--include-pads', '--include-zones', '--include-silkscreen',
     '--include-soldermask', '--user-origin', '100x100mm',

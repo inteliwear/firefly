@@ -1,40 +1,39 @@
-Run these checks from the repository root (KiCad 10 required):
+FireFLY tools — current castellated board
+=========================================
+Run from the repository root. KiCad 10 is required.
 
-kicad-cli pcb drc --format json -o reports/drc.json hardware/FireFLY.kicad_pcb
-kicad-cli sch erc --format json -o reports/schematic-erc.json hardware/FireFLY.kicad_sch
-kicad-cli sch export netlist --format kicadxml -o reports/schematic-netlist.xml hardware/FireFLY.kicad_sch
-
-Then run scripts/validate_final.py with KiCad's Python interpreter.
-On macOS the bundled interpreter is:
+KiCad Python on this Mac:
 /Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3
-The CLI is /Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli.
+KiCad CLI:
+/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli
 
-validate_final.py checks nets, layers, thickness, vias, assembly side and USB
-contacts against fixtures/connector-baseline.kicad_pcb (a historical baseline,
-not an alternate active design).
+VALIDATE
+Using KiCad Python:
+  scripts/validate_castellated.py
+  scripts/validate_castellated_panel.py --size 2
+  scripts/validate_castellated_panel.py --size 3
+The first validates the current circuit, contacts, stack-up and paste clearances.
+Panel checks compare every replicated pad/net/trace/via, BOM/CPL and model path.
+fixtures/connector-baseline.kicad_pcb is a historical regression fixture,
+not an alternative board to order.
 
-refresh_geometry.py updates hardware/data/geometry.json from the current PCB.
-build_readable_schematic.py regenerates the native schematic and symbol library;
-it saves the first previous schematic under hardware/.history/.
-build_visual_guide.py generates docs/pdf/FireFLY-visual-guide.pdf using ReportLab.
-Generator scripts overwrite their outputs; run only when regeneration is intended.
+KiCad DRC input:
+  hardware/variants/castellated-10x10/FireFLY-castellated.kicad_pcb
+KiCad ERC input:
+  hardware/variants/castellated-10x10/FireFLY-castellated.kicad_sch
+Save new review reports separately if preserving the ordered-version snapshot.
 
-WEB 3D MODEL
-python3 scripts/export_web_model.py
-Exports the active board to website/dist/assets/FireFLY.glb using KiCad 10.
-Restores custom STEP component colors from matching local WRL models.
-The website hosts model-viewer 4.4.0 locally with its Apache-2.0 license.
-The web export omits via holes in a temporary presentation copy only.
-The active PCB and manufacturing files keep all vias.
+PANELS
+Using KiCad Python, build_castellated_panels.py --size 2 (or --size 3).
+Then use ordinary Python for export_castellated_panels.py with the same size.
+These overwrite the current panel and fabrication exports: the Git tag and
+manufacturing/ordered-castellated-2026-10-16.json identify the ordered snapshot.
+Mechanical support and USB tip finishing still require physical validation.
 
-Rounded-outline regression fixture: fixtures/rounded-outline.json.
-USB contact dimensions still compare against the historical connector fixture.
-
-CASTELLATED TIP-TAB PANELS
-Using KiCad bundled Python, run build_castellated_panels.py --size 2
-or --size 3. Then run export_castellated_panels.py with the same --size
-using ordinary Python. The export checks DRC and circuit replication,
-then creates the matched Gerber and assembly ZIPs.
-validate_castellated_panel.py (KiCad Python) checks routing, pads, nets,
-mouse-bite geometry, BOM/CPL and model paths. Mechanical handling and
-USB tip finishing still require manufacturer review; see panel README.
+OTHER EXPORTS
+export_web_model.py reads the current castellated PCB and writes the website
+GLB. Via holes are omitted only in its temporary presentation copy.
+export_print_model.py reads the current PCB and makes a no-overhang printable
+STL under hardware/exports/. Requires numpy, trimesh and manifold3d.
+package_arduino.py packages the Arduino source and updates the website download.
+The website and print exports were not regenerated during repository cleanup.

@@ -1,0 +1,12 @@
+Repository cleanup — 2026-10-16
+
+56 ordered-version fabrication files and all three native source files
+verified byte-for-byte against the preserved pre-cleanup release.
+Current single-board DRC: 0 violations / 0 unconnected items.
+Current schematic ERC: 0 violations.
+Single-board geometry/net/connector validation: PASS.
+2x2 and 3x3 panel circuit replication, BOM/CPL and 3D model paths: PASS.
+Website and Arduino source retained without changes.
+Obsolete tracked files remain recoverable from Git tag
+castellated-pre-cleanup-2026-10-16.
+Untracked experiments and nested histories: ../.firefly-recovery-2026-10-16/.

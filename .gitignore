@@ -1,5 +1,3 @@
-# Preserved local history and downloaded development tools
-/archive/
 # KiCad local state, locks, backups
 *.kicad_prl
 *.lck

@@ -13,11 +13,12 @@ import trimesh
 import manifold3d as m
 
 ROOT = Path(__file__).resolve().parents[1]
-BOARD = ROOT / 'hardware/FireFLY.kicad_pcb'
+BOARD = ROOT / 'hardware/variants/castellated-10x10/FireFLY-castellated.kicad_pcb'
 CLI = '/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
 TEMP = ROOT / '.build/print-model'
 OUT = ROOT / 'hardware/exports/FireFLY-draped-no-vias.stl'
 TEMP.mkdir(parents=True, exist_ok=True)
+OUT.parent.mkdir(parents=True, exist_ok=True)
 before = hashlib.sha256(BOARD.read_bytes()).hexdigest()
 raw = TEMP / 'FireFLY-assembly.stl'
 subprocess.run([CLI, 'pcb', 'export', 'stl', '--force', '--subst-models',
@@ -90,7 +91,7 @@ bad = (normals[:, 2] < -1e-6) & (printable.triangles[:, :, 2].max(axis=1) > 1e-5
 assert not bad.any(), 'Overhanging underside found'
 printable.export(OUT)
 # Matching plain stock model for a connector/outline fit check.
-bare_solid = solid ^ m.Manifold.cube((9.5, 9.5, 0.8))
+bare_solid = solid ^ m.Manifold.cube((float(bare.extents[0]), float(bare.extents[1]), 0.8))
 bare_print = mesh_from_solid(bare_solid)
 assert bare_print.is_watertight and len(bare_solid.decompose()) == 1
 bare_print.export(ROOT / 'hardware/exports/FireFLY-bare-no-vias.stl')

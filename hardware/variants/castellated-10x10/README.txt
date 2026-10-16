@@ -2,7 +2,7 @@ FireFLY — 10 mm castellated prototype
 ====================================
 Eight plated half-holes on the three free edges; the USB tongue is unchanged.
 Overall board envelope including tongue: 10.0 x 10.0 mm. Two copper layers,
-0.8 mm board thickness. This is a separate variant of the 9.5 mm solder-pad PCB.
+0.8 mm board thickness. This is the active hardware design; the earlier solder-pad PCB is retired.
 
 Contact construction: 0.6 mm plated drill. Top copper diameter is 1.1 mm
 (0.25 mm ring); bottom copper diameter is 1.4 mm (0.40 mm ring). Drill centers lie on the routed board outline. Copper and mask
@@ -47,8 +47,10 @@ Manufacture as a prototype:
 - Q1 is SI2101A-TP / C6488156. JLC CPL rotation stays 0 degrees.
 - BOM has 9 part types / 12 fitted components. Passives retain the selected
   basic-part codes. Confirm stock and assembly orientation during ordering.
-- Existing 2x2, 3x3 and 4x4 panels contain the original board, not this variant.
-  Do not combine their Gerbers or CPL with this package.
+- Current panels are manufacturing/jlcpcb/castellated-panel-2x2/ and
+  manufacturing/jlcpcb/castellated-panel-3x3/. Each has matched BOM/CPL files.
+  Both use connector-tip tabs, with mouse bites inset by 0.15 mm.
+  Earlier solder-pad panels have been removed from the working tree.
 
 Validation:
 KiCad 10 DRC: 0 violations, 0 unconnected items. No DRC exclusions.
