@@ -3,7 +3,7 @@ import './vendor/model-viewer-4.4.0.min.js';
 const model = document.querySelector('#board-model');
 const status = document.querySelector('#model-status');
 const controls = [...document.querySelectorAll('[data-view]')];
-const views = {angled: '-35deg 40deg 110%', top: '0deg 0deg 105%', bottom: '0deg 180deg 105%'};
+const views = {angled: '-35deg 40deg 145%', top: '0deg 0deg 135%', bottom: '180deg 180deg 135%'};
 
 model.addEventListener('load', () => {
   model.querySelector('.model-progress').hidden = true;
@@ -19,9 +19,11 @@ model.addEventListener('error', () => {
 controls.forEach(button => button.addEventListener('click', () => {
   model.cameraOrbit = views[button.dataset.view];
   model.cameraTarget = 'auto auto auto';
+  model.fieldOfView = '30deg';
   // Reapply an unchanged preset after the user drags or zooms.
   model.requestUpdate('cameraOrbit');
   model.requestUpdate('cameraTarget');
+  model.requestUpdate('fieldOfView');
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) model.jumpCameraToGoal();
   controls.forEach(control => control.setAttribute('aria-pressed', String(control === button)));
 }));
