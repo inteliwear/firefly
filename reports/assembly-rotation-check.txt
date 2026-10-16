@@ -1,0 +1,28 @@
+FireFLY assembly rotation correction — 2026-10-16
+
+Q1: MCC SI2101A-TP, JLC/LCSC C6488156, SOT-323.
+KiCad Tiny:Q1 orientation: 180 degrees.
+Corrected JLCPCB CPL orientation: 0 degrees (previously 180).
+
+Top view, USB tongue on the right:
+Pad 1 Gate, VBUS:  (99.1075, 104.20) — lower right
+Pad 2 Source, VSYS:(99.1075, 102.90) — upper right
+Pad 3 Drain, BAT+:(97.3325, 103.55) — middle left
+Coordinates above use KiCad's downward-positive Y.
+
+Observed the saved FireFLY-10x10-QUOTE-ONLY_Y82 assembly preview in
+Safari, JLCPCB cart > PCBA Product Detail > Part Placement.
+Q1 at the old CPL 180 degrees has two leads on the left and one on the
+right, opposite the PCB footprint. Correcting by 180 degrees gives 0.
+This is a CPL library rotation offset; the PCB footprint stays unchanged.
+
+Updated the single-board CPL, quote-folder CPL and 2x2/3x3/4x4 panel
+CPLs, including their assembly/quote ZIP packages. Only Q1 rotation
+values changed; positions, all other parts and all fabrication data match.
+The existing online cart still contains the older upload. Corrected CPLs
+have not been re-uploaded; verify the three numbered leads after import.
+
+Diode D3 remains GOODWORK RB521S-30 / C22470854 throughout the BOM.
+C7502714 is hongjiacheng B5819WT, also SOD-523 and Extended, but is
+not currently selected. Live catalog stock is recorded in the adjacent
+parts-stock-2026-10-16.json file. No diode substitution was made.

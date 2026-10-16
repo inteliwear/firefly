@@ -1,0 +1,36 @@
+{
+  "checked_date": "2026-10-16",
+  "source": "https://cart.jlcpcb.com/shoppingCart/smtGood/getComponentDetail?componentCode={code}",
+  "parts": {
+    "C7502714": {
+      "componentModelEn": "B5819WT",
+      "componentBrandEn": "hongjiacheng",
+      "componentSpecificationEn": "SOD-523",
+      "stockCount": 66031,
+      "overseasStockCount": 66031,
+      "componentLibraryType": "expand",
+      "initialPrice": 0.0158,
+      "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406131652_hongjiacheng-B5819WT_C7502714.pdf"
+    },
+    "C22470854": {
+      "componentModelEn": "RB521S-30",
+      "componentBrandEn": "GOODWORK",
+      "componentSpecificationEn": "SOD-523",
+      "stockCount": 38369,
+      "overseasStockCount": 38369,
+      "componentLibraryType": "expand",
+      "initialPrice": 0.0156,
+      "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2406241111_GOODWORK-RB521S-30_C22470854.pdf"
+    },
+    "C6488156": {
+      "componentModelEn": "SI2101A-TP",
+      "componentBrandEn": "MCC(Micro Commercial Components)",
+      "componentSpecificationEn": "SOT-323",
+      "stockCount": 724,
+      "overseasStockCount": 724,
+      "componentLibraryType": "expand",
+      "initialPrice": 0.0345,
+      "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312121233_MCC-Micro-Commercial-Components-SI2101A-TP_C6488156.pdf"
+    }
+  }
+}

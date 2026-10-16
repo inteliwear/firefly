@@ -68,6 +68,9 @@ p.write_text(p.read_text().replace('${KIPRJMOD}/models/',
 (OUT/'fp-lib-table').write_text('(fp_lib_table (version 7) (lib (name "Tiny") (type "KiCad") (uri "${KIPRJMOD}/../../../hardware/Tiny.pretty") (options "") (descr "FireFLY footprints")))\n')
 base=list(csv.DictReader(io.StringIO((ROOT/'manufacturing/jlcpcb/FireFLY-CPL.csv').read_text())))
 placements={row['Designator']:row for row in base};result=[]
+# C6488156 has a 180-degree JLC library offset from Tiny:Q1.
+# KiCad Q1 = 180 degrees; JLC CPL Q1 = 0 degrees (two leads at +X).
+assert placements['Q1']['Rotation']=='0', 'Q1 requires the JLC-specific rotation correction'
 for f in b.GetFootprints():
  m=re.fullmatch(r'B(\d+)_(.+)',f.GetReference())
  if not m or m[2] not in placements:continue
