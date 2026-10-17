@@ -3,7 +3,8 @@
 The cable is a presentation model, not a connector fit/compliance simulation.
 """
 from pathlib import Path
-import bpy,math,sys
+import bpy,math,sys,json
+from bpy_extras.object_utils import world_to_camera_view
 from mathutils import Vector
 ROOT=Path(__file__).resolve().parents[1]; BUILD=ROOT/'.build/cable'; BUILD.mkdir(parents=True,exist_ok=True)
 OUT=ROOT/'renders'
@@ -12,7 +13,7 @@ s=bpy.context.scene
 rig=bpy.data.objects['Board • animated assembly'];rig.animation_data_clear()
 for o in list(bpy.data.objects):
     if o.type in ('FONT','CURVE','LIGHT','CAMERA') or o.name=='Backdrop':bpy.data.objects.remove(o,do_unlink=True)
-s.timeline_markers.clear();s.frame_start=1;s.frame_end=120;s.render.fps=24
+s.timeline_markers.clear();s.frame_start=1;s.frame_end=264;s.render.fps=24
 rig.rotation_euler=(0,0,0)
 for frame,x in [(1,-6.5),(16,-6.5),(90,0),(120,0)]:
     rig.location=(x,0,0);rig.keyframe_insert('location',frame=frame)
@@ -74,6 +75,19 @@ sp=c.splines.new('BEZIER');sp.bezier_points.add(5)
 for p,v in zip(sp.bezier_points,[(22.5,0,0),(28,0,-.12),(34,2,-.5),(38,7,-.6),(43,10,-.5),(54,10,-.4)]):
     p.co=v;p.handle_left_type='AUTO';p.handle_right_type='AUTO'
 o=bpy.data.objects.new('Cable • flexible jacket',c);bpy.context.collection.objects.link(o);c.materials.append(rubber)
+# Roll the connected assembly together so the plug stays seated. Lift it clear
+# of the studio surface before the underside reveal.
+bpy.ops.object.empty_add(type='PLAIN_AXES', location=(0,0,0))
+connected=bpy.context.object;connected.name='Connected assembly • underside reveal'
+rig.parent=connected
+for o in list(bpy.data.objects):
+    if o.name.startswith(('USB-C ', 'Cable •')):
+        o.parent=connected
+for f,angle,z in [(1,0,0),(120,0,0),(150,0,6),(218,math.pi,6),(264,math.pi,6)]:
+    connected.rotation_euler=(angle,0,angle);connected.location=(0,0,z)
+    connected.keyframe_insert('rotation_euler',frame=f);connected.keyframe_insert('location',frame=f)
+for fc in connected.animation_data.action.fcurves:
+    for k in fc.keyframe_points:k.handle_left_type='AUTO_CLAMPED';k.handle_right_type='AUTO_CLAMPED'
 # Broad dark studio floor and softbox lighting.
 floor=material('Studio • deep green satin',(.012,.023,.018),.18,.36)
 box('Studio ground',(5,0,-2.65),(240,240,.2),floor,.0)
@@ -87,11 +101,11 @@ area('Studio • firefly rim',(12,-12,8),1800,12,(1,.7,.23),target=(2,0,0))
 area('Studio • socket fill',(-15,1,5),1300,8,(.9,.95,1),target=(2,0,0))
 s.world.node_tree.nodes['Background'].inputs[0].default_value=(.03,.045,.04,1);s.world.node_tree.nodes['Background'].inputs[1].default_value=.35
 bpy.ops.object.camera_add(location=(-20,-29,34));cam=bpy.context.object;cam.name='Camera • insertion close-up';s.camera=cam
-cam.rotation_euler=(Vector((6,0,0))-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.type='ORTHO';cam.data.ortho_scale=41
+cam.rotation_euler=(Vector((6,0,0))-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.type='ORTHO';cam.data.ortho_scale=41;cam.rotation_mode='QUATERNION'
 # A gentle change in viewpoint keeps the seated shot dimensional.
-for f,loc,target,scale in [(1,(-20,-29,34),(5,0,0),41),(120,(-17,-26,33),(6,0,0),37)]:
-    cam.location=loc;cam.rotation_euler=(Vector(target)-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.ortho_scale=scale
-    cam.keyframe_insert('location',frame=f);cam.keyframe_insert('rotation_euler',frame=f);cam.data.keyframe_insert('ortho_scale',frame=f)
+for f,loc,target,scale in [(1,(-20,-29,34),(5,0,0),41),(120,(-17,-26,33),(6,0,0),37),(150,(-17,-26,39),(-1,0,6),36),(184,(0,-25,44),(0,-3,6),40),(200,(5,-20,44),(1,-1.5,6),38),(218,(8,-16,44),(1,0,6),26),(264,(8,-16,44),(1,0,6),26)]:
+    cam.location=loc;cam.rotation_quaternion=(Vector(target)-cam.location).to_track_quat('-Z','Y');cam.data.ortho_scale=scale
+    cam.keyframe_insert('location',frame=f);cam.keyframe_insert('rotation_quaternion',frame=f);cam.data.keyframe_insert('ortho_scale',frame=f)
 # Warm LED glow is an illustrative power-on cue, not a firmware behavior claim.
 led=bpy.data.materials.get('WRL_2')
 if led:
@@ -101,16 +115,26 @@ s.render.engine='BLENDER_EEVEE_NEXT';s.eevee.taa_render_samples=48
 s.render.resolution_x=1920;s.render.resolution_y=1080;s.render.resolution_percentage=100
 s.render.image_settings.file_format='PNG';s.render.image_settings.color_mode='RGB'
 s.render.film_transparent=False
-for f,title in [(1,'Aligned'),(16,'Insert'),(90,'Seated'),(104,'Illustrative LED glow')]:s.timeline_markers.new(title,frame=f)
+for f,title in [(1,'Aligned'),(16,'Insert'),(90,'Seated'),(104,'Illustrative LED glow'),(120,'Lift connected assembly'),(150,'Rotate to underside'),(218,'Castellated pads • fully lit hold')]:s.timeline_markers.new(title,frame=f)
+# Check every frame: the complete board must stay in the camera frame.
+framing=[]
+for frame in range(1,s.frame_end+1):
+    s.frame_set(frame)
+    points=[world_to_camera_view(s,cam,o.matrix_world @ Vector(c)) for o in rig.children if o.type=='MESH' for c in o.bound_box]
+    bounds=[min(p.x for p in points),min(p.y for p in points),max(p.x for p in points),max(p.y for p in points)]
+    framing.append({'frame':frame,'bounds':bounds})
+(BUILD/'framing.json').write_text(json.dumps(framing))
+clipped=[f for f in framing if min(f['bounds'][:2])<0 or max(f['bounds'][2:])>1]
+if clipped:raise RuntimeError(f'Board clips frame: {clipped[:3]}')
 s.frame_set(110);s.render.filepath='//../.build/cable/frame_'
 bpy.context.preferences.filepaths.save_version=0;bpy.ops.file.pack_all();bpy.ops.wm.save_as_mainfile(filepath=str(OUT/'FireFLY-cable.blend'))
 if '--preview' in sys.argv:
     s.render.resolution_percentage=65;s.eevee.taa_render_samples=24
-    for f in [1,55,110]:
+    for f in [184,240]:
         s.frame_set(f);s.render.filepath=str(BUILD/f'preview-{f}.png');bpy.ops.render.render(write_still=True)
 if '--render' in sys.argv:
     s.render.filepath=str(BUILD/'frame_');bpy.ops.render.render(animation=True)
 if '--still' in sys.argv:
     s.render.resolution_x=3200;s.render.resolution_y=1800;s.eevee.taa_render_samples=96
-    for frame,name in [(55,'FireFLY-plugging-in.png'),(110,'FireFLY-plugged-in.png')]:
+    for frame,name in [(55,'FireFLY-plugging-in.png'),(110,'FireFLY-plugged-in.png'),(240,'FireFLY-connected-pads.png')]:
         s.frame_set(frame);s.render.filepath=str(OUT/name);bpy.ops.render.render(write_still=True)

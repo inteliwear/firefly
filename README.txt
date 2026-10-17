@@ -28,9 +28,9 @@ FIRMWARE AND WEBSITE
 arduino/ contains the board support, installer, examples and USB boot reset.
 Select Tools > PCB version > 10 mm castellated (D4 = PA2).
 See arduino/README.txt for installation and the current pin mapping.
-website/dist/ is the existing published website snapshot; cleanup did not
-alter or redeploy it. Its earlier-board illustrations/downloads should be
-updated separately before using the site as documentation for this revision.
+website/dist/ is the public site at https://firefly.inteliwear.xyz.
+It documents the ordered castellated revision, with the current interactive
+pinout, 3D model, cable film and narrated hardware walkthrough.
 
 USEFUL FILES
 hardware/variants/castellated-10x10/README.txt   current pinout and board notes

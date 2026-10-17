@@ -1,8 +1,9 @@
 FireFLY — cable insertion
 ========================
-FireFLY-cable.mp4          5-second, 1080p insertion animation
+FireFLY-cable.mp4          11-second, 1080p insertion and underside reveal
 FireFLY-plugging-in.png    3200 x 1800 mid-insertion still
 FireFLY-plugged-in.png     3200 x 1800 connected still
+FireFLY-connected-pads.png 3200 x 1800 fully lit underside still
 FireFLY-cable.blend        Editable Blender assembly and cable scene
 
 The board is the existing ordered castellated assembly, unchanged. Via holes
@@ -16,7 +17,11 @@ about installed firmware behavior. No hardware or manufacturing files changed.
 
 Rebuild from the repository root
   /Applications/Blender.app/Contents/MacOS/Blender -b --python scripts/render_cable.py -- --render --still
-  ffmpeg -framerate 24 -start_number 1 -i .build/cable/frame_%04d.png -vf "scale=out_color_matrix=bt709,fade=t=in:st=0:d=0.2,fade=t=out:st=4.75:d=0.25" -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -movflags +faststart renders/FireFLY-cable.mp4
+  python3 scripts/package_cable.py
 
-Use --preview to check three draft frames without rendering the full animation.
+The connected board and cable lift and turn together. The final view holds
+on the castellated underside contacts, fully lit, with no fade-out.
+Every frame is checked to keep the full board within the camera framing.
+
+Use --preview to check two draft frames without rendering the full animation.
 The script loads FireFLY-studio.blend and saves to FireFLY-cable.blend.

@@ -1,6 +1,6 @@
 {
-  "frames": 120,
-  "duration_seconds": 5,
+  "frames": 264,
+  "duration_seconds": 11,
   "resolution": [
     1920,
     1080
@@ -10,5 +10,7 @@
     1800
   ],
   "ordered_files_unchanged": true,
+  "board_in_frame_at_every_frame": true,
+  "ending": "Fully lit underside hold; no fade-out",
   "cable_model": "Original illustrative geometry, not physical fit certification"
 }

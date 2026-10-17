@@ -1,0 +1,213 @@
+FIREFLY — COMPLETE WALKTHROUGH
+Synthetic narration: macOS Samantha.
+Source: the ordered 10 mm castellated PCB and the local Arduino development support.
+
+00:00:00  01 / MEET FIREFLY
+10 × 10 mm overall · 0.8 mm thick
+
+12 fitted components. Two copper layers.
+USB, a microcontroller, two RGB LEDs,
+a boot button and a touch electrode.
+Eight castellated contacts connect it
+to the rest of your project.
+
+The 10 mm envelope includes the USB tongue.
+
+Narration:
+Meet Firefly. This entire board, including its USB tongue, fits inside ten by ten millimeters. Twelve fitted components give you a microcontroller, two color LEDs, a boot button, and a touch electrode underneath. Let's take a tour.
+
+00:00:16  02 / THE BRAIN
+U1 · CH32X035F8U6 · QFN-20
+
+48 MHz RISC-V processor.
+20 KiB RAM.
+62 KiB available to Arduino sketches.
+
+Runs your code and handles USB.
+
+The package is only 3 × 3 mm.
+
+Narration:
+The large square is the brain: a C H thirty two X zero thirty five microcontroller. It runs at forty eight megahertz, with twenty kibibytes of RAM and sixty two kibibytes available for Arduino sketches.
+
+00:00:29  03 / USB IN THE PCB
+J1 · R1 + R2, each 5.1 kΩ
+
+The PCB tongue forms the USB contacts.
+D+ and D− carry data to the MCU.
+VBUS brings in USB power.
+
+R1 and R2 pull the two CC nets to GND.
+
+Physical connector fit and USB operation
+await testing on the assembled prototype.
+
+Narration:
+There is no separate USB connector body. The contacts are part of the PCB. Data runs directly to the microcontroller. These two five point one kilo ohm resistors pull the C C nets to ground. Physical connector fit still needs prototype testing.
+
+00:00:45  04 / TWO TINY RGB LEDS
+D1 + D2 · WS2816A · 1.3 mm packages
+
+Each LED has its own data pin.
+LED_LEFT  →  PB11
+LED_RIGHT →  PA4
+
+They can show different colors.
+
+Addressable LEDs need a protocol driver;
+digitalWrite() alone will not set a color.
+
+Narration:
+The two corner parts are addressable R G B LEDs. Each has a separate data pin, so they can show different colors independently. They need an addressable LED driver, rather than an ordinary digital write command.
+
+00:00:58  05 / THE BOOT BUTTON
+SW1 · R3, 4.7 kΩ
+
+Hold BOOT while connecting USB.
+Then release it to use the factory loader.
+
+SW1 connects D+ to the pull-up path.
+R3 provides the 4.7 kΩ pull-up.
+
+Use Arduino’s USB recovery upload mode
+for the first upload or an unresponsive sketch.
+
+Narration:
+Hold the boot button while plugging into USB, then release it to enter the factory loader. The button connects D plus through this four point seven kilo ohm pull-up resistor. This is the recovery route for the first upload or an unresponsive sketch.
+
+00:01:12  06 / USB POWER PATH
+D3 · B5819WT Schottky diode
+
+USB VBUS → D3 → system power.
+
+The diode passes USB power forward
+and blocks reverse current along
+that path.
+
+System power is called VSYS in the circuit
+and VCC on the board’s edge contact.
+
+Narration:
+This small diode brings USB power onto the system rail and blocks current from flowing backwards along that path. The circuit calls the rail V sys. The edge contact calls the same rail V C C.
+
+00:01:25  07 / BATTERY SELECTION
+Q1 · SI2101A-TP     R4 · 5.1 kΩ
+
+Battery positive connects to BAT.
+Q1 is the P-channel MOSFET switch.
+USB present: its gate is driven high.
+USB absent: R4 pulls the gate low,
+allowing the battery to supply VSYS.
+
+No battery charger, undervoltage cutoff
+or reverse-battery protection is included.
+
+Narration:
+The battery path uses a P channel MOSFET. USB power drives its gate high. Without USB, R four pulls the gate low so the battery can supply the board. This circuit does not charge the battery or protect it against deep discharge or reversed polarity.
+
+00:01:41  08 / TWO SMALL CAPACITORS
+C1 · 100 nF     C2 · 1 µF
+
+Both sit between VSYS and GND.
+
+They provide local charge storage
+and help reduce fast voltage changes
+on the supply rail.
+
+All fitted components are on the top side.
+
+Narration:
+The two capacitors sit across power and ground. One is one hundred nanofarads; the other is one microfarad. They provide local charge storage and help steady the power rail. Now let's turn the board over.
+
+00:01:55  09 / TOUCH ON THE BACK
+E1 · TOUCH = PB1 · A2
+
+The circular electrode is under
+the solder mask.
+
+It connects to PB1, also named TOUCH.
+The Arduino package exposes the pin.
+
+Touch sensing needs its own driver and
+calibration; it is not yet hardware-validated.
+
+Narration:
+The circle on the back is a touch electrode beneath the solder mask. It connects to P B one, exposed as touch and A two in Arduino. The hardware provides the electrode; sensing software and calibration are still needed.
+
+00:02:09  10 / FIVE GPIO CONTACTS
+Use the castellated-board pin mapping
+
+D0  →  PB3
+D1  →  PB0     also A1
+D2  →  PA6     also A0
+D3  →  PA3
+D4  →  PA2
+
+Numbering starts beside GND.
+Select the 10 mm castellated PCB revision.
+
+Narration:
+Five edge contacts are general purpose input and output. The labels start at D zero beside ground. D one also provides analog input A one, and D two provides A zero. Use the castellated board selection so Arduino uses this exact pin mapping.
+
+00:02:25  11 / THREE POWER CONTACTS
+VCC · BAT · GND
+
+VCC → the selected system supply.
+BAT → battery positive.
+GND → shared ground / battery negative.
+
+VCC is not a regulated 3.3 V output.
+
+Match external devices to the actual
+supply and signal voltages before wiring.
+
+Narration:
+The other three contacts are power. V C C is the selected system supply, B A T is battery positive, and ground is the shared return. V C C is not a regulated three point three volt output, so check voltage compatibility before connecting other devices.
+
+00:02:41  12 / SOLDER FROM THE EDGES
+Eight plated half-holes · three free edges
+
+The cut-through plated holes form
+solderable edge contacts.
+
+Larger copper rings on the underside
+provide extra soldering area.
+The top rings stay compact.
+
+0.6 mm drills · 1.1 mm top pads
+1.4 mm bottom pads · 2-layer PCB
+
+Narration:
+These are castellations: plated holes cut through at the board edges. They make the signals accessible for soldering. The copper rings are larger underneath for extra soldering area, while the top rings stay small to leave room for components.
+
+00:02:57  13 / YOUR FIRST SKETCH
+Board: FireFLY · PCB: 10 mm castellated
+
+1. Install the local FireFLY support.
+2. Select the castellated PCB revision.
+3. Choose USB recovery upload mode.
+4. Hold BOOT while connecting USB.
+5. Upload the USBSerial example.
+
+The local Arduino README contains the
+installer and platform-specific instructions.
+
+Narration:
+To get started, install the Firefly Arduino support and select the ten millimeter castellated revision. Choose USB recovery, hold boot while connecting, and upload the USB serial example. The project includes an installer and detailed instructions.
+
+00:03:13  14 / KEEP USB AVAILABLE
+Serial = USB CDC · 1200-baud reset request
+
+After the sketch starts, select its port
+and switch to USB automatic upload.
+The support requests the factory loader
+through a 1200-baud open and close.
+Call yield() in long, tight loops.
+
+Development preview: compilation is checked.
+USB, uploads, LEDs and touch still need
+validation on the physical board.
+
+Narration:
+For later uploads, select the sketch's USB serial port and automatic upload mode. The support requests the factory loader through a twelve hundred baud open and close. Keep USB responsive by yielding in long loops. This is development support: compilation is checked, but the complete hardware behavior still needs testing.
+
