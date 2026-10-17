@@ -10,12 +10,12 @@ s=bpy.context.scene
 for o in list(bpy.data.objects):
     if o.type in ('FONT','CURVE','LIGHT') or o.name=='Backdrop':bpy.data.objects.remove(o,do_unlink=True)
 rig=bpy.data.objects['Board • animated assembly'];rig.animation_data_clear()
-rig.location=(0,0,0);rig.rotation_euler=[math.radians(a) for a in (23,-28,-32)]
+rig.location=(0,0,0);rig.rotation_euler=[math.radians(a) for a in (14,0,-90)]
 s.frame_set(1);bpy.context.view_layer.update()
 points=[o.matrix_world @ Vector(c) for o in rig.children if o.type=='MESH' for c in o.bound_box]
 lo=Vector(tuple(min(p[i] for p in points) for i in range(3)));hi=Vector(tuple(max(p[i] for p in points) for i in range(3)));center=(lo+hi)/2
 cam=s.camera;cam.animation_data_clear();cam.data.animation_data_clear();cam.location=(center.x,center.y,35);cam.rotation_euler=(0,0,0)
-cam.data.type='ORTHO';cam.data.ortho_scale=max(hi.x-lo.x,hi.y-lo.y)*1.20
+cam.data.type='ORTHO';cam.data.ortho_scale=max(hi.x-lo.x,hi.y-lo.y)*1.24
 # A dark studio surface keeps the tiny board legible at checkout thumbnail size.
 bpy.ops.mesh.primitive_plane_add(size=200,location=(center.x,center.y,lo.z-.7));ground=bpy.context.object;ground.name='Charcoal studio surface'
 m=bpy.data.materials.new('Charcoal satin');m.use_nodes=True;bs=m.node_tree.nodes.get('Principled BSDF')
