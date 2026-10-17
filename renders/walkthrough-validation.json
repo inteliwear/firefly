@@ -1,12 +1,12 @@
 {
-  "duration_seconds": 213.54166666666666,
-  "frames": 5125,
+  "duration_seconds": 242.875,
+  "frames": 5829,
   "resolution": [
     1920,
     1080
   ],
   "chapters": 14,
-  "audio": "Synthetic narration, macOS Samantha",
+  "audio": "Synthetic narration, Kokoro-82M v1.0, Heart (af_heart)",
   "subtitles": "English, selectable; approximate cue timing",
   "component_coverage": [
     "BATpad",

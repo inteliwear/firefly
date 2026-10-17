@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Encode Blender chapter plates/flips into a narrated, chaptered 1080p walkthrough."""
 from pathlib import Path
-import json,subprocess,wave,textwrap,hashlib,shutil
+import json,subprocess,wave,textwrap,hashlib,shutil,sys
 ROOT=Path(__file__).resolve().parents[1]; BUILD=ROOT/'.build/walkthrough'; OUT=ROOT/'renders'
 chapters=json.loads((BUILD/'timing.json').read_text()); fps=24
 segments=[]
@@ -15,7 +15,12 @@ for c in chapters:
     segments.append(clip)
     if i in (8,12):
         clip=BUILD/f'turn-{i:02}.mp4'
-        run(['ffmpeg','-v','error','-y','-framerate','24','-start_number',str(c['end']+1),'-i',str(BUILD/f'flip-{i:02}-%05d.png'),'-frames:v','36','-vf','scale=out_color_matrix=bt709',*video,str(clip)])
+        if '--reuse-flips' in sys.argv:
+            assert clip.exists(),f'Render the flip clip first: {clip}'
+            info=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=nb_frames','-of','json',str(clip)]))
+            assert int(info['streams'][0]['nb_frames'])==36
+        else:
+            run(['ffmpeg','-v','error','-y','-framerate','24','-start_number',str(c['end']+1),'-i',str(BUILD/f'flip-{i:02}-%05d.png'),'-frames:v','36','-vf','scale=out_color_matrix=bt709',*video,str(clip)])
         segments.append(clip)
     print(f'Encoded chapter {i}/14',flush=True)
 concat=BUILD/'concat.txt';concat.write_text(''.join(f"file '{p}'\n" for p in segments))
@@ -31,8 +36,8 @@ with wave.open(str(BUILD/'narration.wav'),'wb') as w:w.setnchannels(1);w.setsamp
 def stamp(seconds,comma=False):
     ms=round(seconds*1000); h,ms=divmod(ms,3600000);m,ms=divmod(ms,60000);s,ms=divmod(ms,1000)
     return f'{h:02}:{m:02}:{s:02}{"," if comma else "."}{ms:03}'
-srt=[];transcript=['FIREFLY — COMPLETE WALKTHROUGH','Synthetic narration: macOS Samantha.','Source: the ordered 10 mm castellated PCB and the local Arduino development support.','']
-meta=[';FFMETADATA1','title=FireFLY — Complete walkthrough','comment=Synthetic narration; hardware development preview.']
+srt=[];transcript=['FIREFLY — COMPLETE WALKTHROUGH','Synthetic narration: Kokoro-82M v1.0, Heart (af_heart).','Source: the ordered 10 mm castellated PCB and the local Arduino development support.','']
+meta=[';FFMETADATA1','title=FireFLY — Complete walkthrough','comment=Kokoro Heart synthetic narration; hardware development preview.']
 for c in chapters:
     start=(c['start']-1)/fps;end=c['end']/fps
     meta += ['[CHAPTER]','TIMEBASE=1/1000',f'START={round(start*1000)}',f'END={round(end*1000)}',f"title={c['index']:02} — {c['title']}"]
@@ -59,6 +64,6 @@ for group in ['sha256','native_source_sha256']:
     for p,h in record[group].items():assert hashlib.sha256((ROOT/p).read_bytes()).hexdigest()==h,p
 features=set(f for c in chapters for f in c['features'])
 assert {'U1','D1','D2','D3','Q1','SW1','R1','R2','R3','R4','C1','C2','J1','E1'}<=features
-(OUT/'walkthrough-validation.json').write_text(json.dumps({'duration_seconds':chapters[-1]['end']/fps,'frames':int(v['nb_read_frames']),'resolution':[1920,1080],'chapters':14,'audio':'Synthetic narration, macOS Samantha','subtitles':'English, selectable; approximate cue timing','component_coverage':sorted(features),'ordered_files_unchanged':True},indent=2)+'\n')
+(OUT/'walkthrough-validation.json').write_text(json.dumps({'duration_seconds':chapters[-1]['end']/fps,'frames':int(v['nb_read_frames']),'resolution':[1920,1080],'chapters':14,'audio':'Synthetic narration, Kokoro-82M v1.0, Heart (af_heart)','subtitles':'English, selectable; approximate cue timing','component_coverage':sorted(features),'ordered_files_unchanged':True},indent=2)+'\n')
 shutil.copyfile(BUILD/'plate-01.png',OUT/'FireFLY-walkthrough-cover.png')
 print('COMPLETE:',movie,flush=True)

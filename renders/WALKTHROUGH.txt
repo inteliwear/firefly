@@ -10,7 +10,9 @@ walkthrough-validation.json        Coverage and media checks
 The tour covers all twelve fitted components, the USB tongue, touch electrode,
 five GPIOs, three power contacts, castellations, and Arduino setup/recovery.
 It uses the ordered castellated revision, including D4 = PA2.
-The video has synthetic narration from the local macOS Samantha voice.
+The video has local neural narration from Kokoro-82M v1.0, voice af_heart,
+at speed 0.96. Audio is normalized to -16 LUFS, with a -1.5 dBTP ceiling.
+Chapter holds and captions follow the new narration pace.
 Chapter explanations are held still for reading, with two rendered 3D flips.
 The yellow outlines are annotations, not additions to the physical PCB.
 
@@ -26,7 +28,7 @@ be performed. VCC is unregulated; the battery circuit has no charger or cell
 protection. The original studio film and ordered fabrication files are retained.
 
 Rebuild on this Mac, from the repository root
-  python3 scripts/prepare_walkthrough.py
+  .build/tts-env/bin/python scripts/prepare_walkthrough.py
   /Applications/Blender.app/Contents/MacOS/Blender -b --python scripts/render_walkthrough.py -- --plates --flips
   python3 scripts/package_walkthrough.py
 
@@ -34,3 +36,17 @@ The renderer reuses renders/FireFLY-studio.blend. Chapter text and narration liv
 in scripts/walkthrough_chapters.json. Timing, audio and intermediate frames go
 under .build/walkthrough/. The saved Blender scene includes the full timeline
 and packed narration, so it remains editable without these intermediate files.
+
+Narration setup (isolated environment)
+  uv venv --python 3.12 .build/tts-env
+  uv pip install --python .build/tts-env/bin/python -r scripts/requirements-narration.txt
+
+Model files, kept locally in .build/tts-models/:
+  https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx
+  https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin
+Model license: Apache 2.0; runtime license: MIT.
+Voice reference: https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+
+For an audio-only update, existing plates and the two cached 36-frame flips
+can be reused with package_walkthrough.py --reuse-flips. Regenerate the
+Blender scene without --plates or --flips to pack the updated narration.

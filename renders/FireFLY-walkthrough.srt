@@ -1,254 +1,254 @@
 1
-00:00:00,333 --> 00:00:05,188
+00:00:00,333 --> 00:00:05,540
 Meet Firefly. This entire board, including its
 USB tongue, fits inside ten
 
 2
-00:00:05,188 --> 00:00:10,043
+00:00:05,540 --> 00:00:10,747
 by ten millimeters. Twelve fitted components
 give you a microcontroller, two color
 
 3
-00:00:10,043 --> 00:00:14,898
+00:00:10,747 --> 00:00:15,954
 LEDs, a boot button, and a touch electrode
 underneath. Let's take a
 
 4
-00:00:14,898 --> 00:00:15,303
+00:00:15,954 --> 00:00:16,388
 tour.
 
 5
-00:00:16,333 --> 00:00:20,525
+00:00:17,417 --> 00:00:22,157
 The large square is the brain: a C H thirty
 two X
 
 6
-00:00:20,525 --> 00:00:24,717
+00:00:22,157 --> 00:00:26,896
 zero thirty five microcontroller. It runs at
 forty eight megahertz, with twenty
 
 7
-00:00:24,717 --> 00:00:28,559
+00:00:26,896 --> 00:00:31,241
 kibibytes of RAM and sixty two kibibytes
 available for Arduino sketches.
 
 8
-00:00:29,583 --> 00:00:33,832
+00:00:32,250 --> 00:00:37,218
 There is no separate USB connector body. The
 contacts are part of
 
 9
-00:00:33,832 --> 00:00:38,081
+00:00:37,218 --> 00:00:42,186
 the PCB. Data runs directly to the
 microcontroller. These two five point
 
 10
-00:00:38,081 --> 00:00:42,330
+00:00:42,186 --> 00:00:47,153
 one kilo ohm resistors pull the C C nets to
 ground. Physical
 
 11
-00:00:42,330 --> 00:00:44,454
+00:00:47,153 --> 00:00:49,637
 connector fit still needs prototype testing.
 
 12
-00:00:45,458 --> 00:00:49,580
+00:00:50,667 --> 00:00:55,581
 The two corner parts are addressable R G B
 LEDs. Each has
 
 13
-00:00:49,580 --> 00:00:53,702
+00:00:55,581 --> 00:01:00,496
 a separate data pin, so they can show
 different colors independently. They
 
 14
-00:00:53,702 --> 00:00:57,823
+00:01:00,496 --> 00:01:05,410
 need an addressable LED driver, rather than an
 ordinary digital write command.
 
 15
-00:00:58,833 --> 00:01:02,568
+00:01:06,417 --> 00:01:10,888
 Hold the boot button while plugging into USB,
 then release it to
 
 16
-00:01:02,568 --> 00:01:06,303
+00:01:10,888 --> 00:01:15,359
 enter the factory loader. The button connects
 D plus through this four
 
 17
-00:01:06,303 --> 00:01:10,037
+00:01:15,359 --> 00:01:19,830
 point seven kilo ohm pull-up resistor. This is
 the recovery route for
 
 18
-00:01:10,037 --> 00:01:12,216
+00:01:19,830 --> 00:01:22,439
 the first upload or an unresponsive sketch.
 
 19
-00:01:13,250 --> 00:01:17,011
+00:01:23,458 --> 00:01:27,661
 This small diode brings USB power onto the
 system rail and blocks
 
 20
-00:01:17,011 --> 00:01:20,772
+00:01:27,661 --> 00:01:31,864
 current from flowing backwards along that
 path. The circuit calls the rail
 
 21
-00:01:20,772 --> 00:01:24,533
+00:01:31,864 --> 00:01:36,066
 V sys. The edge contact calls the same rail V
 C C.
 
 22
-00:01:25,542 --> 00:01:29,511
+00:01:37,083 --> 00:01:41,720
 The battery path uses a P channel MOSFET. USB
 power drives its
 
 23
-00:01:29,511 --> 00:01:33,480
+00:01:41,720 --> 00:01:46,357
 gate high. Without USB, R four pulls the gate
 low so the
 
 24
-00:01:33,480 --> 00:01:37,449
+00:01:46,357 --> 00:01:50,994
 battery can supply the board. This circuit
 does not charge the battery
 
 25
-00:01:37,449 --> 00:01:40,426
+00:01:50,994 --> 00:01:54,472
 or protect it against deep discharge or
 reversed polarity.
 
 26
-00:01:41,458 --> 00:01:45,499
+00:01:55,500 --> 00:02:00,039
 The two capacitors sit across power and
 ground. One is one hundred
 
 27
-00:01:45,499 --> 00:01:49,539
+00:02:00,039 --> 00:02:04,579
 nanofarads; the other is one microfarad. They
 provide local charge storage and
 
 28
-00:01:49,539 --> 00:01:53,243
+00:02:04,579 --> 00:02:08,740
 help steady the power rail. Now let's turn the
 board over.
 
 29
-00:01:55,750 --> 00:01:59,619
+00:02:11,250 --> 00:02:15,640
 The circle on the back is a touch electrode
 beneath the solder
 
 30
-00:01:59,619 --> 00:02:03,488
+00:02:15,640 --> 00:02:20,031
 mask. It connects to P B one, exposed as touch
 and A
 
 31
-00:02:03,488 --> 00:02:07,357
+00:02:20,031 --> 00:02:24,421
 two in Arduino. The hardware provides the
 electrode; sensing software and calibration
 
 32
-00:02:07,357 --> 00:02:08,324
+00:02:24,421 --> 00:02:25,519
 are still needed.
 
 33
-00:02:09,333 --> 00:02:13,559
+00:02:26,542 --> 00:02:31,533
 Five edge contacts are general purpose input
 and output. The labels start
 
 34
-00:02:13,559 --> 00:02:17,784
+00:02:31,533 --> 00:02:36,524
 at D zero beside ground. D one also provides
 analog input A
 
 35
-00:02:17,784 --> 00:02:22,009
+00:02:36,524 --> 00:02:41,515
 one, and D two provides A zero. Use the
 castellated board selection
 
 36
-00:02:22,009 --> 00:02:24,474
+00:02:41,515 --> 00:02:44,427
 so Arduino uses this exact pin mapping.
 
 37
-00:02:25,500 --> 00:02:29,594
+00:02:45,458 --> 00:02:50,238
 The other three contacts are power. V C C is
 the selected
 
 38
-00:02:29,594 --> 00:02:33,689
+00:02:50,238 --> 00:02:55,018
 system supply, B A T is battery positive, and
 ground is the
 
 39
-00:02:33,689 --> 00:02:37,783
+00:02:55,018 --> 00:02:59,798
 shared return. V C C is not a regulated three
 point three
 
 40
-00:02:37,783 --> 00:02:41,195
+00:02:59,798 --> 00:03:03,782
 volt output, so check voltage compatibility
 before connecting other devices.
 
 41
-00:02:42,208 --> 00:02:46,216
+00:03:04,792 --> 00:03:09,288
 These are castellations: plated holes cut
 through at the board edges. They
 
 42
-00:02:46,216 --> 00:02:50,223
+00:03:09,288 --> 00:03:13,785
 make the signals accessible for soldering. The
 copper rings are larger underneath
 
 43
-00:02:50,223 --> 00:02:54,231
+00:03:13,785 --> 00:03:18,282
 for extra soldering area, while the top rings
 stay small to leave
 
 44
-00:02:54,231 --> 00:02:55,233
+00:03:18,282 --> 00:03:19,406
 room for components.
 
 45
-00:02:57,750 --> 00:03:02,769
+00:03:21,917 --> 00:03:27,855
 To get started, install the Firefly Arduino
 support and select the ten
 
 46
-00:03:02,769 --> 00:03:07,789
+00:03:27,855 --> 00:03:33,793
 millimeter castellated revision. Choose USB
 recovery, hold boot while connecting, and
 upload
 
 47
-00:03:07,789 --> 00:03:12,808
+00:03:33,793 --> 00:03:39,731
 the USB serial example. The project includes
 an installer and detailed instructions.
 
 48
-00:03:13,833 --> 00:03:18,395
+00:03:40,750 --> 00:03:45,891
 For later uploads, select the sketch's USB
 serial port and automatic upload
 
 49
-00:03:18,395 --> 00:03:22,957
+00:03:45,891 --> 00:03:51,032
 mode. The support requests the factory loader
 through a twelve hundred baud
 
 50
-00:03:22,957 --> 00:03:27,518
+00:03:51,032 --> 00:03:56,173
 open and close. Keep USB responsive by
 yielding in long loops. This
 
 51
-00:03:27,518 --> 00:03:32,080
+00:03:56,173 --> 00:04:01,314
 is development support: compilation is
 checked, but the complete hardware behavior
 still
 
 52
-00:03:32,080 --> 00:03:32,840
+00:04:01,314 --> 00:04:02,171
 needs testing.
