@@ -48,3 +48,8 @@ prepare_walkthrough.py builds local narration and timing from
 walkthrough_chapters.json. render_walkthrough.py renders chapter plates and
 two 3D flips; package_walkthrough.py assembles narration, captions and chapters.
 See renders/WALKTHROUGH.txt for the complete workflow.
+
+CABLE INSERTION
+render_cable.py builds a USB-C cable presentation model around the ordered
+FireFLY assembly and renders insertion animation/stills. See
+renders/CABLE-RENDER.txt for rendering and encoding commands.

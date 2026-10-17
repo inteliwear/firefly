@@ -31,3 +31,7 @@ Open the .blend file and press Space in the timeline to preview the motion.
 COMPLETE WALKTHROUGH
 FireFLY-walkthrough.mp4 adds a narrated, chaptered component-by-component tour.
 See WALKTHROUGH.txt for its transcript, captions and editable Blender scene.
+
+CABLE INSERTION
+FireFLY-cable.mp4 shows the PCB tongue sliding into a USB-C cable plug.
+Two 3200 x 1800 stills and an editable scene are included. See CABLE-RENDER.txt.

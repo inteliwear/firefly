@@ -1,0 +1,22 @@
+FireFLY — cable insertion
+========================
+FireFLY-cable.mp4          5-second, 1080p insertion animation
+FireFLY-plugging-in.png    3200 x 1800 mid-insertion still
+FireFLY-plugged-in.png     3200 x 1800 connected still
+FireFLY-cable.blend        Editable Blender assembly and cable scene
+
+The board is the existing ordered castellated assembly, unchanged. Via holes
+remain omitted only in the presentation geometry inherited from the studio
+scene. The cable is an original illustrative USB-C plug model, with a hollow
+metal shell, dark insulator, gold contacts, overmold, strain relief and jacket.
+The PCB tongue enters the slot inside the cable plug, as intended by the
+PCB-edge connector design. This visualization does not establish physical fit
+or USB compliance. The warm LED glow is an artistic power-on cue, not a claim
+about installed firmware behavior. No hardware or manufacturing files changed.
+
+Rebuild from the repository root
+  /Applications/Blender.app/Contents/MacOS/Blender -b --python scripts/render_cable.py -- --render --still
+  ffmpeg -framerate 24 -start_number 1 -i .build/cable/frame_%04d.png -vf "scale=out_color_matrix=bt709,fade=t=in:st=0:d=0.2,fade=t=out:st=4.75:d=0.25" -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -movflags +faststart renders/FireFLY-cable.mp4
+
+Use --preview to check three draft frames without rendering the full animation.
+The script loads FireFLY-studio.blend and saves to FireFLY-cable.blend.
