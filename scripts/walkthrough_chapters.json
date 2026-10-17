@@ -1,0 +1,189 @@
+[
+  {
+    "title": "Meet FireFLY",
+    "tag": "THE WHOLE BOARD",
+    "spec": "10 × 10 mm overall · 0.8 mm thick",
+    "body": "12 fitted components. Two copper layers.\nUSB, a microcontroller, two RGB LEDs,\na boot button and a touch electrode.\nEight castellated contacts connect it\nto the rest of your project.",
+    "note": "The 10 mm envelope includes the USB tongue.",
+    "side": "top",
+    "features": [],
+    "narration": "Meet Firefly. This entire board, including its USB tongue, fits inside ten by ten millimeters. Twelve fitted components give you a microcontroller, two color LEDs, a boot button, and a touch electrode underneath. Let's take a tour."
+  },
+  {
+    "title": "The brain",
+    "tag": "MICROCONTROLLER",
+    "spec": "U1 · CH32X035F8U6 · QFN-20",
+    "body": "48 MHz RISC-V processor.\n20 KiB RAM.\n62 KiB available to Arduino sketches.\n\nRuns your code and handles USB.",
+    "note": "The package is only 3 × 3 mm.",
+    "side": "top",
+    "features": [
+      "U1"
+    ],
+    "narration": "The large square is the brain: a C H thirty two X zero thirty five microcontroller. It runs at forty eight megahertz, with twenty kibibytes of RAM and sixty two kibibytes available for Arduino sketches."
+  },
+  {
+    "title": "USB in the PCB",
+    "tag": "CONNECTOR + CONFIGURATION",
+    "spec": "J1 · R1 + R2, each 5.1 kΩ",
+    "body": "The PCB tongue forms the USB contacts.\nD+ and D− carry data to the MCU.\nVBUS brings in USB power.\n\nR1 and R2 pull the two CC nets to GND.",
+    "note": "Physical connector fit and USB operation\nawait testing on the assembled prototype.",
+    "side": "top",
+    "features": [
+      "J1",
+      "R1",
+      "R2"
+    ],
+    "narration": "There is no separate USB connector body. The contacts are part of the PCB. Data runs directly to the microcontroller. These two five point one kilo ohm resistors pull the C C nets to ground. Physical connector fit still needs prototype testing."
+  },
+  {
+    "title": "Two tiny RGB LEDs",
+    "tag": "LIGHT",
+    "spec": "D1 + D2 · WS2816A · 1.3 mm packages",
+    "body": "Each LED has its own data pin.\nLED_LEFT  →  PB11\nLED_RIGHT →  PA4\n\nThey can show different colors.",
+    "note": "Addressable LEDs need a protocol driver;\ndigitalWrite() alone will not set a color.",
+    "side": "top",
+    "features": [
+      "D1",
+      "D2"
+    ],
+    "narration": "The two corner parts are addressable R G B LEDs. Each has a separate data pin, so they can show different colors independently. They need an addressable LED driver, rather than an ordinary digital write command."
+  },
+  {
+    "title": "The BOOT button",
+    "tag": "PROGRAMMING + RECOVERY",
+    "spec": "SW1 · R3, 4.7 kΩ",
+    "body": "Hold BOOT while connecting USB.\nThen release it to use the factory loader.\n\nSW1 connects D+ to the pull-up path.\nR3 provides the 4.7 kΩ pull-up.",
+    "note": "Use Arduino’s USB recovery upload mode\nfor the first upload or an unresponsive sketch.",
+    "side": "top",
+    "features": [
+      "SW1",
+      "R3"
+    ],
+    "narration": "Hold the boot button while plugging into USB, then release it to enter the factory loader. The button connects D plus through this four point seven kilo ohm pull-up resistor. This is the recovery route for the first upload or an unresponsive sketch."
+  },
+  {
+    "title": "USB power path",
+    "tag": "POWER / PART ONE",
+    "spec": "D3 · B5819WT Schottky diode",
+    "body": "USB VBUS → D3 → system power.\n\nThe diode passes USB power forward\nand blocks reverse current along\nthat path.",
+    "note": "System power is called VSYS in the circuit\nand VCC on the board’s edge contact.",
+    "side": "top",
+    "features": [
+      "D3"
+    ],
+    "narration": "This small diode brings USB power onto the system rail and blocks current from flowing backwards along that path. The circuit calls the rail V sys. The edge contact calls the same rail V C C."
+  },
+  {
+    "title": "Battery selection",
+    "tag": "POWER / PART TWO",
+    "spec": "Q1 · SI2101A-TP     R4 · 5.1 kΩ",
+    "body": "Battery positive connects to BAT.\nQ1 is the P-channel MOSFET switch.\nUSB present: its gate is driven high.\nUSB absent: R4 pulls the gate low,\nallowing the battery to supply VSYS.",
+    "note": "No battery charger, undervoltage cutoff\nor reverse-battery protection is included.",
+    "side": "top",
+    "features": [
+      "Q1",
+      "R4"
+    ],
+    "narration": "The battery path uses a P channel MOSFET. USB power drives its gate high. Without USB, R four pulls the gate low so the battery can supply the board. This circuit does not charge the battery or protect it against deep discharge or reversed polarity."
+  },
+  {
+    "title": "Two small capacitors",
+    "tag": "POWER STABILITY",
+    "spec": "C1 · 100 nF     C2 · 1 µF",
+    "body": "Both sit between VSYS and GND.\n\nThey provide local charge storage\nand help reduce fast voltage changes\non the supply rail.",
+    "note": "All fitted components are on the top side.",
+    "side": "top",
+    "features": [
+      "C1",
+      "C2"
+    ],
+    "narration": "The two capacitors sit across power and ground. One is one hundred nanofarads; the other is one microfarad. They provide local charge storage and help steady the power rail. Now let's turn the board over."
+  },
+  {
+    "title": "Touch on the back",
+    "tag": "UNDERSIDE / INPUT",
+    "spec": "E1 · TOUCH = PB1 · A2",
+    "body": "The circular electrode is under\nthe solder mask.\n\nIt connects to PB1, also named TOUCH.\nThe Arduino package exposes the pin.",
+    "note": "Touch sensing needs its own driver and\ncalibration; it is not yet hardware-validated.",
+    "side": "bottom",
+    "features": [
+      "E1"
+    ],
+    "narration": "The circle on the back is a touch electrode beneath the solder mask. It connects to P B one, exposed as touch and A two in Arduino. The hardware provides the electrode; sensing software and calibration are still needed."
+  },
+  {
+    "title": "Five GPIO contacts",
+    "tag": "UNDERSIDE / SIGNALS",
+    "spec": "Use the castellated-board pin mapping",
+    "body": "D0  →  PB3\nD1  →  PB0     also A1\nD2  →  PA6     also A0\nD3  →  PA3\nD4  →  PA2",
+    "note": "Numbering starts beside GND.\nSelect the 10 mm castellated PCB revision.",
+    "side": "bottom",
+    "features": [
+      "D0pad",
+      "D1pad",
+      "D2pad",
+      "D3pad",
+      "D4pad"
+    ],
+    "narration": "Five edge contacts are general purpose input and output. The labels start at D zero beside ground. D one also provides analog input A one, and D two provides A zero. Use the castellated board selection so Arduino uses this exact pin mapping."
+  },
+  {
+    "title": "Three power contacts",
+    "tag": "UNDERSIDE / POWER",
+    "spec": "VCC · BAT · GND",
+    "body": "VCC → the selected system supply.\nBAT → battery positive.\nGND → shared ground / battery negative.\n\nVCC is not a regulated 3.3 V output.",
+    "note": "Match external devices to the actual\nsupply and signal voltages before wiring.",
+    "side": "bottom",
+    "features": [
+      "VCCpad",
+      "BATpad",
+      "GNDpad"
+    ],
+    "narration": "The other three contacts are power. V C C is the selected system supply, B A T is battery positive, and ground is the shared return. V C C is not a regulated three point three volt output, so check voltage compatibility before connecting other devices."
+  },
+  {
+    "title": "Solder from the edges",
+    "tag": "CASTELLATIONS",
+    "spec": "Eight plated half-holes · three free edges",
+    "body": "The cut-through plated holes form\nsolderable edge contacts.\n\nLarger copper rings on the underside\nprovide extra soldering area.\nThe top rings stay compact.",
+    "note": "0.6 mm drills · 1.1 mm top pads\n1.4 mm bottom pads · 2-layer PCB",
+    "side": "bottom",
+    "features": [
+      "D0pad",
+      "D1pad",
+      "D2pad",
+      "D3pad",
+      "D4pad",
+      "VCCpad",
+      "BATpad",
+      "GNDpad"
+    ],
+    "narration": "These are castellations: plated holes cut through at the board edges. They make the signals accessible for soldering. The copper rings are larger underneath for extra soldering area, while the top rings stay small to leave room for components."
+  },
+  {
+    "title": "Your first sketch",
+    "tag": "ARDUINO / GET STARTED",
+    "spec": "Board: FireFLY · PCB: 10 mm castellated",
+    "body": "1. Install the local FireFLY support.\n2. Select the castellated PCB revision.\n3. Choose USB recovery upload mode.\n4. Hold BOOT while connecting USB.\n5. Upload the USBSerial example.",
+    "note": "The local Arduino README contains the\ninstaller and platform-specific instructions.",
+    "side": "top",
+    "features": [
+      "SW1",
+      "J1"
+    ],
+    "narration": "To get started, install the Firefly Arduino support and select the ten millimeter castellated revision. Choose USB recovery, hold boot while connecting, and upload the USB serial example. The project includes an installer and detailed instructions."
+  },
+  {
+    "title": "Keep USB available",
+    "tag": "ARDUINO / EVERYDAY UPLOADS",
+    "spec": "Serial = USB CDC · 1200-baud reset request",
+    "body": "After the sketch starts, select its port\nand switch to USB automatic upload.\nThe support requests the factory loader\nthrough a 1200-baud open and close.\nCall yield() in long, tight loops.",
+    "note": "Development preview: compilation is checked.\nUSB, uploads, LEDs and touch still need\nvalidation on the physical board.",
+    "side": "top",
+    "features": [
+      "U1",
+      "J1"
+    ],
+    "narration": "For later uploads, select the sketch's USB serial port and automatic upload mode. The support requests the factory loader through a twelve hundred baud open and close. Keep USB responsive by yielding in long loops. This is development support: compilation is checked, but the complete hardware behavior still needs testing."
+  }
+]

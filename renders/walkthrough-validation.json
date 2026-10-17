@@ -1,0 +1,36 @@
+{
+  "duration_seconds": 213.54166666666666,
+  "frames": 5125,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "chapters": 14,
+  "audio": "Synthetic narration, macOS Samantha",
+  "subtitles": "English, selectable; approximate cue timing",
+  "component_coverage": [
+    "BATpad",
+    "C1",
+    "C2",
+    "D0pad",
+    "D1",
+    "D1pad",
+    "D2",
+    "D2pad",
+    "D3",
+    "D3pad",
+    "D4pad",
+    "E1",
+    "GNDpad",
+    "J1",
+    "Q1",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "SW1",
+    "U1",
+    "VCCpad"
+  ],
+  "ordered_files_unchanged": true
+}

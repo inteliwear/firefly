@@ -42,3 +42,9 @@ STUDIO FILM
 render_blender.py builds the editable Blender scene and hero animation.
 See renders/README.txt for exports and commands. export_web_model.py accepts
 --output to export a presentation GLB without changing the website asset.
+
+COMPLETE WALKTHROUGH
+prepare_walkthrough.py builds local narration and timing from
+walkthrough_chapters.json. render_walkthrough.py renders chapter plates and
+two 3D flips; package_walkthrough.py assembles narration, captions and chapters.
+See renders/WALKTHROUGH.txt for the complete workflow.

@@ -27,3 +27,7 @@ Rebuild from the repository root
 Use --preview instead of --render for five selected draft frames.
 The intermediate frame sequence is intentionally kept outside Git in .build/.
 Open the .blend file and press Space in the timeline to preview the motion.
+
+COMPLETE WALKTHROUGH
+FireFLY-walkthrough.mp4 adds a narrated, chaptered component-by-component tour.
+See WALKTHROUGH.txt for its transcript, captions and editable Blender scene.

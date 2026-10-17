@@ -1,0 +1,36 @@
+FireFLY — the complete walkthrough
+=================================
+FireFLY-walkthrough.mp4             Narrated 1080p tour with 14 chapter markers
+FireFLY-walkthrough.blend           Editable Blender scene; fonts and audio packed
+FireFLY-walkthrough.srt             English captions (approximate cue timing)
+FireFLY-walkthrough-transcript.txt  Timestamped narration and on-screen information
+FireFLY-walkthrough-cover.png       Cover image
+walkthrough-validation.json        Coverage and media checks
+
+The tour covers all twelve fitted components, the USB tongue, touch electrode,
+five GPIOs, three power contacts, castellations, and Arduino setup/recovery.
+It uses the ordered castellated revision, including D4 = PA2.
+The video has synthetic narration from the local macOS Samantha voice.
+Chapter explanations are held still for reading, with two rendered 3D flips.
+The yellow outlines are annotations, not additions to the physical PCB.
+
+Sources
+  hardware/variants/castellated-10x10/README.txt
+  reports/castellated-10x10/schematic-netlist.xml
+  manufacturing/jlcpcb/castellated-10x10/FireFLY-castellated-BOM.csv
+  arduino/README.txt
+
+The hardware and firmware are development prototypes. The tour distinguishes
+compiled Arduino support from physical USB, LED and touch validation still to
+be performed. VCC is unregulated; the battery circuit has no charger or cell
+protection. The original studio film and ordered fabrication files are retained.
+
+Rebuild on this Mac, from the repository root
+  python3 scripts/prepare_walkthrough.py
+  /Applications/Blender.app/Contents/MacOS/Blender -b --python scripts/render_walkthrough.py -- --plates --flips
+  python3 scripts/package_walkthrough.py
+
+The renderer reuses renders/FireFLY-studio.blend. Chapter text and narration live
+in scripts/walkthrough_chapters.json. Timing, audio and intermediate frames go
+under .build/walkthrough/. The saved Blender scene includes the full timeline
+and packed narration, so it remains editable without these intermediate files.
