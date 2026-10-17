@@ -1,0 +1,19 @@
+{
+  "port": "/dev/cu.usbmodemYOURPORT",
+  "checks": [
+    "identity",
+    "45 exact echoes, including USB packet boundaries",
+    "long-line rejection and recovery",
+    "micros agrees with a 20 ms delay",
+    "Serial.end preserves CDC",
+    "normal serial close/reopen"
+  ],
+  "delay_20ms_us": [
+    20064,
+    19257,
+    20090,
+    20090,
+    20008
+  ],
+  "passed": true
+}

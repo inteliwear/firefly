@@ -3,6 +3,13 @@
 #include "FireFLYUSB.h"
 #include "tusb.h"
 
+#ifndef FIREFLY_USB_SUPPLY_MV
+#define FIREFLY_USB_SUPPLY_MV 5000
+#endif
+#if FIREFLY_USB_SUPPLY_MV != 3300 && FIREFLY_USB_SUPPLY_MV != 5000
+#error "Select a 3.3 V or 5 V MCU supply for the USB PHY"
+#endif
+
 FireFLYUSBSerial SerialUSB;
 static bool started = false, servicing = false, reboot_pending = false;
 static uint32_t reboot_at;
@@ -17,8 +24,10 @@ extern "C" void FireFLYUSB_begin(void) {
   if (started) return;
   RCC_APB2PeriphClockCmd(RCC_APB2Periph_AFIO | RCC_APB2Periph_GPIOC, ENABLE);
   RCC_AHBPeriphClockCmd(RCC_AHBPeriph_USBFS, ENABLE);
-  // PC19 is the D4 pad. USB pins PC16/17 never appear in digitalPin[].
+  // Release debug for the legacy PC19 pad. USB PC16/17 stay dedicated.
+#ifndef FIREFLY_CASTELLATED
   GPIO_PinRemapConfig(GPIO_Remap_SWJ_Disable, ENABLE);
+#endif
   GPIO_InitTypeDef gpio = {};
   gpio.GPIO_Pin = GPIO_Pin_16;
   gpio.GPIO_Mode = GPIO_Mode_IN_FLOATING;
@@ -26,9 +35,13 @@ extern "C" void FireFLYUSB_begin(void) {
   gpio.GPIO_Pin = GPIO_Pin_17;
   gpio.GPIO_Mode = GPIO_Mode_IPU;
   GPIO_Init(GPIOC, &gpio);
-  // WCH's 5 V PHY mode: USB powers VSYS through D3 (~4.7 V).
-  // Clear D+/D- pull selections and V33, select 10k D+ and USB I/O.
+  // The PHY voltage is the MCU supply, not USB VBUS. FireFLY runs near 5 V;
+  // regulated 3.3 V test boards need the direct PHY and 1.5k pull-up.
+#if FIREFLY_USB_SUPPLY_MV == 3300
+  AFIO->CTLR = (AFIO->CTLR & ~0x4FUL) | 0xCCUL;
+#else
   AFIO->CTLR = (AFIO->CTLR & ~0x4FUL) | 0x88UL;
+#endif
   const tusb_rhport_init_t init = {TUSB_ROLE_DEVICE, TUSB_SPEED_FULL};
   started = tusb_init(0, &init);
 }
@@ -49,12 +62,7 @@ static void reboot_to_factory_isp() {
   USBFSD->BASE_CTRL = 0;
   AFIO->CTLR &= ~0x8FUL;
   // WCH software boot selection; does not erase or replace the factory loader.
-  FLASH->KEYR = 0x45670123;
-  FLASH->KEYR = 0xCDEF89AB;
-  FLASH->BOOT_MODEKEYR = 0x45670123;
-  FLASH->BOOT_MODEKEYR = 0xCDEF89AB;
-  FLASH->STATR |= 0x400;
-  FLASH->CTLR |= 0x80;
+  SystemReset_StartMode(Start_Mode_BOOT);
   RCC->RSTSCKR |= RCC_RMVF;
   NVIC_SystemReset();
   while (1) {}

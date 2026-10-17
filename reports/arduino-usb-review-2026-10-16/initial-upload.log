@@ -1,0 +1,37 @@
+01:59:03 [INFO] Opening USB device #0
+01:59:03 [INFO] Chip: CH32X035F8U6[0x5e23] (Code Flash: 64KiB)
+01:59:03 [INFO] Chip UID: [device ID omitted]
+01:59:03 [INFO] BTVER(bootloader ver): 02.60
+01:59:03 [INFO] Current config registers: a55a1fe000ff00ffffffffff00020600cdab33807abd7ae9
+RDPR_USER: 0xE01F5AA5
+  [7:0]   RDPR 0xA5 (0b10100101)
+    `- Unprotected
+  [16:16] IWDG_SW 0x1 (0b1)
+    `- IWDG enabled by the software, and disabled by hardware
+  [17:17] STOP_RST 0x1 (0b1)
+    `- Disable
+  [18:18] STANDBY_RST 0x1 (0b1)
+    `- Disable, entering standby-mode without RST
+  [20:19] RST_MOD 0x3 (0b11)
+    `- Disable RST alternative function, use PA21/PC3/PB7 as GPIO
+DATA: 0xFF00FF00
+  [7:0]   DATA0 0x0 (0b0)
+  [23:16] DATA1 0x0 (0b0)
+WRP: 0xFFFFFFFF
+  `- Unprotected
+01:59:03 [INFO] Read .build/arduino-review/USBRecovery-usb_supply-v3/USBRecovery.ino.elf as ELF format
+01:59:03 [INFO] Found loadable segment, physical address: 0x00000000, virtual address: 0x00000000, flags: 0x7
+01:59:03 [INFO] Section names: [".init", ".vector", ".text", ".init_array"]
+01:59:03 [INFO] Found loadable segment, physical address: 0x00003678, virtual address: 0x20000000, flags: 0x6
+01:59:03 [INFO] Section names: [".data"]
+01:59:03 [INFO] Firmware size: 14336
+01:59:03 [INFO] Erasing...
+01:59:03 [INFO] Erased 15 code flash sectors
+01:59:04 [INFO] Erase done
+01:59:04 [INFO] Writing to code flash...
+01:59:04 [INFO] Code flash 14336 bytes written
+01:59:04 [INFO] Verifying...
+01:59:04 [INFO] Verify OK
+01:59:04 [INFO] Now reset device and skip any communication errors
+01:59:04 [INFO] Device reset
+New upload port:  (default)

@@ -1,0 +1,10 @@
+test_micros_counts_up_pending_tick_and_wrap (test_core.CoreTests.test_micros_counts_up_pending_tick_and_wrap) ... ok
+test_usb_lifecycle_and_factory_boot_selection (test_core.CoreTests.test_usb_lifecycle_and_factory_boot_selection) ... ok
+test_flash_failure_is_never_retried (test_upload.UploadTests.test_flash_failure_is_never_retried) ... ok
+test_missing_device_timeout (test_upload.UploadTests.test_missing_device_timeout) ... ok
+test_waits_for_enumeration_then_uploads (test_upload.UploadTests.test_waits_for_enumeration_then_uploads) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.459s
+
+OK

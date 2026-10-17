@@ -53,6 +53,21 @@ uint32_t getCurrentMillis(void)
 
 uint32_t getCurrentMicros(void)
 {
+#if defined(CH32X035)
+  // STK_CTLR=0x0f selects an UP counter with automatic reload.
+  // Retry if the ISR or a compare event interrupted the snapshot.
+  uint32_t ms, ticks, pending;
+  const uint32_t period = (uint32_t)SysTick->CMP + 1;
+  do {
+    ms = getCurrentMillis();
+    pending = SysTick->SR & 1u;
+    ticks = (uint32_t)SysTick->CNT;
+  } while (ms != getCurrentMillis() || pending != (SysTick->SR & 1u));
+  // The compare flag precedes reload by one tick. Account for a reload
+  // whose interrupt has not run yet, without advancing at CMP itself.
+  if (pending && ticks < period - 1) ++ms;
+  return ms * 1000u + (ticks * 1000u) / period;
+#else
   
   uint64_t m0 = GetTick();
   __IO uint64_t u0 = SysTick->CNT;
@@ -65,6 +80,7 @@ uint32_t getCurrentMicros(void)
   } else {
     return (m0 * 1000 + ((tms - u0) * 1000) / tms);
   }
+#endif
 }
 
 

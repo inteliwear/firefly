@@ -1,4 +1,4 @@
-FireFLY Arduino support 0.1.0 — development preview
+FireFLY Arduino support 0.1.1 — development preview
 =================================================
 CH32X035F8U6 • 48 MHz • 62 KiB sketch flash • 20 KiB RAM
 
@@ -8,10 +8,12 @@ factory USB ISP loader; no replacement bootloader is installed.
 
 STATUS
 Compiles on macOS arm64 with Arduino CLI 1.4.1 and WCH toolchain 8.2.0.
-The installer and all three examples were checked. USB enumeration, automatic
-reset, ROM upload, analog readings and GPIO operation still need a physical
-FireFLY board test. Other host platforms have download definitions but have not
-been run. Do not treat this preview as a verified production firmware release.
+USB serial and automatic bootloader recovery have now passed on a CH32X035F8U6
+reference board powered at 3.3 V. This includes exact serial echoes, normal port
+reopening, 1200-baud automatic uploads, and uploading out of an empty sketch.
+See VALIDATION.txt for the measured results and limits. FireFLY's own PCB,
+5 V USB mode, GPIO, LEDs, touch and battery operation still need hardware tests.
+Other host platforms have download definitions but have not been run.
 
 INSTALL
 1. Install Arduino IDE 2.x and Python 3. Arduino CLI is bundled with the IDE on
@@ -27,6 +29,9 @@ INSTALL
    downloads SHA-256-verified wchisp 0.3.0 from its official GitHub release.
    Previous FireFLY installations are preserved in sketchbook/firefly-backups.
 4. Restart Arduino IDE. Tools > Board > FireFLY Boards > FireFLY.
+   The default PCB is now 10 mm castellated. Choose the legacy layout only for
+   the original solder-pad board. Select MCU supply for USB: 5 V for FireFLY,
+   or regulated 3.3 V for a reference board with that MCU supply.
 
 FIRST UPLOAD / RECOVERY
 1. Tools > Upload mode > USB recovery.
@@ -58,9 +63,10 @@ loop() calls, in delay()/yield(), and during Serial operations. Long tight loops
 must call yield(). Disabling interrupts or crashing can prevent USB reset; BOOT
 recovery remains available. FireFLY_enterBootloader() schedules a reset directly.
 USB D- (PC16) and D+ (PC17) never appear in the Arduino pin list.
-The PHY uses WCH's 5 V mode because USB feeds VSYS through the board's diode.
+The PHY defaults to WCH's 5 V mode for FireFLY. The MCU supply menu selects
+3.3 V mode for regulated reference boards; this is VDD, not USB VBUS.
 
-PINS — original solder-pad PCB
+PINS — legacy solder-pad PCB (not the default)
 Arduino name    MCU pin    Purpose
 D0              PA3       Bottom pad D0
 D1 / A0         PA6       Bottom pad D1; ADC
@@ -72,7 +78,7 @@ LED_LEFT        PB11      First onboard addressable LED data
 LED_RIGHT       PA4       Second onboard addressable LED data
 
 CASTELLATED PCB
-Select Tools > PCB version > 10 mm castellated (D4 = PA2).
+Default: Tools > PCB version > 10 mm castellated (D4 = PA2).
 For the renumbered board, starting at the GND-side corner:
 D0 = PB3, D1 = PB0, D2 = PA6, D3 = PA3, D4 = PA2.
 A0 = D2 / PA6; A1 = D1 / PB0. TOUCH and both LED pins stay the same.
@@ -97,9 +103,17 @@ or sold. Allocate a proper USB identity before distribution. Then update both
 firefly_descriptors.c (FIREFLY_USB_VID/PID) and boards.txt port-identification IDs.
 https://pid.codes/1209/0001/
 
+USB TEST PROJECT
+examples/USBRecovery/USBRecovery.ino is a GPIO-free serial/recovery example.
+It responds to info, time, end, boot and arbitrary lines. Its README explains
+first flashing, serial checks, automatic uploads and empty-sketch recovery.
+Host serial check (requires pyserial):
+  python3 tools/check_usb.py --port /dev/cu.usbmodemYOURPORT
+
 COMMAND LINE
-FQBN: firefly:ch32:firefly:upload_mode=auto
-Recovery: firefly:ch32:firefly:upload_mode=recovery
+FQBN: firefly:ch32:firefly:revision=castellated,usb_supply=v5,upload_mode=auto
+Recovery: firefly:ch32:firefly:revision=castellated,usb_supply=v5,upload_mode=recovery
+3.3 V reference board: use usb_supply=v3 in either FQBN.
 Example:
   arduino-cli compile --fqbn firefly:ch32:firefly examples/USBSerial
   arduino-cli upload --fqbn firefly:ch32:firefly:upload_mode=auto \
