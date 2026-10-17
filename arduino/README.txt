@@ -1,4 +1,4 @@
-FireFLY Arduino support 0.1.1 — development preview
+FireFLY Arduino support 0.1.2 — development preview
 =================================================
 CH32X035F8U6 • 48 MHz • 62 KiB sketch flash • 20 KiB RAM
 
@@ -105,8 +105,10 @@ https://pid.codes/1209/0001/
 
 USB TEST PROJECT
 examples/USBRecovery/USBRecovery.ino is a GPIO-free serial/recovery example.
-It responds to info, time, end, boot and arbitrary lines. Its README explains
-first flashing, serial checks, automatic uploads and empty-sketch recovery.
+It simply echoes Serial input. No USB setup, callbacks or bootloader commands
+are needed in the sketch: the board support handles them automatically. Its
+README explains serial checks and automatic uploads. Developer-only diagnostics
+are kept under tests/sketches/USBDiagnostics, separate from the user example.
 Host serial check (requires pyserial):
   python3 tools/check_usb.py --port /dev/cu.usbmodemYOURPORT
 

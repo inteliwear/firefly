@@ -1,4 +1,4 @@
-FireFLY Arduino 0.1.1 validation — 2026-10-16
+FireFLY Arduino 0.1.2 validation — 2026-10-16
 ===========================================
 Host: macOS arm64. Arduino CLI 1.4.1. WCH:ch32v dependency 1.0.4.
 Compiler: riscv-none-embed-gcc 8.2.0. USB stack revisions: see UPSTREAM.txt.
@@ -14,7 +14,14 @@ FIXES VERIFIED
 - USB supply menu selects the proper PHY setup for 3.3 V reference boards.
 - Castellated pinout is the default; legacy solder-pad layout remains selectable.
 
-BUILD / HOST CHECKS
+SIMPLE EXAMPLE UPDATE (0.1.2)
+USBRecovery is now a ten-line Serial echo sketch. USB startup, servicing and
+1200-baud reset stay entirely in the board support. The former diagnostic sketch
+and checker are preserved in tests/sketches/USBDiagnostics and
+tests/check_diagnostics.py; results below marked 0.1.1 refer to that fixture.
+The new tools/check_usb.py checks raw binary echo without sketch-side commands.
+
+BUILD / HOST CHECKS (0.1.1 diagnostics; unchanged core in 0.1.2)
 PASS: SHA-256-verified installer into isolated sketchbook.
 PASS: Updated installation into Arduino IDE's configured sketchbook, with backup.
 PASS: Installed-core compile results (default castellated, 5 V unless noted):
@@ -32,7 +39,7 @@ PASS: Five host regression tests, including actual core code with register doubl
   micros up-count, pending reload and wrap; USB lifecycle and reset selection at
   both supplies; uploader enumeration retry, no retry after flash failure, timeout.
 
-PHYSICAL USB TESTS
+PHYSICAL USB TESTS (0.1.1 diagnostic sketch)
 PASS: Physical BOOT entry, factory ROM detection, erase/write/verify/restart.
 PASS: CDC enumeration as FireFLY USB Serial at /dev/cu.usbmodemYOURPORT.
 PASS: USBRecovery serial test after initial flash, after automatic reflash, and
@@ -45,7 +52,18 @@ PASS: Three automatic upload transitions, each with erase/write/verify/restart:
 PASS: An empty application retains CDC and automatic USB recovery.
 
 Final power-cycle result is recorded separately if performed; it is not implied
-by software reset tests above. The board is left running USBRecovery at 3.3 V.
+by software reset tests above. See the latest simple-example results below for the board's final firmware.
+
+PHYSICAL USB TESTS (0.1.2 simple example)
+PASS: Minimal Serial-only USBRecovery compiles through the updated IDE package:
+  12,692 bytes flash / 2,996 bytes static RAM (3.3 V, castellated).
+PASS: Automatic upload into the minimal example, then automatic re-upload FROM
+  it, both with factory ROM erase/write/verify/restart. No sketch-side boot code.
+PASS: 55 exact binary echoes (1-512 bytes) before and after automatic re-upload,
+  ordinary echo of boot/info/time/end, and normal 115200-baud port close/reopen.
+PASS: All five core/uploader host regression tests still pass.
+Board left running the minimal Serial echo example at 3.3 V.
+Physical power-cycle remains pending.
 
 LIMITS
 Not validated on FireFLY's own PCB or in its 5 V USB mode. No hardware GPIO, ADC,

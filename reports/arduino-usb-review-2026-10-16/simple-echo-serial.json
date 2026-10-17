@@ -1,0 +1,9 @@
+{
+  "port": "/dev/cu.usbmodemYOURPORT",
+  "checks": [
+    "55 exact binary echoes, 1 through 512 bytes",
+    "boot/info/time/end are ordinary echoed text",
+    "normal 115200-baud close/reopen"
+  ],
+  "passed": true
+}

@@ -1,0 +1,72 @@
+FireFLY Arduino 0.1.1 validation — 2026-10-16
+===========================================
+Host: macOS arm64. Arduino CLI 1.4.1. WCH:ch32v dependency 1.0.4.
+Compiler: riscv-none-embed-gcc 8.2.0. USB stack revisions: see UPSTREAM.txt.
+
+Hardware target: user's CH32X035F8U6 reference board, regulated 3.3 V MCU supply.
+Factory USB ISP v02.60. This is NOT a FireFLY PCB. SidePulseDot was not flashed.
+Selected options: castellated / usb_supply=v3. USBRecovery does not drive GPIOs.
+
+FIXES VERIFIED
+- Factory reset uses WCH SystemReset_StartMode(Start_Mode_BOOT), selecting
+  BOOT_MODE bit 14. The previous code incorrectly set reserved bit 10.
+- CH32X035 micros() reads the SysTick up-counter in the correct direction.
+- USB supply menu selects the proper PHY setup for 3.3 V reference boards.
+- Castellated pinout is the default; legacy solder-pad layout remains selectable.
+
+BUILD / HOST CHECKS
+PASS: SHA-256-verified installer into isolated sketchbook.
+PASS: Updated installation into Arduino IDE's configured sketchbook, with backup.
+PASS: Installed-core compile results (default castellated, 5 V unless noted):
+  EmptyUSB:     12,664 bytes flash / 2,996 bytes static RAM.
+  USBSerial:    12,988 bytes flash / 2,996 bytes static RAM.
+  PadBlink:     15,956 bytes flash / 3,036 bytes static RAM.
+  USBRecovery:  14,032 bytes flash / 3,164 bytes static RAM.
+  USBRecovery 3.3 V: same size as above.
+  USBRecovery legacy layout: 14,220 bytes flash / 3,164 bytes static RAM.
+  EmptyUSB 3.3 V: 12,664 bytes flash / 2,996 bytes static RAM.
+  Limits: 63,488 bytes flash / 20,480 bytes RAM.
+PASS: USBRecovery 3.3 V compiles through Arduino IDE's normal configuration
+  using the updated 0.1.1 installation, with the same size as above.
+PASS: Five host regression tests, including actual core code with register doubles:
+  micros up-count, pending reload and wrap; USB lifecycle and reset selection at
+  both supplies; uploader enumeration retry, no retry after flash failure, timeout.
+
+PHYSICAL USB TESTS
+PASS: Physical BOOT entry, factory ROM detection, erase/write/verify/restart.
+PASS: CDC enumeration as FireFLY USB Serial at /dev/cu.usbmodemYOURPORT.
+PASS: USBRecovery serial test after initial flash, after automatic reflash, and
+  after recovery from EmptyUSB. Each run checks 45 exact ASCII echoes at lengths
+  1, 62, 63, 64, 65, 126, 127, 128 and 159 bytes; oversized-line rejection and
+  recovery; five delay/micros comparisons; Serial.end(); normal close/reopen.
+PASS: Three automatic upload transitions, each with erase/write/verify/restart:
+  USBRecovery -> USBRecovery -> EmptyUSB -> USBRecovery.
+  These use Arduino's 1200-baud touch and do not require pressing BOOT.
+PASS: An empty application retains CDC and automatic USB recovery.
+
+Final power-cycle result is recorded separately if performed; it is not implied
+by software reset tests above. The board is left running USBRecovery at 3.3 V.
+
+LIMITS
+Not validated on FireFLY's own PCB or in its 5 V USB mode. No hardware GPIO, ADC,
+LED, touch, battery, mechanical USB connector, Windows or Linux acceptance yet.
+The 20 ms timing comparison is a sanity check, not external clock calibration.
+A sketch that disables interrupts or never yields may require physical BOOT.
+The shared development USB identity is for private testing; shipping firmware
+needs a properly allocated USB identity (see README.txt).
+
+REPRODUCE (from package root)
+  python3 install.py
+  python3 -m unittest discover -s tests -v
+  arduino-cli compile --fqbn firefly:ch32:firefly:usb_supply=v3 examples/USBRecovery
+  python3 tools/check_usb.py --port /dev/cu.usbmodemYOURPORT
+See examples/USBRecovery/README.txt for the physical recovery sequence.
+Repository evidence: reports/arduino-usb-review-2026-10-16/.
+
+REFERENCE
+WCH SDK: system/CH32X035/SRC/Peripheral/src/ch32x035_flash.c,
+SystemReset_StartMode; matching header defines Start_Mode_BOOT = 0x00004000.
+WCH CH32X035 reference manual: SysTick section 7.5.5.1, AFIO USB configuration,
+and FLASH_STATR BOOT_MODE bit 14 in section 20.3.4.
+https://github.com/openwch/ch32x035
+https://ch32-riscv-ug.github.io/CH32X035/datasheet_zh/CH32X035RM.PDF
