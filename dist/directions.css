@@ -16,3 +16,4 @@ html[data-style=afterglow]{--paper:#171813;--ink:#f4f2e4;--muted:#b8b7a6;--line:
 
 /* Warm firefly light across the active controls and quiet details. */
 [data-style=afterglow] .spark{color:var(--accent)}[data-style=afterglow] .status-dot,[data-style=afterglow] .model-badge .status-dot{background:var(--accent)}[data-style=afterglow] .button:hover{background:#fff6a3}[data-style=afterglow] .hero-note{color:var(--muted)}[data-style=afterglow] model-viewer{--progress-bar-color:var(--accent)}
+@media(min-width:651px){[data-style=afterglow] .hero-art img{width:94%;left:3%}}
