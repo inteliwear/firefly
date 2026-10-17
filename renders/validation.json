@@ -1,0 +1,30 @@
+{
+  "video": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "duration": "18.000000",
+    "nb_read_frames": "432"
+  },
+  "framing": {
+    "frames_checked": 432,
+    "minimum": [
+      -10.254318237304688,
+      -6.058065891265869,
+      -5.14546012878418
+    ],
+    "maximum": [
+      1.0583739280700684,
+      6.07580041885376,
+      5.128639221191406
+    ]
+  },
+  "ordered_files_unchanged": true,
+  "source_board_sha256": {
+    "hardware/variants/castellated-10x10/FireFLY-castellated.kicad_pcb": "ffabe54c7c3eec91f96afbe68c7eab86c96bfaf7aaa8f087cf4405be474427f1",
+    "hardware/variants/castellated-10x10/FireFLY-castellated.kicad_pro": "ac6b3861161f362b7b3aa9a52db9e7c819aa6d0b6a43fd5033f1743d991b1eea",
+    "hardware/variants/castellated-10x10/FireFLY-castellated.kicad_sch": "cbb0ba2835fa9244f6547f390b85f0a7c48a8f0612bc2ab109de92aca8b54e08"
+  },
+  "presentation_only": "Via holes omitted; studio materials and yellow feature annotations added."
+}

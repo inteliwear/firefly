@@ -47,3 +47,7 @@ PDFs/renders and obsolete generators have been removed. Recover them from
 the pre-cleanup Git tag when needed. Untracked experimental work and nested
 local histories were moved to ../.firefly-recovery-2026-10-16/.
 The installed local Arduino toolchain cache is retained under .build/.
+
+STUDIO FILM
+renders/ contains the Blender scene, animated feature tour and hero stills.
+See renders/README.txt for the reproducible rendering workflow.

@@ -37,3 +37,8 @@ export_print_model.py reads the current PCB and makes a no-overhang printable
 STL under hardware/exports/. Requires numpy, trimesh and manifold3d.
 package_arduino.py packages the Arduino source and updates the website download.
 The website and print exports were not regenerated during repository cleanup.
+
+STUDIO FILM
+render_blender.py builds the editable Blender scene and hero animation.
+See renders/README.txt for exports and commands. export_web_model.py accepts
+--output to export a presentation GLB without changing the website asset.

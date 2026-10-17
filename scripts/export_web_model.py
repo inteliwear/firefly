@@ -14,8 +14,11 @@ ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--kicad-cli', default=shutil.which('kicad-cli') or '/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli')
 parser.add_argument('--kicad-python', default='/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3')
+parser.add_argument('--output', type=Path, default=ROOT / 'website/dist/assets/FireFLY.glb',
+                    help='Output GLB path; defaults to the website viewer asset')
 args = parser.parse_args()
-output = ROOT / 'website/dist/assets/FireFLY.glb'
+output = args.output.resolve()
+output.parent.mkdir(parents=True, exist_ok=True)
 board = ROOT / 'hardware/variants/castellated-10x10/FireFLY-castellated.kicad_pcb'
 before = hashlib.sha256(board.read_bytes()).digest()
 preview = ROOT / '.build/web-model/FireFLY-preview.kicad_pcb'
@@ -118,4 +121,4 @@ encoded += b' ' * (-len(encoded) % 4)
 tail = data[20+length:]
 output.write_bytes(struct.pack('<4sII', b'glTF', 2, 20+len(encoded)+len(tail)) +
                    struct.pack('<I4s', len(encoded), b'JSON') + encoded + tail)
-print('Web model:', output, output.stat().st_size, 'bytes')
+print('Presentation model:', output, output.stat().st_size, 'bytes')
