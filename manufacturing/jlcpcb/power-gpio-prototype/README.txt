@@ -5,6 +5,8 @@ Castellated edge contacts. Standard signal vias: 0.45 mm copper / 0.25 mm drill.
 Use the native PCB and schematic in hardware/variants/castellated-power-gpio.
 This bundle is a single board, not a replacement for the ordered 2x2/3x3 panels.
 The original panel BOM/CPL do NOT match this GPIO-power revision.
+R4-R7 are now 1M, 0402WGF1004TCE, JLC Basic C26083 (both gate pull-ups
+and both VBUS divider legs). Use updated schematic purchasing metadata.
 
 Validation: native KiCad DRC zero violations, zero unconnected items;
 ERC zero violations; 87 schematic/PCB pad-net matches. Package/lead gap

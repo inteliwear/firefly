@@ -38,12 +38,12 @@ add(lib/'Package_SON.pretty','Texas_X2SON-4_1x1mm_P0.65mm','U2','TLV71333PDQNR',
 add(lib/'Package_TO_SOT_SMD.pretty','SOT-363_SC-70-6','Q1','HSSK8811',(98.099,97.25,180),{'1':'VSYS','2':'GATE_USB','3':'BAT+','4':'VSYS','5':'GATE_BAT','6':'USB_3V3'},'Package_TO_SOT_SMD')
 place(fs['R4'],99.859,95.8962,-90.0);place(fs['C1'],95.5,97.745,0.0)
 pins(fs['U1'],{'2':'GATE_USB','3':'D4','4':'GATE_BAT','7':'D2','8':'VBUS_SENSE'})
-pins(fs['R4'],{'1':'VSYS','2':'GATE_USB'});fs['R4'].SetValue('100k')
+pins(fs['R4'],{'1':'VSYS','2':'GATE_USB'});fs['R4'].SetValue('1M')
 for ref,pos,pm in [
  ('R5',(97.47,95.61,180),{'1':'VSYS','2':'GATE_BAT'}),
  ('R6',(99.8,103.8988,90.0),{'1':'VBUS','2':'VBUS_SENSE'}),
  ('R7',(97.2,104.0062,0.0),{'1':'VBUS_SENSE','2':'GND'})]:
- add(ROOT/'hardware/Tiny.pretty','R4',ref,'100k',pos,pm,'Tiny')
+ add(ROOT/'hardware/Tiny.pretty','R4',ref,'1M',pos,pm,'Tiny')
 placement=OUT/'placement.json'
 if placement.exists():
  for ref,pos in json.loads(placement.read_text()).items():

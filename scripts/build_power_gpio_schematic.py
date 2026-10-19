@@ -95,14 +95,14 @@ wire((60.96,193.04),(60.96,198.12));wire((66.04,193.04),(66.04,198.12));wire((60
 sym('C','C3','1uF / 25V',33.02,193.04,'Tiny:C2');wire((33.02,189.23),(33.02,185.42));junction((33.02,185.42));ground(33.02,196.85)
 sym('HSSK8811','Q1','HSSK8811',93.98,187.96,'FireFLY:PG_Q1',refpos=(99.06,175.26),valpos=(99.06,179.07))
 wire((99.06,185.42),(121.92,185.42));label('VSYS',(116.84,185.42))
-sym('R','R4','100k',109.22,193.04,'Tiny:R4');wire((109.22,189.23),(109.22,185.42));junction((109.22,185.42))
+sym('R','R4','1M',109.22,193.04,'Tiny:R4');wire((109.22,189.23),(109.22,185.42));junction((109.22,185.42))
 wire((109.22,196.85),(109.22,201.93));wire((93.98,193.04),(93.98,201.93));wire((83.82,201.93),(109.22,201.93));junction((93.98,201.93));label('GATE_USB',(83.82,201.93))
 sym('HSSK8811','Q1','HSSK8811',93.98,228.6,'FireFLY:PG_Q1',unit=2,refpos=(99.06,215.9),valpos=(99.06,219.71))
 wire((68.58,226.06),(88.9,226.06));label('BAT+',(68.58,226.06));wire((99.06,226.06),(121.92,226.06));wire((121.92,185.42),(121.92,226.06))
-sym('R','R5','100k',109.22,233.68,'Tiny:R4');wire((109.22,229.87),(109.22,226.06));junction((109.22,226.06))
+sym('R','R5','1M',109.22,233.68,'Tiny:R4');wire((109.22,229.87),(109.22,226.06));junction((109.22,226.06))
 wire((109.22,237.49),(109.22,242.57));wire((93.98,233.68),(93.98,242.57));wire((83.82,242.57),(109.22,242.57));junction((93.98,242.57));label('GATE_BAT',(83.82,242.57))
-sym('R','R6','100k',33.02,220.98,'Tiny:R4');wire((33.02,217.17),(33.02,213.36));label('VBUS',(33.02,213.36))
-sym('R','R7','100k',33.02,238.76,'Tiny:R4');wire((33.02,224.79),(33.02,234.95));wire((33.02,229.87),(45.72,229.87));junction((33.02,229.87));label('VBUS_SENSE',(45.72,229.87));ground(33.02,242.57)
+sym('R','R6','1M',33.02,220.98,'Tiny:R4');wire((33.02,217.17),(33.02,213.36));label('VBUS',(33.02,213.36))
+sym('R','R7','1M',33.02,238.76,'Tiny:R4');wire((33.02,224.79),(33.02,234.95));wire((33.02,229.87),(45.72,229.87));junction((33.02,229.87));label('VBUS_SENSE',(45.72,229.87));ground(33.02,242.57)
 text('LOW = channel ON; high / floating = diode fallback.',16,254,1)
 text('Firmware must prevent reverse current; validate USB removal timing.',16,259,.95)
 text('CR2032 input only; no charging. LED operation below 3.3 V unguaranteed.',16,264,.9)
@@ -138,7 +138,7 @@ F=define('PWR_FLAG',[('1','pwr',0,0,90,0,'power_out')],poly([(0,0),(0,1.27),(-1.
 libs[-1].insert(2,['power','global']);get(libs[-1],'pin_names').append(['hide','yes']);libs[-1].append(['pin_numbers',['hide','yes']])
 sym('PWR_FLAG','#FLG010','PWR_FLAG',22.86,185.42,refpos=(22.86,179.07),valpos=(22.86,181.61))
 # Purchasing metadata belongs to this prototype, not the ordered revision.
-parts={'U2':('C2867340','TLV71333PDQNR'),'Q1':('C845587','HSSK8811'),'R4':('C25741','0402WGF1003TCE'),'R5':('C25741','0402WGF1003TCE'),'R6':('C25741','0402WGF1003TCE'),'R7':('C25741','0402WGF1003TCE'),'C1':('C52923','CL05A105KA5NQNC'),'C3':('C52923','CL05A105KA5NQNC'),}
+parts={'U2':('C2867340','TLV71333PDQNR'),'Q1':('C845587','HSSK8811'),'R4':('C26083','0402WGF1004TCE'),'R5':('C26083','0402WGF1004TCE'),'R6':('C26083','0402WGF1004TCE'),'R7':('C26083','0402WGF1004TCE'),'C1':('C52923','CL05A105KA5NQNC'),'C3':('C52923','CL05A105KA5NQNC'),}
 for instance in all(base,'symbol'):
  props={uq(p[1]):p for p in all(instance,'property')};ref=uq(props['Reference'][2])
  if ref in ['C4','U1']:props['Footprint'][2]=q('FireFLY:PG_'+ref)

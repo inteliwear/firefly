@@ -142,5 +142,21 @@
     "fixtureFlag": false,
     "xrayFlag": false,
     "specialComponentFee": 0
+  },
+  "0402WGF1004TCE": {
+    "componentCode": "C26083",
+    "componentSpecificationEn": "0402",
+    "resistance": "1M",
+    "tolerance": "1%",
+    "library": "Basic",
+    "PCBA": "Economic and Standard",
+    "references": [
+      "R4",
+      "R5",
+      "R6",
+      "R7"
+    ],
+    "source": "https://jlcpcb.com/partdetail/C26083",
+    "checked": "2026-10-19"
   }
 }

@@ -1,19 +1,19 @@
 {
   "source": "hardware/variants/castellated-power-gpio/FireFLY-power-gpio.kicad_pcb",
-  "source_sha256": "bde3fbdf2fa4212444b25241cdd7d4f3b58e07025697aafe83e441e3b6af45dc",
+  "source_sha256": "a4994f3121288c26382c3a59dfc1b6453d1c4d679903edd6177b604dd359f99b",
   "files": {
-    "gerbers/FireFLY-power-gpio-B_Cu.gbl": "41b28cd5ed30fc66db6e3eeb7e42c7514ff98309c4991a08c71c70142b866130",
-    "gerbers/FireFLY-power-gpio-B_Mask.gbs": "deeddec6a491a1a11e196220505c19b8e3c4c3f3d4d490a8cb099f22168d4893",
-    "gerbers/FireFLY-power-gpio-B_Silkscreen.gbo": "85eafd5d53ba28f9ca6b2aac56d30975e003e6747e0f301ab971f60767b1173c",
-    "gerbers/FireFLY-power-gpio-Edge_Cuts.gm1": "d0963dd0f56a475acd4727ed95fb8a63074546b03b0ecc71e52dce6ac37ea532",
-    "gerbers/FireFLY-power-gpio-F_Cu.gtl": "8e58303d05aa566385f8de0a9574ef9702398053b5cfbdd176bf84570534effe",
-    "gerbers/FireFLY-power-gpio-F_Mask.gts": "77aa286ad729d4f3c3ef9c1048bc01946b801a07fe41d828b6c7ba141be85ea6",
-    "gerbers/FireFLY-power-gpio-F_Paste.gtp": "6f4e5cad612e9ea23fdd6b930a62c3d6ca18c5631f650cb6437a6c9afe8c0958",
-    "gerbers/FireFLY-power-gpio-F_Silkscreen.gto": "da974fb2bc4acd92563ac03b14083113e7d259366db96eeb14857b56ee0abb3d",
-    "gerbers/FireFLY-power-gpio-NPTH.drl": "f9d286b23a495e40b135d1b2eb0138672ee1e8d54b9e7a3e612cece3803578fb",
-    "gerbers/FireFLY-power-gpio-PTH.drl": "9dfafaf10678f69f5fd69f622b2e6b9df7c15b2eec3d46e18923a91aba792f50",
-    "gerbers/FireFLY-power-gpio-job.gbrjob": "54ad8a8bf0546fcd61978ab2206c8ef9dae6535e57bd83f287d78b172e3928e0",
-    "FireFLY-PG2-Gerbers.zip": "3a63793af6af5de04fe31109f131a8455923e3c0725310907b0c05f3b943961a",
-    "README.txt": "a27e191efd8c2ffe04b0fe5cad7a6b0f95120e62d4cbca5db083881502317d40"
+    "gerbers/FireFLY-power-gpio-B_Cu.gbl": "35680f718295ba60091923d84c57283a807727fd6745edaadfd1a28eac8f3d51",
+    "gerbers/FireFLY-power-gpio-B_Mask.gbs": "d11404895606ac92fa4f13eed3b7f6c6cd5610d8cba50f02976558e3338c9a9d",
+    "gerbers/FireFLY-power-gpio-B_Silkscreen.gbo": "dfd1a252635c7980aef4b08d9808b397f8fa7c2fafc62dae2c613ce64d1c523b",
+    "gerbers/FireFLY-power-gpio-Edge_Cuts.gm1": "1bf1eb81b3d83c466e3223592f5cfa714d183c68883840aa05754e14eac341c5",
+    "gerbers/FireFLY-power-gpio-F_Cu.gtl": "a6a720f649924685fef62c1200af33a3b69dae6518a20c843176ee36e563ab7e",
+    "gerbers/FireFLY-power-gpio-F_Mask.gts": "633f0f7f31307da7cb85e1c3302aeb87a0037f64218e1de32790897ccfe8f663",
+    "gerbers/FireFLY-power-gpio-F_Paste.gtp": "2b173b6d0a974c1e940a70206164429ce9e68763a6ae86d9e9c3a9f9bbdea6f6",
+    "gerbers/FireFLY-power-gpio-F_Silkscreen.gto": "47e6be7a39128e82650bdf0264c65a28fb170bc69897c705c39ff4a1cfba984f",
+    "gerbers/FireFLY-power-gpio-NPTH.drl": "e80e6a301cd110462f2e40f6b8ab12af6a28417702c0d1e9782a820592dbd2ee",
+    "gerbers/FireFLY-power-gpio-PTH.drl": "53cc20dbc1e6c664fe2cc400051bda3dc5394f45b88019e234e4605572ac276f",
+    "gerbers/FireFLY-power-gpio-job.gbrjob": "1bf209873dc3426bc277f69ecb86621be3fad97e293b16126efb2d921afba84a",
+    "FireFLY-PG2-Gerbers.zip": "ae5089d66286a56fb564b869e35e0fcc6b66547eea9277b897b1936c767a464d",
+    "README.txt": "879475c31e53c017498f32e3fd0ec82753a5ef664562a767f176e9b839a6eca2"
   }
 }
