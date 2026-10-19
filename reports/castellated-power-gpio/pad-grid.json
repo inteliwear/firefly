@@ -1,0 +1,108 @@
+{
+  "pitch_mm": 2,
+  "origin_mm": [
+    94.45,
+    95
+  ],
+  "top_land_diameter_mm": 1.1,
+  "bottom_land_diameter_mm": 1.2,
+  "drill_mm": 0.6,
+  "pads": [
+    {
+      "reference": "TP6",
+      "net": "D3",
+      "center_mm": [
+        94.45,
+        97.0
+      ],
+      "grid_index": [
+        0,
+        1
+      ]
+    },
+    {
+      "reference": "TP2",
+      "net": "D2",
+      "center_mm": [
+        94.45,
+        99.0
+      ],
+      "grid_index": [
+        0,
+        2
+      ]
+    },
+    {
+      "reference": "TP3",
+      "net": "D1",
+      "center_mm": [
+        94.45,
+        101.0
+      ],
+      "grid_index": [
+        0,
+        3
+      ]
+    },
+    {
+      "reference": "TP4",
+      "net": "D0",
+      "center_mm": [
+        94.45,
+        103.0
+      ],
+      "grid_index": [
+        0,
+        4
+      ]
+    },
+    {
+      "reference": "TP5",
+      "net": "D4",
+      "center_mm": [
+        96.45,
+        95.0
+      ],
+      "grid_index": [
+        1,
+        0
+      ]
+    },
+    {
+      "reference": "TP1",
+      "net": "VSYS",
+      "center_mm": [
+        98.45,
+        95.0
+      ],
+      "grid_index": [
+        2,
+        0
+      ]
+    },
+    {
+      "reference": "TP9",
+      "net": "GND",
+      "center_mm": [
+        96.45,
+        105.0
+      ],
+      "grid_index": [
+        1,
+        5
+      ]
+    },
+    {
+      "reference": "TP10",
+      "net": "BAT+",
+      "center_mm": [
+        98.45,
+        105.0
+      ],
+      "grid_index": [
+        2,
+        5
+      ]
+    }
+  ]
+}

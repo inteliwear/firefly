@@ -1,7 +1,7 @@
 FireFLY PG — GPIO-assisted power prototype
 2026-10-19
 
-STATUS: PG.3 PCB layout finalized; engineering prototype, not production release.
+STATUS: PG.4 PCB layout finalized; engineering prototype, not production release.
 Validation: 0 native KiCad DRC violations, 0 unrouted connections,
 0 ERC violations, and 87 schematic/PCB pad-net matches. No courtyard
 overlaps remain and no new DRC exclusions were added.
@@ -20,6 +20,17 @@ acceptance of every package. See reports/castellated-power-gpio/spacing-review.t
 The ordered castellated revision is preserved at Git tag
 castellated-pre-cleanup-2026-10-16. No ordered manufacturing files have
 been replaced or uploaded by this revision.
+
+PAD GRID (PG.4)
+All eight castellated drill centers share a 2.00 mm grid, with origin
+(94.45, 95.00) mm in KiCad. D3/D2/D1/D0 centers are at y=97/99/101/103
+mm on x=94.45 mm. The top and bottom pairs are at x=96.45/98.45 mm,
+y=95/105 mm. Symmetric 2 mm end margins along the four-pad edge.
+Top lands remain 1.10 mm. Bottom lands are now 1.20 mm (previously
+1.40 mm), preserving 0.30 mm bottom annular rings around 0.60 mm drills.
+C3 moved 0.40 mm inward and 0.02 mm upward to clear D0. Labels and the
+battery icon follow the pad shifts. All GPIO assignments remain as PG.3.
+The 10 x 10 mm outline, USB contacts, LED positions and thickness stay fixed.
 
 PLACEMENT UPDATE
 Q1 moved 0.75 mm inward; U2 moved 0.99 mm inward and 0.465 mm toward
@@ -95,11 +106,12 @@ Open FireFLY-power-gpio.kicad_pro in KiCad.
 Build scripts recreate placement/schematic, not a validated routed release:
   scripts/build_power_gpio_schematic.py
   scripts/build_power_gpio.py (KiCad Python; resets moved routing)
+  scripts/check_power_gpio_grid.py (KiCad Python)
   scripts/check_power_gpio_spacing.py (KiCad Python)
   scripts/check_power_gpio_pad_spacing.py (KiCad Python)
   scripts/export_power_gpio.py (fabrication export; requires passing checks)
 The native saved PCB is the authority for the current routing state.
 
-PG.3 single-board fabrication files: manufacturing/jlcpcb/power-gpio-prototype/
+PG.4 single-board fabrication files: manufacturing/jlcpcb/power-gpio-prototype/
 Use this revision's matched placement data for any future assembly order;
-the ordered revision's BOM/CPL and panels are not compatible with PG.3.
+the ordered revision's BOM/CPL and panels are not compatible with PG.4.

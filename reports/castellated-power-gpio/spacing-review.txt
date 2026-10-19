@@ -1,4 +1,4 @@
-FireFLY PG.3 — finalized PCB spacing/routing, 2026-10-19
+FireFLY PG.4 — finalized PCB spacing/routing, 2026-10-19
 
 RESULT
 Native KiCad DRC: ZERO violations and ZERO unconnected items. All former
@@ -30,7 +30,11 @@ package-to-top-castellation-copper separation is 0.605 mm for Q1 and
 1.089 mm for U2. Rearranged nearby passives and rerouted the board.
 Board remains 10 x 10 mm overall, two copper layers, 0.8 mm thickness,
 top-only components and 0.45/0.25 mm signal vias. External D0-D4 aliases,
-LED positions, edge contacts and power circuitry are unchanged.
+LED positions, USB contacts and power circuitry are unchanged.
+The eight castellated centers now share a 2 mm grid. Their top lands
+remain 1.1 mm; bottom lands are reduced from 1.4 to 1.2 mm, with 0.6 mm
+drills. C3 moves inward by 0.4 mm and upward by 0.02 mm. Affected traces
+are rerouted. All GPIO mappings stay the same as PG.3 (VBUS sense PA6).
 R5 is relocated beside the LDO, with 0.280 mm body clearance to the nearest
 castellated copper. R6 shifts 0.10 mm. The internal USB-gate GPIO is now
 PB12, and the touch electrode uses PA0 / ADC0 (TKey); PB1 is unused.
@@ -48,4 +52,4 @@ This is a finalized engineering-prototype layout, not a validated production
 power circuit. GPIO power-control firmware, USB startup/recovery, hot-unplug
 behavior, and physical contact/connector fit still require implementation
 and bench testing. No manufacturing files were uploaded, no order changed,
-and the ordered panel archives remain separate from this PG.3 revision.
+and the ordered panel archives remain separate from this PG.4 revision.

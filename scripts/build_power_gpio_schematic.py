@@ -146,12 +146,14 @@ for instance in all(base,'symbol'):
   for key,val in zip(['LCSC','MPN'],parts[ref]):
    if key in props:props[key][2]=q(val)
    else:instance.append(['property',q(key),q(val),['at',*get(instance,'at')[1:]],['effects',['font',['size','1','1']],'hide']])
-for key,val in [('title','FireFLY PG - GPIO-assisted power selection'),('rev','PG / prototype / firmware-controlled power'),('date','2026-10-19')]:
+for key,val in [('title','FireFLY PG - GPIO-assisted power selection'),('rev','PG.4 / 2 mm pad grid / prototype'),('date','2026-10-19')]:
  node=get(get(base,'title_block'),key)
  if node:node[1]=q(val)
 # Internal pin allocation for the routed PG.3 layout.
 from power_gpio_pinmap import apply_pg3_pinmap
 apply_pg3_pinmap(base)
+from power_gpio_pad_grid import apply_schematic
+apply_schematic(base)
 # Project identity and metadata only for the new prototype.
 s=dump(base).replace('"FireFLY-castellated"','"FireFLY-power-gpio"')
 s=s.replace('9.5 mm prototype  |  Two copper layers  |  Twelve top-side components','10 mm overall  |  Two copper layers  |  Fifteen top-side components')

@@ -30,7 +30,7 @@ def add(libdir,name,ref,value,pos,pm,prefix):
 for ref,pos in {'U1':(96.79,100.2298,-90),'SW1':(99.65,101.4488,-90.0),'D1':(95.72,103.73,-90),'D2':(95.72,96.27,90),'R1':(100.225,98.9988,-90.0),'R2':(99.1299,98.935,0.0),'R3':(100.1,97.4362,-90.0)}.items():place(fs[ref],*pos)
 add(ROOT/'hardware/Tiny.pretty','C2','C1','1uF 25V C52923',(95.5,97.745,0.0),{'1':'VSYS','2':'GND'},'Tiny')
 fs['C1'].SetPath(next(f.GetPath() for f in retained if hasattr(f,'GetReference') and f.GetReference()=='C1'))
-add(ROOT/'hardware/Tiny.pretty','C2','C3','1uF 25V C52923',(95.375,102.5,180.0),{'1':'VBUS','2':'GND'},'Tiny')
+add(ROOT/'hardware/Tiny.pretty','C2','C3','1uF 25V C52923',(95.775,102.48,180.0),{'1':'VBUS','2':'GND'},'Tiny')
 for p in fs['U1'].Pads():
  if not p.GetNumber() and p.IsOnLayer(k.F_Paste):p.SetSize(pt(.68,.68))
 fs['U1'].SetFPIDAsString('FireFLY:PG_U1')
@@ -84,5 +84,7 @@ for sheet in settings['schematic']['top_level_sheets']:
 for ref in ['U1','U2','Q1']:
  name='PG_'+ref;fs[ref].SetFPIDAsString('FireFLY:'+name)
  f=k.FOOTPRINT(fs[ref]);f.SetReference('REF**');f.SetValue(name);f.SetOrientationDegrees(0);f.SetPosition(pt(0,0));k.FootprintSave(str(OUT/'FireFLY.pretty'),f)
+from power_gpio_pad_grid import apply_board
+apply_board(b,OUT/'FireFLY.pretty')
 k.SaveBoard(str(OUT/'FireFLY-power-gpio.kicad_pcb'),b)
 print('Saved GPIO power board',flush=True);os._exit(0)
