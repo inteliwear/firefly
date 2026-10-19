@@ -86,5 +86,7 @@ for ref in ['U1','U2','Q1']:
  f=k.FOOTPRINT(fs[ref]);f.SetReference('REF**');f.SetValue(name);f.SetOrientationDegrees(0);f.SetPosition(pt(0,0));k.FootprintSave(str(OUT/'FireFLY.pretty'),f)
 from power_gpio_pad_grid import apply_board
 apply_board(b,OUT/'FireFLY.pretty')
+from power_gpio_logo import apply_board as apply_logo
+apply_logo(b)
 k.SaveBoard(str(OUT/'FireFLY-power-gpio.kicad_pcb'),b)
 print('Saved GPIO power board',flush=True);os._exit(0)
