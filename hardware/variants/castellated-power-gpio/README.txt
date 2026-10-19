@@ -1,7 +1,7 @@
 FireFLY PG — GPIO-assisted power prototype
 2026-10-19
 
-STATUS: PG.2 PCB layout finalized; engineering prototype, not production release.
+STATUS: PG.3 PCB layout finalized; engineering prototype, not production release.
 Validation: 0 native KiCad DRC violations, 0 unrouted connections,
 0 ERC violations, and 87 schematic/PCB pad-net matches. No courtyard
 overlaps remain and no new DRC exclusions were added.
@@ -22,10 +22,15 @@ castellated-pre-cleanup-2026-10-16. No ordered manufacturing files have
 been replaced or uploaded by this revision.
 
 PLACEMENT UPDATE
-Q1 moved 0.75 mm inward; U2 moved 0.88 mm inward and 0.465 mm toward
+Q1 moved 0.75 mm inward; U2 moved 0.99 mm inward and 0.465 mm toward
 the centerline. Nearest package-to-castellation-copper gaps are 0.605 mm
-and 0.979 mm respectively. Rearranged passives and rebuilt routing; MCU
-pin assignments, edge contacts and LEDs are unchanged.
+and 1.089 mm respectively. Rearranged passives and rebuilt routing;
+external D0-D4 assignments, edge contacts and LEDs are unchanged.
+
+R5 has moved beside the LDO, with 0.280 mm minimum body-to-castellation
+copper clearance. R6 shifts 0.10 mm to make room. To route this layout,
+USB gate control moves from PA0 to PB12, touch moves from PB1 to PA0,
+and PB1 becomes unused. The prototype firmware pin map must match this.
 
 POWER CIRCUIT
 USB VBUS -> TLV71333PDQNR -> USB_3V3 -> HSSK8811 channel 1 -> VSYS
@@ -49,7 +54,7 @@ than KY6801, at about $0.0255 more per part at quantity 100 on the check date.
 
 PIN ASSIGNMENTS FOR THIS REVISION ONLY
 D0 PB3     D1 PB0     D2 PA5     D3 PA3     D4 PA1
-USB bypass gate PA0; battery bypass gate PA2 (both active low).
+USB bypass gate PB12; battery bypass gate PA2 (both active low).
 VBUS detector PA6 / ADC6; divider 1M + 1M, nominal VBUS / 2.
 Divider draws 2.5 uA from 5 V USB; source impedance is 500k ohms.
 Keep sense-pin internal pulls disabled. Verify input leakage, threshold
@@ -57,7 +62,7 @@ margin and ADC settling / disconnect timing in the power-control bench test.
 Each enabled MOSFET gate pull-up draws 3 uA at 3 V VSYS.
 The larger gate resistors slow passive turn-off during GPIO high impedance;
 reset and hot-unplug behavior remain part of required bench validation.
-D1 LED PB11; D2 LED PA4. Touch PB1. Native USB uses the original dedicated USB pins.
+D1 LED PB11; D2 LED PA4. Touch PA0 / ADC0 (TKey). Native USB uses the original dedicated USB pins.
 Use the schematic's physical pin numbers as the electrical authority.
 
 FIRMWARE / BENCH VALIDATION STILL REQUIRED
@@ -89,6 +94,6 @@ Build scripts recreate placement/schematic, not a validated routed release:
   scripts/export_power_gpio.py (fabrication export; requires passing checks)
 The native saved PCB is the authority for the current routing state.
 
-PG.2 single-board fabrication files: manufacturing/jlcpcb/power-gpio-prototype/
+PG.3 single-board fabrication files: manufacturing/jlcpcb/power-gpio-prototype/
 Use this revision's matched placement data for any future assembly order;
-the ordered revision's BOM/CPL and panels are not compatible with PG.2.
+the ordered revision's BOM/CPL and panels are not compatible with PG.3.

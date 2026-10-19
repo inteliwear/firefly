@@ -19,10 +19,23 @@
     ],
     "after_xy_mm": [
       97.885,
-      102.9512
+      102.8412
     ],
-    "moved_y_mm": -0.88,
+    "moved_y_mm": -0.99,
     "nearest_castellated_pad": "TP10",
-    "minimum_package_to_top_castellation_copper_mm": 0.978505
+    "minimum_package_to_top_castellation_copper_mm": 1.088505
+  },
+  "R5": {
+    "before_xy_mm": [
+      97.47,
+      95.61
+    ],
+    "after_xy_mm": [
+      98.74,
+      103.9
+    ],
+    "moved_y_mm": 8.29,
+    "nearest_castellated_pad": "TP10",
+    "minimum_package_to_top_castellation_copper_mm": 0.279705
   }
 }

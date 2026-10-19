@@ -5,8 +5,8 @@
   ],
   "copper_layers": 2,
   "thickness_mm": 0.8,
-  "track_segments": 908,
-  "signal_vias": 42,
+  "track_segments": 839,
+  "signal_vias": 40,
   "via_dimensions_mm": [
     [
       0.45,

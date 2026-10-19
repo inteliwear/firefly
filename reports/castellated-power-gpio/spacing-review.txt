@@ -1,4 +1,4 @@
-FireFLY PG.2 — finalized PCB spacing/routing, 2026-10-19
+FireFLY PG.3 — finalized PCB spacing/routing, 2026-10-19
 
 RESULT
 Native KiCad DRC: ZERO violations and ZERO unconnected items. All former
@@ -24,13 +24,16 @@ The audit models mask expansion, including the exposed pad's -0.05 mm
 margin and the separate signal-pad mask apertures.
 
 CHANGES
-Moved Q1 0.75 mm inward from the upper edge and U2 0.88 mm inward from
+Moved Q1 0.75 mm inward from the upper edge and U2 0.99 mm inward from
 the lower edge, also shifting U2 0.465 mm toward the centerline. Minimum
 package-to-top-castellation-copper separation is 0.605 mm for Q1 and
-0.979 mm for U2. Rearranged nearby passives and rerouted the board.
+1.089 mm for U2. Rearranged nearby passives and rerouted the board.
 Board remains 10 x 10 mm overall, two copper layers, 0.8 mm thickness,
-top-only components and 0.45/0.25 mm signal vias. Pin assignments,
+top-only components and 0.45/0.25 mm signal vias. External D0-D4 aliases,
 LED positions, edge contacts and power circuitry are unchanged.
+R5 is relocated beside the LDO, with 0.280 mm body clearance to the nearest
+castellated copper. R6 shifts 0.10 mm. The internal USB-gate GPIO is now
+PB12, and the touch electrode uses PA0 / ADC0 (TKey); PB1 is unused.
 Updated native PCB, render, clearance reports and fabrication archive.
 
 LIMITS
@@ -45,4 +48,4 @@ This is a finalized engineering-prototype layout, not a validated production
 power circuit. GPIO power-control firmware, USB startup/recovery, hot-unplug
 behavior, and physical contact/connector fit still require implementation
 and bench testing. No manufacturing files were uploaded, no order changed,
-and the ordered panel archives remain separate from this PG.2 revision.
+and the ordered panel archives remain separate from this PG.3 revision.

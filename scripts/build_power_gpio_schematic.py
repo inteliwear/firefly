@@ -149,6 +149,9 @@ for instance in all(base,'symbol'):
 for key,val in [('title','FireFLY PG - GPIO-assisted power selection'),('rev','PG / prototype / firmware-controlled power'),('date','2026-10-19')]:
  node=get(get(base,'title_block'),key)
  if node:node[1]=q(val)
+# Internal pin allocation for the routed PG.3 layout.
+from power_gpio_pinmap import apply_pg3_pinmap
+apply_pg3_pinmap(base)
 # Project identity and metadata only for the new prototype.
 s=dump(base).replace('"FireFLY-castellated"','"FireFLY-power-gpio"')
 s=s.replace('9.5 mm prototype  |  Two copper layers  |  Twelve top-side components','10 mm overall  |  Two copper layers  |  Fifteen top-side components')

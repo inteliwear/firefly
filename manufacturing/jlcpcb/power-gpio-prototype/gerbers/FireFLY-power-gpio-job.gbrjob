@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.4"
     },
-    "CreationDate": "2026-10-19T11:13:32-07:00"
+    "CreationDate": "2026-10-19T11:45:41-07:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "FireFLY-power-gpio",
       "GUID": "46697265-464c-4592-9d70-6f7765722d67",
-      "Revision": "PG.2 - layout validated / engineering prototype"
+      "Revision": "PG.3 - layout validated / engineering prototype"
     },
     "Size": {
       "X": 10.05,

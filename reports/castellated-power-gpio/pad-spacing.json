@@ -75,6 +75,20 @@
     },
     {
       "pads": [
+        "R5.1",
+        "R7.2"
+      ],
+      "nets": [
+        "VSYS",
+        "GND"
+      ],
+      "same_net": false,
+      "same_component": false,
+      "copper_gap_mm": 0.16,
+      "exposed_solder_gap_mm": 0.16
+    },
+    {
+      "pads": [
         "SW1.1",
         "R1.2"
       ],
@@ -117,12 +131,12 @@
     },
     {
       "pads": [
-        "Q1.3",
-        "R4.2"
+        "R4.2",
+        "Q1.3"
       ],
       "nets": [
-        "BAT+",
-        "GATE_USB"
+        "GATE_USB",
+        "BAT+"
       ],
       "same_net": false,
       "same_component": false,
@@ -164,7 +178,7 @@
       ],
       "nets": [
         "GND",
-        "GATE_USB"
+        "TOUCH_PA0"
       ],
       "same_net": false,
       "same_component": true,
@@ -290,7 +304,7 @@
       ],
       "nets": [
         "GND",
-        "TOUCH_PB1"
+        "NC_PB1"
       ],
       "same_net": false,
       "same_component": true,
@@ -332,7 +346,7 @@
       ],
       "nets": [
         "GND",
-        "NC_PB12"
+        "GATE_USB"
       ],
       "same_net": false,
       "same_component": true,
@@ -436,20 +450,6 @@
       "same_component": false,
       "copper_gap_mm": 0.1826,
       "exposed_solder_gap_mm": 0.1826
-    },
-    {
-      "pads": [
-        "SW1.2",
-        "R6.2"
-      ],
-      "nets": [
-        "BOOT_PULL",
-        "VBUS_SENSE"
-      ],
-      "same_net": false,
-      "same_component": false,
-      "copper_gap_mm": 0.186252,
-      "exposed_solder_gap_mm": 0.186684
     },
     {
       "pads": [
@@ -583,7 +583,7 @@
         "U1.1"
       ],
       "nets": [
-        "GATE_USB",
+        "TOUCH_PA0",
         "VSYS"
       ],
       "same_net": false,
@@ -598,7 +598,7 @@
       ],
       "nets": [
         "D4",
-        "GATE_USB"
+        "TOUCH_PA0"
       ],
       "same_net": false,
       "same_component": true,
@@ -696,7 +696,7 @@
       ],
       "nets": [
         "D0",
-        "TOUCH_PB1"
+        "NC_PB1"
       ],
       "same_net": false,
       "same_component": true,
@@ -723,7 +723,7 @@
         "U1.13"
       ],
       "nets": [
-        "NC_PB12",
+        "GATE_USB",
         "LED1_IN"
       ],
       "same_net": false,
@@ -738,7 +738,7 @@
       ],
       "nets": [
         "NC_PC18",
-        "NC_PB12"
+        "GATE_USB"
       ],
       "same_net": false,
       "same_component": true,
@@ -842,6 +842,20 @@
       "same_component": false,
       "copper_gap_mm": 0.222479,
       "exposed_solder_gap_mm": 0.222479
+    },
+    {
+      "pads": [
+        "SW1.2",
+        "R6.2"
+      ],
+      "nets": [
+        "BOOT_PULL",
+        "VBUS_SENSE"
+      ],
+      "same_net": false,
+      "same_component": false,
+      "copper_gap_mm": 0.239414,
+      "exposed_solder_gap_mm": 0.239475
     }
   ],
   "exposed_solder_violations": [],
