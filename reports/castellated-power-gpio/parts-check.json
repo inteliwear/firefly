@@ -1,0 +1,146 @@
+{
+  "CJX3139K": {
+    "componentCode": "C504144",
+    "componentSpecificationEn": "SOT-563",
+    "overseasStockCount": 288,
+    "canPresaleNumber": 286,
+    "initialPrice": 0.0841,
+    "lossNumber": 2,
+    "leastPatchNumber": 5,
+    "source": "https://jlcpcb.com/partdetail/CJX3139K/C504144",
+    "checked": "2026-10-19",
+    "prices": [
+      {
+        "startNumber": 1,
+        "endNumber": 49,
+        "productPrice": 0.0841
+      },
+      {
+        "startNumber": 50,
+        "endNumber": 149,
+        "productPrice": 0.067
+      },
+      {
+        "startNumber": 150,
+        "endNumber": 499,
+        "productPrice": 0.0583
+      },
+      {
+        "startNumber": 500,
+        "endNumber": 2999,
+        "productPrice": 0.0518
+      },
+      {
+        "startNumber": 3000,
+        "endNumber": 5999,
+        "productPrice": 0.0448
+      },
+      {
+        "startNumber": 6000,
+        "endNumber": -1,
+        "productPrice": 0.0423
+      }
+    ],
+    "library": "Extended",
+    "PCBA": "Economic and Standard",
+    "fixtureFlag": false,
+    "xrayFlag": false,
+    "specialComponentFee": 0
+  },
+  "HSSK8811": {
+    "componentCode": "C845587",
+    "componentSpecificationEn": "SOT-363",
+    "overseasStockCount": 2928,
+    "canPresaleNumber": 2918,
+    "initialPrice": 0.0747,
+    "lossNumber": 4,
+    "leastPatchNumber": 5,
+    "source": "https://jlcpcb.com/partdetail/HSSK8811/C845587",
+    "checked": "2026-10-19",
+    "prices": [
+      {
+        "startNumber": 1,
+        "endNumber": 99,
+        "productPrice": 0.0747
+      },
+      {
+        "startNumber": 100,
+        "endNumber": 299,
+        "productPrice": 0.059
+      },
+      {
+        "startNumber": 300,
+        "endNumber": 2999,
+        "productPrice": 0.0513
+      },
+      {
+        "startNumber": 3000,
+        "endNumber": 5999,
+        "productPrice": 0.0425
+      },
+      {
+        "startNumber": 6000,
+        "endNumber": 8999,
+        "productPrice": 0.0378
+      },
+      {
+        "startNumber": 9000,
+        "endNumber": -1,
+        "productPrice": 0.0355
+      }
+    ],
+    "library": "Extended",
+    "PCBA": "Economic and Standard",
+    "fixtureFlag": false,
+    "xrayFlag": false,
+    "specialComponentFee": 0
+  },
+  "KY6801": {
+    "componentCode": "C3029283",
+    "componentSpecificationEn": "SOT-23-6L",
+    "overseasStockCount": 584,
+    "canPresaleNumber": 539,
+    "initialPrice": 0.041,
+    "lossNumber": 4,
+    "leastPatchNumber": 5,
+    "source": "https://jlcpcb.com/partdetail/KY6801/C3029283",
+    "checked": "2026-10-19",
+    "prices": [
+      {
+        "startNumber": 1,
+        "endNumber": 99,
+        "productPrice": 0.041
+      },
+      {
+        "startNumber": 100,
+        "endNumber": 299,
+        "productPrice": 0.0335
+      },
+      {
+        "startNumber": 300,
+        "endNumber": 2999,
+        "productPrice": 0.0299
+      },
+      {
+        "startNumber": 3000,
+        "endNumber": 5999,
+        "productPrice": 0.025
+      },
+      {
+        "startNumber": 6000,
+        "endNumber": 8999,
+        "productPrice": 0.0227
+      },
+      {
+        "startNumber": 9000,
+        "endNumber": -1,
+        "productPrice": 0.0218
+      }
+    ],
+    "library": "Extended",
+    "PCBA": "Economic and Standard",
+    "fixtureFlag": false,
+    "xrayFlag": false,
+    "specialComponentFee": 0
+  }
+}

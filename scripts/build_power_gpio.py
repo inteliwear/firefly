@@ -1,0 +1,81 @@
+"""Build the GPIO power revision from the committed ordered revision.
+Run with KiCad Python. The source board is preserved by Git and this variant.
+"""
+from pathlib import Path
+import json,os,shutil
+import pcbnew as k,wx
+from shorten_usb_lip import make_space
+ROOT=Path(__file__).resolve().parents[1]
+SRC=ROOT/'hardware/variants/castellated-10x10'; OUT=ROOT/'hardware/variants/castellated-power-gpio'
+app=wx.AppConsole(); b=k.LoadBoard(str(SRC/'FireFLY-castellated.kicad_pcb')); retained=make_space(b,OUT/'FireFLY.pretty')
+fs={f.GetReference():f for f in b.GetFootprints()}
+def pt(x,y):return k.VECTOR2I(k.FromMM(x),k.FromMM(y))
+def net(n):
+ r=b.FindNet(n)
+ if r:return r
+ r=k.NETINFO_ITEM(b,n);b.Add(r);return r
+def pins(f,pm):
+ for p in f.Pads():
+  if p.GetNumber() in pm:p.SetNet(net(pm[p.GetNumber()]))
+def place(f,x,y,a):
+ f.SetOrientationDegrees(a);f.SetPosition(pt(x,y));f.Reference().SetVisible(False);f.Value().SetVisible(False)
+for ref in ['C1','C2','D3','Q1']:
+ f=fs.pop(ref);retained.append(f);b.Remove(f)
+lib=Path('/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints')
+def add(libdir,name,ref,value,pos,pm,prefix):
+ f=k.FootprintLoad(str(libdir),name);b.Add(f);f.SetReference(ref);f.SetValue(value);f.SetFPIDAsString(prefix+':'+name);place(f,*pos);pins(f,pm);fs[ref]=f
+ for g in list(f.GraphicalItems()):
+  if g.GetLayer()==k.F_SilkS:retained.append(g);f.Remove(g)
+ return f
+for ref,pos in {'U1':(96.825,100.17,-90),'SW1':(99.525,101.2,-90),'D1':(95.72,103.73,-90),'D2':(95.72,96.27,90),'R1':(100.1,98.78,-90),'R2':(99.1,98.895,0),'R3':(100.1,97.3,-90)}.items():place(fs[ref],*pos)
+add(ROOT/'hardware/Tiny.pretty','C2','C1','1uF 25V C52923',(95.2,97.7,-90),{'1':'VSYS','2':'GND'},'Tiny')
+fs['C1'].SetPath(next(f.GetPath() for f in retained if hasattr(f,'GetReference') and f.GetReference()=='C1'))
+add(ROOT/'hardware/Tiny.pretty','C2','C3','1uF 25V C52923',(95.375,102.555,180),{'1':'VBUS','2':'GND'},'Tiny')
+for p in fs['U1'].Pads():
+ if not p.GetNumber() and p.IsOnLayer(k.F_Paste):p.SetSize(pt(.68,.68))
+fs['U1'].SetFPIDAsString('FireFLY:PG_U1')
+add(lib/'Package_SON.pretty','Texas_X2SON-4_1x1mm_P0.65mm','U2','TLV71333PDQNR',(98.35,103.45,0),{'1':'USB_3V3','2':'GND','3':'VBUS','4':'VBUS','5':'GND'},'Package_SON')
+add(lib/'Package_TO_SOT_SMD.pretty','SOT-363_SC-70-6','Q1','HSSK8811',(98.165,96.5,180),{'1':'VSYS','2':'GATE_USB','3':'BAT+','4':'VSYS','5':'GATE_BAT','6':'USB_3V3'},'Package_TO_SOT_SMD')
+place(fs['R4'],99.95,96.005,90);place(fs['C1'],95.2,97.7,-90)
+pins(fs['U1'],{'2':'GATE_USB','3':'D4','4':'GATE_BAT','7':'D2','8':'VBUS_SENSE'})
+pins(fs['R4'],{'1':'VSYS','2':'GATE_USB'});fs['R4'].SetValue('100k')
+for ref,pos,pm in [
+ ('R5',(98.3,98.08,0),{'1':'VSYS','2':'GATE_BAT'}),
+ ('R6',(99.8,103.60,-90),{'1':'VBUS','2':'VBUS_SENSE'}),
+ ('R7',(97.1,103.65,90),{'1':'VBUS_SENSE','2':'GND'})]:
+ add(ROOT/'hardware/Tiny.pretty','R4',ref,'100k',pos,pm,'Tiny')
+placement=OUT/'placement.json'
+if placement.exists():
+ for ref,pos in json.loads(placement.read_text()).items():
+  if ref in fs:place(fs[ref],*pos)
+sm=json.loads((OUT/'power-gpio-symbols.json').read_text())
+for ref in ['U2','Q1','C3','R4','R5','R6','R7']:
+ fs[ref].SetPath(k.KIID_PATH('/'+sm['sheet']+'/'+sm['symbols'][ref]))
+# Retain only the verified USB contact fanout. All moved or reassigned nets reroute.
+for t in list(b.GetTracks()):
+ coords=[t.GetPosition()] if t.GetClass()=='PCB_VIA' else [t.GetStart(),t.GetEnd()]
+ if min(k.ToMM(p.x) for p in coords)<101.8:retained.append(t);b.Remove(t)
+# Ground via in the exposed-pad stencil cross, clear of every paste opening.
+v=k.PCB_VIA(b);v.SetPosition(pt(96.345,100.17));v.SetWidth(k.FromMM(.45));v.SetDrill(k.FromMM(.25));v.SetViaType(k.VIATYPE_THROUGH);v.SetLayerPair(k.F_Cu,k.B_Cu);v.SetNet(net('GND'));b.Add(v)
+# Local regulator connections do not need routing excursions.
+for nn,a,c in [('GND',(98.35,103.45),(97.92,103.775)),('VBUS',(98.78,103.125),(98.95,103.125)),('VBUS',(98.95,103.125),(98.95,103.775)),('VBUS',(98.95,103.775),(98.78,103.775))]:
+ t=k.PCB_TRACK(b);t.SetStart(pt(*a));t.SetEnd(pt(*c));t.SetWidth(k.FromMM(.1));t.SetLayer(k.F_Cu);t.SetNet(net(nn));b.Add(t)
+for z in b.Zones():
+ if not z.GetIsRuleArea():z.UnFill()
+fs['U2'].Models().clear();md=k.FP_3DMODEL();md.m_Filename='${KIPRJMOD}/models/TLV713-DQN.wrl';fs['U2'].Add3DModel(md)
+for f in fs.values():
+ models=[m for m in f.Models()];f.Models().clear()
+ for md in models:
+  if f.GetReference()!='U2':md.m_Filename=md.m_Filename.replace('${KIPRJMOD}/models/','${KIPRJMOD}/../../models/')
+  f.Add3DModel(md)
+ f.Reference().SetVisible(False);f.Value().SetVisible(False)
+t=b.GetTitleBlock();t.SetTitle('FireFLY - 3.3 V capless LDO / GPIO power paths');t.SetRevision('PG - routing draft');b.SetTitleBlock(t)
+shutil.copytree(SRC/'FireFLY.pretty',OUT/'FireFLY.pretty',dirs_exist_ok=True)
+shutil.copy2(SRC/'fp-lib-table',OUT/'fp-lib-table')
+shutil.copy2(SRC/'FireFLY-castellated.kicad_pro',OUT/'FireFLY-power-gpio.kicad_pro')
+# Archive exact local footprint variants, including the paste-cross pattern.
+for ref in ['U1','U2','Q1']:
+ name='PG_'+ref;fs[ref].SetFPIDAsString('FireFLY:'+name)
+ f=k.FOOTPRINT(fs[ref]);f.SetReference('REF**');f.SetValue(name);f.SetOrientationDegrees(0);f.SetPosition(pt(0,0));k.FootprintSave(str(OUT/'FireFLY.pretty'),f)
+k.SaveBoard(str(OUT/'FireFLY-power-gpio.kicad_pcb'),b)
+print('Saved GPIO power board',flush=True);os._exit(0)
