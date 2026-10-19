@@ -154,6 +154,10 @@ from power_gpio_pinmap import apply_pg3_pinmap
 apply_pg3_pinmap(base)
 from power_gpio_pad_grid import apply_schematic
 apply_schematic(base)
+for symbol in all(base, 'symbol'):
+ props = {uq(p[1]): p for p in all(symbol, 'property')}
+ if uq(props['Reference'][2]) == 'E1':
+  props['Footprint'][2] = q('FireFLY:Touch_1.5x1.7')
 # Project identity and metadata only for the new prototype.
 s=dump(base).replace('"FireFLY-castellated"','"FireFLY-power-gpio"')
 s=s.replace('9.5 mm prototype  |  Two copper layers  |  Twelve top-side components','10 mm overall  |  Two copper layers  |  Fifteen top-side components')

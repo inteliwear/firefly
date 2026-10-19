@@ -32,6 +32,17 @@ C3 moved 0.40 mm inward and 0.02 mm upward to clear D0. Labels and the
 battery icon follow the pad shifts. All GPIO assignments remain as PG.3.
 The 10 x 10 mm outline, USB contacts, LED positions and thickness stay fixed.
 
+ROUTING CLEANUP (2026-10-19)
+Removed unnecessary stair-step bends: 826 track segments become 385;
+total track length decreases from 153.187 to 151.431 mm. All component
+positions/orientations, all 40 vias, pad centers, net assignments and the
+outline are unchanged. Constrained paths retain their existing bends.
+E1 changes from a 1.50 mm circle to a 1.50 x 1.70 mm covered copper
+capsule at the same center (about 17% more electrode area), with a larger
+silkscreen touch marker. Local traces clear the enlarged electrode.
+See reports/castellated-power-gpio/cleanup for top/bottom before-and-after
+comparisons and validation.json. DRC/ERC and pad-net checks pass.
+
 PLACEMENT UPDATE
 Q1 moved 0.75 mm inward; U2 moved 0.99 mm inward and 0.465 mm toward
 the centerline. Nearest package-to-castellation-copper gaps are 0.605 mm

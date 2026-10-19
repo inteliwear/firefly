@@ -88,5 +88,7 @@ from power_gpio_pad_grid import apply_board
 apply_board(b,OUT/'FireFLY.pretty')
 from power_gpio_logo import apply_board as apply_logo
 apply_logo(b)
+from power_gpio_touch import apply_board as apply_touch
+apply_touch(b)
 k.SaveBoard(str(OUT/'FireFLY-power-gpio.kicad_pcb'),b)
 print('Saved GPIO power board',flush=True);os._exit(0)

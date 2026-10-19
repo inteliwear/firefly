@@ -1,0 +1,27 @@
+{
+  "before_commit": "85e30c9",
+  "before_sha256": "ab1af806d6cae13bb82feefba8338b6f67ff7bf06422f13eadc5e679f5e95532",
+  "after_sha256": "06246c5d0f7c98792c6bb8e6aa714a375884db2d0786beb4ee38916f87381eb7",
+  "track_segments_before": 826,
+  "track_segments_after": 385,
+  "track_length_before_mm": 153.18692,
+  "track_length_after_mm": 151.43067,
+  "all_component_positions_and_rotations_unchanged": true,
+  "all_other_footprints_identical": true,
+  "vias_unchanged": 40,
+  "outline_and_net_definitions_unchanged": true,
+  "touch_electrode_before_mm": [
+    1.5,
+    1.5
+  ],
+  "touch_electrode_after_mm": [
+    1.5,
+    1.7
+  ],
+  "touch_center_unchanged": true,
+  "touch_copper_area_increase_percent": 16.98,
+  "drc_violations": 0,
+  "unconnected_items": 0,
+  "erc_violations": 0,
+  "schematic_pad_net_matches": 87
+}
