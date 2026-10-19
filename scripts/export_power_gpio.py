@@ -40,8 +40,9 @@ Castellated edge contacts. Standard signal vias: 0.45 mm copper / 0.25 mm drill.
 Use the native PCB and schematic in hardware/variants/castellated-power-gpio.
 This bundle is a single board, not a replacement for the ordered 2x2/3x3 panels.
 The original panel BOM/CPL do NOT match this GPIO-power revision.
-R4-R7 are now 1M, 0402WGF1004TCE, JLC Basic C26083 (both gate pull-ups
-and both VBUS divider legs). Use updated schematic purchasing metadata.
+R4,R5 gate pull-ups: 1M, 0402WGF1004TCE, JLC Basic C26083.
+R6,R7 VBUS divider: 100k, 0402WGF1003TCE, JLC Basic C25741.
+Use updated schematic purchasing metadata.
 PG.3 internal pin map: USB gate PB12; touch PA0 / ADC0; PB1 unused.
 External D0-D4 assignments are unchanged.
 

@@ -44,7 +44,7 @@ for ref,pos,pm in [
  ('R5',(98.74,103.9,0),{'1':'VSYS','2':'GATE_BAT'}),
  ('R6',(99.9,103.8988,90.0),{'1':'VBUS','2':'VBUS_SENSE'}),
  ('R7',(97.2,104.0062,0.0),{'1':'VBUS_SENSE','2':'GND'})]:
- add(ROOT/'hardware/Tiny.pretty','R4',ref,'1M',pos,pm,'Tiny')
+ add(ROOT/'hardware/Tiny.pretty','R4',ref,'1M' if ref=='R5' else '100k',pos,pm,'Tiny')
 placement=OUT/'placement.json'
 if placement.exists():
  for ref,pos in json.loads(placement.read_text()).items():

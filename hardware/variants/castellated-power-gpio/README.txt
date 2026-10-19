@@ -45,7 +45,10 @@ is off. Its output is not inherently reverse-current protected.
 PARTS
 Q1 HSSK8811 / JLC C845587 / SOT-363 / Extended / Economic assembly
 U2 TLV71333PDQNR / JLC C2867340 / X2SON-4, 1 x 1 mm / Extended / Economic
-R4-R7 1M 0402 / Basic C26083
+R1,R2 USB CC: 5.1k 0402 / Basic C25905
+R3 boot pull-up: 4.7k 0402 / Basic C25900
+R4,R5 gate pull-ups: 1M 0402 / Basic C26083
+R6,R7 VBUS divider: 100k 0402 / Basic C25741
 C1,C3 1uF 25V 0402 / C52923
 JLC price and stock observations are in reports/castellated-power-gpio/
 parts-check.json. Prices exclude feeder/setup, placement, loss and shipping.
@@ -55,8 +58,11 @@ than KY6801, at about $0.0255 more per part at quantity 100 on the check date.
 PIN ASSIGNMENTS FOR THIS REVISION ONLY
 D0 PB3     D1 PB0     D2 PA5     D3 PA3     D4 PA1
 USB bypass gate PB12; battery bypass gate PA2 (both active low).
-VBUS detector PA6 / ADC6; divider 1M + 1M, nominal VBUS / 2.
-Divider draws 2.5 uA from 5 V USB; source impedance is 500k ohms.
+VBUS detector PA6 / ADC6; divider 100k + 100k, nominal VBUS / 2.
+Divider draws 25 uA from 5 V USB; source impedance is 50k ohms.
+At 4.5 V VBUS, including 1% resistor tolerance and 2 uA input leakage,
+the minimum sense voltage is 2.1275 V, above the 1.8 V input-high
+requirement at 3.3 V VDD (CH32X035 datasheet v2.3, table 3-13).
 Keep sense-pin internal pulls disabled. Verify input leakage, threshold
 margin and ADC settling / disconnect timing in the power-control bench test.
 Each enabled MOSFET gate pull-up draws 3 uA at 3 V VSYS.

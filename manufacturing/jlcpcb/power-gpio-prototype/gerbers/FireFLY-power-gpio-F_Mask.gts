@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.4*%
-%TF.CreationDate,2026-10-19T11:45:41-07:00*%
+%TF.CreationDate,2026-10-19T12:08:34-07:00*%
 %TF.ProjectId,FireFLY-power-gpio,46697265-464c-4592-9d70-6f7765722d67,PG.3 - layout validated / engineering prototype*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Soldermask,Top*%
 %TF.FilePolarity,Negative*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.4) date 2026-10-19 11:45:41*
+G04 Created by KiCad (PCBNEW 10.0.4) date 2026-10-19 12:08:34*
 %MOMM*%
 %LPD*%
 G01*

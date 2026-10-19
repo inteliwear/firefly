@@ -152,11 +152,50 @@
     "PCBA": "Economic and Standard",
     "references": [
       "R4",
-      "R5",
+      "R5"
+    ],
+    "source": "https://jlcpcb.com/partdetail/C26083",
+    "checked": "2026-10-19"
+  },
+  "0402WGF1003TCE": {
+    "componentCode": "C25741",
+    "componentSpecificationEn": "0402",
+    "resistance": "100k",
+    "tolerance": "1%",
+    "library": "Basic",
+    "PCBA": "Economic and Standard",
+    "references": [
       "R6",
       "R7"
     ],
-    "source": "https://jlcpcb.com/partdetail/C26083",
+    "source": "https://jlcpcb.com/partdetail/C25741",
+    "checked": "2026-10-19"
+  },
+  "0402WGF5101TCE": {
+    "componentCode": "C25905",
+    "componentSpecificationEn": "0402",
+    "resistance": "5.1k",
+    "tolerance": "1%",
+    "library": "Basic",
+    "PCBA": "Economic and Standard",
+    "references": [
+      "R1",
+      "R2"
+    ],
+    "source": "https://jlcpcb.com/partdetail/0402WGF5101TCE/C25905",
+    "checked": "2026-10-19"
+  },
+  "0402WGF4701TCE": {
+    "componentCode": "C25900",
+    "componentSpecificationEn": "0402",
+    "resistance": "4.7k",
+    "tolerance": "1%",
+    "library": "Basic",
+    "PCBA": "Economic and Standard",
+    "references": [
+      "R3"
+    ],
+    "source": "https://jlcpcb.com/partdetail/0402WGF4701TCE/C25900",
     "checked": "2026-10-19"
   }
 }
