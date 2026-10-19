@@ -1,4 +1,4 @@
-FireFLY PG.1 — finalized PCB spacing/routing, 2026-10-19
+FireFLY PG.2 — finalized PCB spacing/routing, 2026-10-19
 
 RESULT
 Native KiCad DRC: ZERO violations and ZERO unconnected items. All former
@@ -10,7 +10,7 @@ SPACING
 Package bodies and protruding leads: minimum 0.255 mm, exceeding the
 requested 0.20 mm. Conservative maximum package envelopes; nominal
 placement, without pick-and-place accuracy added.
-Copper lands on separate assembled components: minimum 0.159972 mm.
+Copper lands on separate assembled components: minimum 0.160000 mm.
 No touching/overlapping separate-component lands remain, including VSYS.
 Exposed solder areas: zero different-net gaps below 0.15 mm.
 
@@ -24,11 +24,14 @@ The audit models mask expansion, including the exposed pad's -0.05 mm
 margin and the separate signal-pad mask apertures.
 
 CHANGES
-Moved the passives, MCU, switch, MOSFET and LDO slightly; flipped resistor
-orientations to permit routing. Rebuilt affected routing and ground fills.
+Moved Q1 0.75 mm inward from the upper edge and U2 0.88 mm inward from
+the lower edge, also shifting U2 0.465 mm toward the centerline. Minimum
+package-to-top-castellation-copper separation is 0.605 mm for Q1 and
+0.979 mm for U2. Rearranged nearby passives and rerouted the board.
 Board remains 10 x 10 mm overall, two copper layers, 0.8 mm thickness,
-top-only components and 0.45/0.25 mm signal vias. Pin assignments and
-power circuitry are unchanged. Updated native PCB and fabrication archive.
+top-only components and 0.45/0.25 mm signal vias. Pin assignments,
+LED positions, edge contacts and power circuitry are unchanged.
+Updated native PCB, render, clearance reports and fabrication archive.
 
 LIMITS
 JLC's general component-spacing page recommends 1 mm around QFN packages,
@@ -42,4 +45,4 @@ This is a finalized engineering-prototype layout, not a validated production
 power circuit. GPIO power-control firmware, USB startup/recovery, hot-unplug
 behavior, and physical contact/connector fit still require implementation
 and bench testing. No manufacturing files were uploaded, no order changed,
-and the ordered panel archives remain separate from this PG.1 revision.
+and the ordered panel archives remain separate from this PG.2 revision.

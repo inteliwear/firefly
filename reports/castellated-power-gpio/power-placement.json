@@ -1,0 +1,28 @@
+{
+  "Q1": {
+    "before_xy_mm": [
+      98.099,
+      96.5
+    ],
+    "after_xy_mm": [
+      98.099,
+      97.25
+    ],
+    "moved_y_mm": 0.75,
+    "nearest_castellated_pad": "TP1",
+    "minimum_package_to_top_castellation_copper_mm": 0.604705
+  },
+  "U2": {
+    "before_xy_mm": [
+      98.35,
+      103.8312
+    ],
+    "after_xy_mm": [
+      97.885,
+      102.9512
+    ],
+    "moved_y_mm": -0.88,
+    "nearest_castellated_pad": "TP10",
+    "minimum_package_to_top_castellation_copper_mm": 0.978505
+  }
+}

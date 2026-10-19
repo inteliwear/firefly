@@ -1,13 +1,13 @@
 FireFLY PG — GPIO-assisted power prototype
 2026-10-19
 
-STATUS: PG.1 PCB layout finalized; engineering prototype, not production release.
+STATUS: PG.2 PCB layout finalized; engineering prototype, not production release.
 Validation: 0 native KiCad DRC violations, 0 unrouted connections,
 0 ERC violations, and 87 schematic/PCB pad-net matches. No courtyard
 overlaps remain and no new DRC exclusions were added.
 
 Maximum package/lead envelopes have >=0.255 mm separation at nominal
-placement. Different-component copper lands have >=0.1599 mm separation;
+placement. Different-component copper lands have >=0.1600 mm separation;
 exposed solder areas pass 0.15 mm clearance. U2 retains TI's mask-defined
 land pattern: its ~0.120 mm copper gap is partly under solder mask, while
 the exposed solder gap is ~0.220 mm. It is not a waived clearance error.
@@ -20,6 +20,12 @@ acceptance of every package. See reports/castellated-power-gpio/spacing-review.t
 The ordered castellated revision is preserved at Git tag
 castellated-pre-cleanup-2026-10-16. No ordered manufacturing files have
 been replaced or uploaded by this revision.
+
+PLACEMENT UPDATE
+Q1 moved 0.75 mm inward; U2 moved 0.88 mm inward and 0.465 mm toward
+the centerline. Nearest package-to-castellation-copper gaps are 0.605 mm
+and 0.979 mm respectively. Rearranged passives and rebuilt routing; MCU
+pin assignments, edge contacts and LEDs are unchanged.
 
 POWER CIRCUIT
 USB VBUS -> TLV71333PDQNR -> USB_3V3 -> HSSK8811 channel 1 -> VSYS
@@ -77,6 +83,6 @@ Build scripts recreate placement/schematic, not a validated routed release:
   scripts/export_power_gpio.py (fabrication export; requires passing checks)
 The native saved PCB is the authority for the current routing state.
 
-PG.1 single-board fabrication files: manufacturing/jlcpcb/power-gpio-prototype/
+PG.2 single-board fabrication files: manufacturing/jlcpcb/power-gpio-prototype/
 Use this revision's matched placement data for any future assembly order;
-the ordered revision's BOM/CPL and panels are not compatible with PG.1.
+the ordered revision's BOM/CPL and panels are not compatible with PG.2.

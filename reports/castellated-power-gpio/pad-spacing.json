@@ -1,7 +1,7 @@
 {
   "method": "Top copper polygons and their intersection with actual solder-mask openings, including mask expansion. Excludes external contacts and touch electrode. Conservative package/lead gaps are audited separately. Polygon approximation may differ slightly from native DRC.",
   "minimum_exposed_solder_gap_mm": 0.15,
-  "minimum_between_component_copper_gap_mm": 0.159972,
+  "minimum_between_component_copper_gap_mm": 0.16,
   "pairs_below_0_25_mm": [
     {
       "pads": [
@@ -61,54 +61,12 @@
     },
     {
       "pads": [
-        "U1.20",
-        "R2.1"
-      ],
-      "nets": [
-        "NC_PC15",
-        "CC1"
-      ],
-      "same_net": false,
-      "same_component": false,
-      "copper_gap_mm": 0.159972,
-      "exposed_solder_gap_mm": 0.160116
-    },
-    {
-      "pads": [
-        "R4.2",
-        "Q1.2"
-      ],
-      "nets": [
-        "GATE_USB",
-        "GATE_USB"
-      ],
-      "same_net": true,
-      "same_component": false,
-      "copper_gap_mm": 0.16,
-      "exposed_solder_gap_mm": 0.16
-    },
-    {
-      "pads": [
         "R4.2",
         "R3.1"
       ],
       "nets": [
         "GATE_USB",
         "VSYS"
-      ],
-      "same_net": false,
-      "same_component": false,
-      "copper_gap_mm": 0.16,
-      "exposed_solder_gap_mm": 0.16
-    },
-    {
-      "pads": [
-        "R1.1",
-        "R3.2"
-      ],
-      "nets": [
-        "CC2",
-        "BOOT_PULL"
       ],
       "same_net": false,
       "same_component": false,
@@ -145,6 +103,34 @@
     },
     {
       "pads": [
+        "U1.20",
+        "R2.1"
+      ],
+      "nets": [
+        "NC_PC15",
+        "CC1"
+      ],
+      "same_net": false,
+      "same_component": false,
+      "copper_gap_mm": 0.162862,
+      "exposed_solder_gap_mm": 0.163116
+    },
+    {
+      "pads": [
+        "Q1.3",
+        "R4.2"
+      ],
+      "nets": [
+        "BAT+",
+        "GATE_USB"
+      ],
+      "same_net": false,
+      "same_component": false,
+      "copper_gap_mm": 0.166934,
+      "exposed_solder_gap_mm": 0.166934
+    },
+    {
+      "pads": [
         "R1.1",
         "R2.2"
       ],
@@ -154,8 +140,8 @@
       ],
       "same_net": false,
       "same_component": false,
-      "copper_gap_mm": 0.16003,
-      "exposed_solder_gap_mm": 0.160144
+      "copper_gap_mm": 0.171863,
+      "exposed_solder_gap_mm": 0.171863
     },
     {
       "pads": [
@@ -439,17 +425,45 @@
     },
     {
       "pads": [
-        "U1.1",
-        "R5.1"
+        "R1.1",
+        "R3.2"
       ],
       "nets": [
-        "VSYS",
-        "VSYS"
+        "CC2",
+        "BOOT_PULL"
       ],
-      "same_net": true,
+      "same_net": false,
       "same_component": false,
-      "copper_gap_mm": 0.18022,
-      "exposed_solder_gap_mm": 0.18022
+      "copper_gap_mm": 0.1826,
+      "exposed_solder_gap_mm": 0.1826
+    },
+    {
+      "pads": [
+        "SW1.2",
+        "R6.2"
+      ],
+      "nets": [
+        "BOOT_PULL",
+        "VBUS_SENSE"
+      ],
+      "same_net": false,
+      "same_component": false,
+      "copper_gap_mm": 0.186252,
+      "exposed_solder_gap_mm": 0.186684
+    },
+    {
+      "pads": [
+        "D1.3",
+        "R7.1"
+      ],
+      "nets": [
+        "GND",
+        "VBUS_SENSE"
+      ],
+      "same_net": false,
+      "same_component": false,
+      "copper_gap_mm": 0.19,
+      "exposed_solder_gap_mm": 0.19
     },
     {
       "pads": [
@@ -562,20 +576,6 @@
       "same_component": true,
       "copper_gap_mm": 0.192752,
       "exposed_solder_gap_mm": 0.192752
-    },
-    {
-      "pads": [
-        "R1.2",
-        "R2.2"
-      ],
-      "nets": [
-        "GND",
-        "GND"
-      ],
-      "same_net": true,
-      "same_component": false,
-      "copper_gap_mm": 0.196038,
-      "exposed_solder_gap_mm": 0.196038
     },
     {
       "pads": [
@@ -831,17 +831,17 @@
     },
     {
       "pads": [
-        "R4.1",
-        "Q1.3"
+        "R1.2",
+        "R2.2"
       ],
       "nets": [
-        "VSYS",
-        "BAT+"
+        "GND",
+        "GND"
       ],
-      "same_net": false,
+      "same_net": true,
       "same_component": false,
-      "copper_gap_mm": 0.202568,
-      "exposed_solder_gap_mm": 0.203003
+      "copper_gap_mm": 0.222479,
+      "exposed_solder_gap_mm": 0.222479
     }
   ],
   "exposed_solder_violations": [],

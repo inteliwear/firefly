@@ -27,22 +27,22 @@ def add(libdir,name,ref,value,pos,pm,prefix):
  for g in list(f.GraphicalItems()):
   if g.GetLayer()==k.F_SilkS:retained.append(g);f.Remove(g)
  return f
-for ref,pos in {'U1':(96.79,100.2298,-90.0),'SW1':(99.525,101.4262,-90.0),'D1':(95.72,103.73,-90),'D2':(95.72,96.27,90),'R1':(100.1984,98.9762,-90.0),'R2':(99.12,98.935,0.0),'R3':(100.1,97.4362,-90.0)}.items():place(fs[ref],*pos)
-add(ROOT/'hardware/Tiny.pretty','C2','C1','1uF 25V C52923',(95.5,97.745,0),{'1':'VSYS','2':'GND'},'Tiny')
+for ref,pos in {'U1':(96.79,100.2298,-90),'SW1':(99.65,101.4488,-90.0),'D1':(95.72,103.73,-90),'D2':(95.72,96.27,90),'R1':(100.225,98.9988,-90.0),'R2':(99.1299,98.935,0.0),'R3':(100.1,97.4362,-90.0)}.items():place(fs[ref],*pos)
+add(ROOT/'hardware/Tiny.pretty','C2','C1','1uF 25V C52923',(95.5,97.745,0.0),{'1':'VSYS','2':'GND'},'Tiny')
 fs['C1'].SetPath(next(f.GetPath() for f in retained if hasattr(f,'GetReference') and f.GetReference()=='C1'))
 add(ROOT/'hardware/Tiny.pretty','C2','C3','1uF 25V C52923',(95.375,102.5,180.0),{'1':'VBUS','2':'GND'},'Tiny')
 for p in fs['U1'].Pads():
  if not p.GetNumber() and p.IsOnLayer(k.F_Paste):p.SetSize(pt(.68,.68))
 fs['U1'].SetFPIDAsString('FireFLY:PG_U1')
-add(lib/'Package_SON.pretty','Texas_X2SON-4_1x1mm_P0.65mm','U2','TLV71333PDQNR',(98.35,103.8312,0.0),{'1':'USB_3V3','2':'GND','3':'VBUS','4':'VBUS','5':'GND'},'Package_SON')
-add(lib/'Package_TO_SOT_SMD.pretty','SOT-363_SC-70-6','Q1','HSSK8811',(98.099,96.5,180.0),{'1':'VSYS','2':'GATE_USB','3':'BAT+','4':'VSYS','5':'GATE_BAT','6':'USB_3V3'},'Package_TO_SOT_SMD')
-place(fs['R4'],99.859,95.8962,-90.0);place(fs['C1'],95.5,97.745,0)
+add(lib/'Package_SON.pretty','Texas_X2SON-4_1x1mm_P0.65mm','U2','TLV71333PDQNR',(97.885,102.9512,0.0),{'1':'USB_3V3','2':'GND','3':'VBUS','4':'VBUS','5':'GND'},'Package_SON')
+add(lib/'Package_TO_SOT_SMD.pretty','SOT-363_SC-70-6','Q1','HSSK8811',(98.099,97.25,180),{'1':'VSYS','2':'GATE_USB','3':'BAT+','4':'VSYS','5':'GATE_BAT','6':'USB_3V3'},'Package_TO_SOT_SMD')
+place(fs['R4'],99.859,95.8962,-90.0);place(fs['C1'],95.5,97.745,0.0)
 pins(fs['U1'],{'2':'GATE_USB','3':'D4','4':'GATE_BAT','7':'D2','8':'VBUS_SENSE'})
 pins(fs['R4'],{'1':'VSYS','2':'GATE_USB'});fs['R4'].SetValue('100k')
 for ref,pos,pm in [
- ('R5',(98.3,98.13,0.0),{'1':'VSYS','2':'GATE_BAT'}),
- ('R6',(99.8,103.8762,90.0),{'1':'VBUS','2':'VBUS_SENSE'}),
- ('R7',(97.1,103.65,-90.0),{'1':'VBUS_SENSE','2':'GND'})]:
+ ('R5',(97.47,95.61,180),{'1':'VSYS','2':'GATE_BAT'}),
+ ('R6',(99.8,103.8988,90.0),{'1':'VBUS','2':'VBUS_SENSE'}),
+ ('R7',(97.2,104.0062,0.0),{'1':'VBUS_SENSE','2':'GND'})]:
  add(ROOT/'hardware/Tiny.pretty','R4',ref,'100k',pos,pm,'Tiny')
 placement=OUT/'placement.json'
 if placement.exists():

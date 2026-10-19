@@ -1,4 +1,4 @@
-FireFLY PG.1 — engineering-prototype fabrication files
+FireFLY PG.2 — engineering-prototype fabrication files
 
 10 x 10 mm overall; two layers; 0.8 mm PCB; top-side components only.
 Castellated edge contacts. Standard signal vias: 0.45 mm copper / 0.25 mm drill.
@@ -8,7 +8,7 @@ The original panel BOM/CPL do NOT match this GPIO-power revision.
 
 Validation: native KiCad DRC zero violations, zero unconnected items;
 ERC zero violations; 87 schematic/PCB pad-net matches. Package/lead gap
->=0.255 mm. Different-component copper land gap >=0.1599 mm. Solderable
+>=0.255 mm. Different-component copper land gap >=0.1600 mm. Solderable
 areas pass 0.15 mm clearance; TI's mask-defined LDO footprint is unchanged.
 No new DRC exceptions. See reports/castellated-power-gpio/spacing-review.txt.
 

@@ -1,4 +1,4 @@
-"""Export the validated PG.1 engineering-prototype fabrication bundle.
+"""Export the validated PG.2 engineering-prototype fabrication bundle.
 
 Does not replace the ordered boards/panels or submit anything to JLCPCB.
 Run with ordinary Python after the KiCad-Python spacing/net checks.
@@ -33,7 +33,7 @@ cli('pcb', 'export', 'gerbers', '--layers',
     '--exclude-refdes', '--exclude-value', '--subtract-soldermask',
     '-o', str(GERBERS)+'/', BOARD)
 cli('pcb', 'export', 'drill', '--excellon-separate-th', '-o', str(GERBERS)+'/', BOARD)
-(OUT/'README.txt').write_text('''FireFLY PG.1 — engineering-prototype fabrication files
+(OUT/'README.txt').write_text('''FireFLY PG.2 — engineering-prototype fabrication files
 
 10 x 10 mm overall; two layers; 0.8 mm PCB; top-side components only.
 Castellated edge contacts. Standard signal vias: 0.45 mm copper / 0.25 mm drill.
@@ -43,7 +43,7 @@ The original panel BOM/CPL do NOT match this GPIO-power revision.
 
 Validation: native KiCad DRC zero violations, zero unconnected items;
 ERC zero violations; 87 schematic/PCB pad-net matches. Package/lead gap
->=0.255 mm. Different-component copper land gap >=0.1599 mm. Solderable
+>=0.255 mm. Different-component copper land gap >=0.1600 mm. Solderable
 areas pass 0.15 mm clearance; TI's mask-defined LDO footprint is unchanged.
 No new DRC exceptions. See reports/castellated-power-gpio/spacing-review.txt.
 
@@ -56,7 +56,7 @@ hardware validation is implied by these layout/fabrication checks.
 No files have been uploaded and no order has been changed.
 ''')
 files = sorted(p for p in GERBERS.iterdir() if p.is_file() and not p.name.startswith('.'))
-archive = OUT/'FireFLY-PG1-Gerbers.zip'
+archive = OUT/'FireFLY-PG2-Gerbers.zip'
 with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED) as z:
     for p in files:
         z.write(p, p.name)
