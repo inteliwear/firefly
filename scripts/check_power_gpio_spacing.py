@@ -23,7 +23,7 @@ for f in b.GetFootprints():
  phys[r]=translate(rotate(unary_union(sh),ang,origin=(0,0)),x,y)
 pairs=sorted([{'parts':[a,c],'gap_mm':round(p.distance(phys[c]),6)} for i,(a,p) in enumerate(phys.items()) for c in list(phys)[:i]],key=lambda z:z['gap_mm'])
 drills=sorted([{'part':a,'hole':r,'gap_mm':round(p.distance(h),6)} for a,p in phys.items() for r,h in holes],key=lambda z:z['gap_mm'])
-report={'method':'Maximum specified MCU, switch, SOT package envelopes; conservative 1.05 x 0.55 mm passives and 1.4 x 1.4 mm LEDs; includes SOT and switch leads. Nominal placement; placement accuracy not included.','minimum_component_gap_mm':.2,'pairs':pairs,'violations':[z for z in pairs if z['gap_mm']<.2-1e-6],'drill_clearance':drills,'drill_violations':[z for z in drills if z['gap_mm']<.1-1e-6]}
+report={'method':'Maximum specified MCU, switch, SOT package envelopes; conservative 1.05 x 0.55 mm passives and 1.4 x 1.4 mm LEDs; includes SOT and switch leads. Nominal placement; placement accuracy not included.','minimum_component_gap_mm':.25,'pairs':pairs,'violations':[z for z in pairs if z['gap_mm']<.25-1e-6],'drill_clearance':drills,'drill_violations':[z for z in drills if z['gap_mm']<.1-1e-6]}
 (OUT/'assembly-spacing.json').write_text(json.dumps(report,indent=2));print(json.dumps({'closest':pairs[:8],'violations':report['violations'],'drill_violations':report['drill_violations']}),flush=True)
 # Save physical outlines for a visual review.
 (OUT/'assembly-envelopes.json').write_text(json.dumps({r:[list(p.exterior.coords)] if p.geom_type=='Polygon' else [list(q.exterior.coords) for q in p.geoms] for r,p in phys.items()}))

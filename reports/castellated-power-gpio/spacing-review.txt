@@ -1,0 +1,31 @@
+FireFLY GPIO power prototype — spacing audit, 2026-10-19
+
+Component bodies and protruding leads: minimum 0.250 mm after placement
+adjustments, versus requested >0.200 mm. Uses conservative maximum package
+envelopes, nominal placement; pick-and-place accuracy is not modeled.
+Board remains 10 x 10 mm overall, two copper layers, 0.45/0.25 mm vias.
+
+Native KiCad DRC: 0 unconnected; 0 copper-clearance, short, hole or edge
+errors. Two courtyard-overlap errors remain: R3/R4 and SW1/U2. No new
+exclusions were added. Schematic-to-PCB comparison: 87 pad/net matches.
+
+Separate copper land audit: four different-component/different-net pad
+pairs have gaps below 0.15 mm (see pad-spacing.json):
+  R1.1 / R3.2   0.105 mm
+  SW1.2 / R6.1  0.110 mm
+  SW1.1 / R1.2  0.120 mm
+  U1.20 / R2.1  0.140 mm
+R3.1/R4.1 same-net VSYS lands overlap. U2's standard footprint has three
+~0.120 mm gaps between its exposed pad and different-net pins.
+The project's native copper clearance is 0.10 mm, so a native copper DRC
+pass does not establish compliance with JLC's 0.15 mm SMD pad spacing.
+
+JLC's component-spacing page recommends 1 mm for QFN neighbors, whereas
+the customer's specific order-review email asked for at least 0.20 mm.
+https://jlcpcb.com/help/article/minimum-spacing-for-smd-components
+https://jlcpcb.com/capabilities/pcb-assembly-capabilities
+
+Result: requested package/lead gap achieved. Fully routed. Assembly DFM
+is NOT fully resolved: pad spacing and the two courtyard overlaps remain.
+No manufacturing files were released/uploaded. Power-control firmware,
+USB recovery and electrical bench validation are still pending.

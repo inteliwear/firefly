@@ -4,9 +4,19 @@ FireFLY PG — GPIO-assisted power prototype
 STATUS: Routed engineering prototype, not a fabrication release.
 Validation: 0 ERC violations; 87 pad/net matches; 0 unrouted connections;
 0 copper clearance, short, hole or board-edge violations.
-Five standard courtyard overlaps remain: D2/C1, R2/U1, R2/R1, R3/R4,
-and U2/SW1. They have not been hidden or excluded. The independent maximum
-package/lead envelope audit reports >=0.20 mm component separation.
+Two standard courtyard overlaps remain: R3/R4 and U2/SW1. They have not
+been hidden or excluded. The independent maximum package/lead envelope
+audit reports >=0.25 mm component separation at nominal placement.
+This does NOT mean all solder lands have 0.25 mm spacing. The separate
+pad audit found four different-component/different-net gaps below 0.15 mm:
+R1.1/R3.2 0.105; SW1.2/R6.1 0.110; SW1.1/R1.2 0.120;
+U1.20/R2.1 0.140 mm. R3/R4 same-net VSYS lands overlap. The standard
+U2 footprint also has three different-net exposed-pad gaps of ~0.120 mm.
+These require further footprint/placement review before assembly release.
+JLC's published component-spacing recommendations include 1 mm for QFN
+neighbors, more conservative than the 0.20 mm requested in this order's
+review email. This layout meets the requested body/lead target, not every
+published recommendation. See the spacing review in the reports folder.
 Manufacturer DFM acceptance and runtime power/USB tests remain outstanding.
 The ordered castellated revision is preserved at Git tag
 castellated-pre-cleanup-2026-10-16. No ordered manufacturing files have

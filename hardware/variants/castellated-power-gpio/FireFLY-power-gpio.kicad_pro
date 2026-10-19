@@ -488,7 +488,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "FireFLY-castellated.kicad_pro",
+    "filename": "FireFLY-power-gpio.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -643,8 +643,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "FireFLY-castellated.kicad_sch",
-        "name": "FireFLY-castellated",
+        "filename": "FireFLY-power-gpio.kicad_sch",
+        "name": "FireFLY-power-gpio",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],

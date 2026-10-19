@@ -27,20 +27,20 @@ def add(libdir,name,ref,value,pos,pm,prefix):
  for g in list(f.GraphicalItems()):
   if g.GetLayer()==k.F_SilkS:retained.append(g);f.Remove(g)
  return f
-for ref,pos in {'U1':(96.825,100.17,-90),'SW1':(99.525,101.2,-90),'D1':(95.72,103.73,-90),'D2':(95.72,96.27,90),'R1':(100.1,98.78,-90),'R2':(99.1,98.895,0),'R3':(100.1,97.3,-90)}.items():place(fs[ref],*pos)
-add(ROOT/'hardware/Tiny.pretty','C2','C1','1uF 25V C52923',(95.2,97.7,-90),{'1':'VSYS','2':'GND'},'Tiny')
+for ref,pos in {'U1':(96.725,100.2,-90),'SW1':(99.525,101.2,-90),'D1':(95.72,103.73,-90),'D2':(95.72,96.27,90),'R1':(100.1,98.79,-90),'R2':(99.05,98.925,0),'R3':(100.1,97.305,-90)}.items():place(fs[ref],*pos)
+add(ROOT/'hardware/Tiny.pretty','C2','C1','1uF 25V C52923',(95.5,97.745,0),{'1':'VSYS','2':'GND'},'Tiny')
 fs['C1'].SetPath(next(f.GetPath() for f in retained if hasattr(f,'GetReference') and f.GetReference()=='C1'))
-add(ROOT/'hardware/Tiny.pretty','C2','C3','1uF 25V C52923',(95.375,102.555,180),{'1':'VBUS','2':'GND'},'Tiny')
+add(ROOT/'hardware/Tiny.pretty','C2','C3','1uF 25V C52923',(95.375,102.505,180),{'1':'VBUS','2':'GND'},'Tiny')
 for p in fs['U1'].Pads():
  if not p.GetNumber() and p.IsOnLayer(k.F_Paste):p.SetSize(pt(.68,.68))
 fs['U1'].SetFPIDAsString('FireFLY:PG_U1')
-add(lib/'Package_SON.pretty','Texas_X2SON-4_1x1mm_P0.65mm','U2','TLV71333PDQNR',(98.35,103.45,0),{'1':'USB_3V3','2':'GND','3':'VBUS','4':'VBUS','5':'GND'},'Package_SON')
+add(lib/'Package_SON.pretty','Texas_X2SON-4_1x1mm_P0.65mm','U2','TLV71333PDQNR',(98.35,103.475,0),{'1':'USB_3V3','2':'GND','3':'VBUS','4':'VBUS','5':'GND'},'Package_SON')
 add(lib/'Package_TO_SOT_SMD.pretty','SOT-363_SC-70-6','Q1','HSSK8811',(98.165,96.5,180),{'1':'VSYS','2':'GATE_USB','3':'BAT+','4':'VSYS','5':'GATE_BAT','6':'USB_3V3'},'Package_TO_SOT_SMD')
-place(fs['R4'],99.95,96.005,90);place(fs['C1'],95.2,97.7,-90)
+place(fs['R4'],99.95,96.005,90);place(fs['C1'],95.5,97.745,0)
 pins(fs['U1'],{'2':'GATE_USB','3':'D4','4':'GATE_BAT','7':'D2','8':'VBUS_SENSE'})
 pins(fs['R4'],{'1':'VSYS','2':'GATE_USB'});fs['R4'].SetValue('100k')
 for ref,pos,pm in [
- ('R5',(98.3,98.08,0),{'1':'VSYS','2':'GATE_BAT'}),
+ ('R5',(98.3,98.125,0),{'1':'VSYS','2':'GATE_BAT'}),
  ('R6',(99.8,103.60,-90),{'1':'VBUS','2':'VBUS_SENSE'}),
  ('R7',(97.1,103.65,90),{'1':'VBUS_SENSE','2':'GND'})]:
  add(ROOT/'hardware/Tiny.pretty','R4',ref,'100k',pos,pm,'Tiny')
@@ -56,9 +56,9 @@ for t in list(b.GetTracks()):
  coords=[t.GetPosition()] if t.GetClass()=='PCB_VIA' else [t.GetStart(),t.GetEnd()]
  if min(k.ToMM(p.x) for p in coords)<101.8:retained.append(t);b.Remove(t)
 # Ground via in the exposed-pad stencil cross, clear of every paste opening.
-v=k.PCB_VIA(b);v.SetPosition(pt(96.345,100.17));v.SetWidth(k.FromMM(.45));v.SetDrill(k.FromMM(.25));v.SetViaType(k.VIATYPE_THROUGH);v.SetLayerPair(k.F_Cu,k.B_Cu);v.SetNet(net('GND'));b.Add(v)
+v=k.PCB_VIA(b);v.SetPosition(pt(96.245,100.2));v.SetWidth(k.FromMM(.45));v.SetDrill(k.FromMM(.25));v.SetViaType(k.VIATYPE_THROUGH);v.SetLayerPair(k.F_Cu,k.B_Cu);v.SetNet(net('GND'));b.Add(v)
 # Local regulator connections do not need routing excursions.
-for nn,a,c in [('GND',(98.35,103.45),(97.92,103.775)),('VBUS',(98.78,103.125),(98.95,103.125)),('VBUS',(98.95,103.125),(98.95,103.775)),('VBUS',(98.95,103.775),(98.78,103.775))]:
+for nn,a,c in [('GND',(98.35,103.475),(97.92,103.8)),('VBUS',(98.78,103.15),(98.95,103.15)),('VBUS',(98.95,103.15),(98.95,103.8)),('VBUS',(98.95,103.8),(98.78,103.8))]:
  t=k.PCB_TRACK(b);t.SetStart(pt(*a));t.SetEnd(pt(*c));t.SetWidth(k.FromMM(.1));t.SetLayer(k.F_Cu);t.SetNet(net(nn));b.Add(t)
 for z in b.Zones():
  if not z.GetIsRuleArea():z.UnFill()
