@@ -1,59 +1,8 @@
 {
-  "method": "Top copper pad polygons; excludes USB edge contacts, external castellations and touch electrode. Includes same-component and same-net pairs; independent from package spacing. Polygon approximation may differ slightly from native DRC.",
-  "different_net_threshold_mm": 0.15,
+  "method": "Top copper polygons and their intersection with actual solder-mask openings, including mask expansion. Excludes external contacts and touch electrode. Conservative package/lead gaps are audited separately. Polygon approximation may differ slightly from native DRC.",
+  "minimum_exposed_solder_gap_mm": 0.15,
+  "minimum_between_component_copper_gap_mm": 0.159972,
   "pairs_below_0_25_mm": [
-    {
-      "pads": [
-        "R4.1",
-        "R3.1"
-      ],
-      "nets": [
-        "VSYS",
-        "VSYS"
-      ],
-      "same_net": true,
-      "same_component": false,
-      "gap_mm": 0.0
-    },
-    {
-      "pads": [
-        "R1.1",
-        "R3.2"
-      ],
-      "nets": [
-        "CC2",
-        "BOOT_PULL"
-      ],
-      "same_net": false,
-      "same_component": false,
-      "gap_mm": 0.105
-    },
-    {
-      "pads": [
-        "SW1.2",
-        "R6.1"
-      ],
-      "nets": [
-        "BOOT_PULL",
-        "VBUS"
-      ],
-      "same_net": false,
-      "same_component": false,
-      "gap_mm": 0.11
-    },
-    {
-      "pads": [
-        "R1.2",
-        "R2.2"
-      ],
-      "nets": [
-        "GND",
-        "GND"
-      ],
-      "same_net": true,
-      "same_component": false,
-      "gap_mm": 0.113739
-    },
     {
       "pads": [
         "U2.5",
@@ -65,7 +14,8 @@
       ],
       "same_net": false,
       "same_component": true,
-      "gap_mm": 0.11962
+      "copper_gap_mm": 0.11962,
+      "exposed_solder_gap_mm": 0.21962
     },
     {
       "pads": [
@@ -78,7 +28,8 @@
       ],
       "same_net": true,
       "same_component": true,
-      "gap_mm": 0.11962
+      "copper_gap_mm": 0.11962,
+      "exposed_solder_gap_mm": 0.21962
     },
     {
       "pads": [
@@ -91,7 +42,8 @@
       ],
       "same_net": false,
       "same_component": true,
-      "gap_mm": 0.11962
+      "copper_gap_mm": 0.11962,
+      "exposed_solder_gap_mm": 0.21962
     },
     {
       "pads": [
@@ -104,20 +56,8 @@
       ],
       "same_net": false,
       "same_component": true,
-      "gap_mm": 0.11962
-    },
-    {
-      "pads": [
-        "SW1.1",
-        "R1.2"
-      ],
-      "nets": [
-        "USB_DP",
-        "GND"
-      ],
-      "same_net": false,
-      "same_component": false,
-      "gap_mm": 0.12
+      "copper_gap_mm": 0.11962,
+      "exposed_solder_gap_mm": 0.21962
     },
     {
       "pads": [
@@ -130,670 +70,78 @@
       ],
       "same_net": false,
       "same_component": false,
-      "gap_mm": 0.139555
-    },
-    {
-      "pads": [
-        "R5.1",
-        "U1.1"
-      ],
-      "nets": [
-        "VSYS",
-        "VSYS"
-      ],
-      "same_net": true,
-      "same_component": false,
-      "gap_mm": 0.1712
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.1"
-      ],
-      "nets": [
-        "GND",
-        "VSYS"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.2"
-      ],
-      "nets": [
-        "GND",
-        "GATE_USB"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.3"
-      ],
-      "nets": [
-        "GND",
-        "D4"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.4"
-      ],
-      "nets": [
-        "GND",
-        "GATE_BAT"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.5"
-      ],
-      "nets": [
-        "GND",
-        "D3"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.6"
-      ],
-      "nets": [
-        "GND",
-        "LED2_IN"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.7"
-      ],
-      "nets": [
-        "GND",
-        "D2"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.8"
-      ],
-      "nets": [
-        "GND",
-        "VBUS_SENSE"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.9"
-      ],
-      "nets": [
-        "GND",
-        "NC_PA7"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.10"
-      ],
-      "nets": [
-        "GND",
-        "D1"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.11"
-      ],
-      "nets": [
-        "GND",
-        "TOUCH_PB1"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.12"
-      ],
-      "nets": [
-        "GND",
-        "D0"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.13"
-      ],
-      "nets": [
-        "GND",
-        "LED1_IN"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.14"
-      ],
-      "nets": [
-        "GND",
-        "NC_PB12"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.15"
-      ],
-      "nets": [
-        "GND",
-        "NC_PC18"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.16"
-      ],
-      "nets": [
-        "GND",
-        "NC_PC19"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.17"
-      ],
-      "nets": [
-        "GND",
-        "USB_DM"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.18"
-      ],
-      "nets": [
-        "GND",
-        "USB_DP"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.19"
-      ],
-      "nets": [
-        "GND",
-        "NC_PC14"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "U1.21",
-        "U1.20"
-      ],
-      "nets": [
-        "GND",
-        "NC_PC15"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.175
-    },
-    {
-      "pads": [
-        "R4.1",
-        "Q1.2"
-      ],
-      "nets": [
-        "VSYS",
-        "GATE_USB"
-      ],
-      "same_net": false,
-      "same_component": false,
-      "gap_mm": 0.185
-    },
-    {
-      "pads": [
-        "D2.2",
-        "D2.1"
-      ],
-      "nets": [
-        "LED2_IN",
-        "VSYS"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.192752
-    },
-    {
-      "pads": [
-        "D2.3",
-        "D2.2"
-      ],
-      "nets": [
-        "GND",
-        "LED2_IN"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.192752
-    },
-    {
-      "pads": [
-        "D2.4",
-        "D2.2"
-      ],
-      "nets": [
-        "NC_LED2_DO",
-        "LED2_IN"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.192752
-    },
-    {
-      "pads": [
-        "D2.5",
-        "D2.2"
-      ],
-      "nets": [
-        "GND",
-        "LED2_IN"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.192752
-    },
-    {
-      "pads": [
-        "D1.2",
-        "D1.1"
-      ],
-      "nets": [
-        "LED1_IN",
-        "VSYS"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.192752
-    },
-    {
-      "pads": [
-        "D1.3",
-        "D1.2"
-      ],
-      "nets": [
-        "GND",
-        "LED1_IN"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.192752
-    },
-    {
-      "pads": [
-        "D1.4",
-        "D1.2"
-      ],
-      "nets": [
-        "NC_LED1_DO",
-        "LED1_IN"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.192752
-    },
-    {
-      "pads": [
-        "D1.5",
-        "D1.2"
-      ],
-      "nets": [
-        "GND",
-        "LED1_IN"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.192752
-    },
-    {
-      "pads": [
-        "SW1.2",
-        "U2.4"
-      ],
-      "nets": [
-        "BOOT_PULL",
-        "VBUS"
-      ],
-      "same_net": false,
-      "same_component": false,
-      "gap_mm": 0.195
+      "copper_gap_mm": 0.159972,
+      "exposed_solder_gap_mm": 0.160116
     },
     {
       "pads": [
         "R4.2",
-        "Q1.3"
+        "Q1.2"
       ],
       "nets": [
         "GATE_USB",
-        "BAT+"
+        "GATE_USB"
       ],
-      "same_net": false,
+      "same_net": true,
       "same_component": false,
-      "gap_mm": 0.195589
+      "copper_gap_mm": 0.16,
+      "exposed_solder_gap_mm": 0.16
     },
     {
       "pads": [
-        "U1.2",
-        "U1.1"
+        "R4.2",
+        "R3.1"
       ],
       "nets": [
         "GATE_USB",
         "VSYS"
       ],
       "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
+      "same_component": false,
+      "copper_gap_mm": 0.16,
+      "exposed_solder_gap_mm": 0.16
     },
     {
       "pads": [
-        "U1.3",
-        "U1.2"
+        "R1.1",
+        "R3.2"
       ],
       "nets": [
-        "D4",
-        "GATE_USB"
+        "CC2",
+        "BOOT_PULL"
       ],
       "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "U1.4",
-        "U1.3"
-      ],
-      "nets": [
-        "GATE_BAT",
-        "D4"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "U1.5",
-        "U1.4"
-      ],
-      "nets": [
-        "D3",
-        "GATE_BAT"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "U1.7",
-        "U1.6"
-      ],
-      "nets": [
-        "D2",
-        "LED2_IN"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "U1.8",
-        "U1.7"
-      ],
-      "nets": [
-        "VBUS_SENSE",
-        "D2"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "U1.9",
-        "U1.8"
-      ],
-      "nets": [
-        "NC_PA7",
-        "VBUS_SENSE"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "U1.10",
-        "U1.9"
-      ],
-      "nets": [
-        "D1",
-        "NC_PA7"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "U1.12",
-        "U1.11"
-      ],
-      "nets": [
-        "D0",
-        "TOUCH_PB1"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "U1.13",
-        "U1.12"
-      ],
-      "nets": [
-        "LED1_IN",
-        "D0"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "U1.14",
-        "U1.13"
-      ],
-      "nets": [
-        "NC_PB12",
-        "LED1_IN"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "U1.15",
-        "U1.14"
-      ],
-      "nets": [
-        "NC_PC18",
-        "NC_PB12"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "U1.17",
-        "U1.16"
-      ],
-      "nets": [
-        "USB_DM",
-        "NC_PC19"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "U1.18",
-        "U1.17"
-      ],
-      "nets": [
-        "USB_DP",
-        "USB_DM"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "U1.19",
-        "U1.18"
-      ],
-      "nets": [
-        "NC_PC14",
-        "USB_DP"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "U1.20",
-        "U1.19"
-      ],
-      "nets": [
-        "NC_PC15",
-        "NC_PC14"
-      ],
-      "same_net": false,
-      "same_component": true,
-      "gap_mm": 0.2
+      "same_component": false,
+      "copper_gap_mm": 0.16,
+      "exposed_solder_gap_mm": 0.16
     },
     {
       "pads": [
         "SW1.1",
-        "SW1.1"
+        "R1.2"
       ],
       "nets": [
         "USB_DP",
-        "USB_DP"
-      ],
-      "same_net": true,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "SW1.2",
-        "SW1.2"
-      ],
-      "nets": [
-        "BOOT_PULL",
-        "BOOT_PULL"
-      ],
-      "same_net": true,
-      "same_component": true,
-      "gap_mm": 0.2
-    },
-    {
-      "pads": [
-        "SW1.2",
-        "R6.1"
-      ],
-      "nets": [
-        "BOOT_PULL",
-        "VBUS"
+        "GND"
       ],
       "same_net": false,
       "same_component": false,
-      "gap_mm": 0.218205
+      "copper_gap_mm": 0.16,
+      "exposed_solder_gap_mm": 0.16
+    },
+    {
+      "pads": [
+        "SW1.2",
+        "R6.2"
+      ],
+      "nets": [
+        "BOOT_PULL",
+        "VBUS_SENSE"
+      ],
+      "same_net": false,
+      "same_component": false,
+      "copper_gap_mm": 0.16,
+      "exposed_solder_gap_mm": 0.16
     },
     {
       "pads": [
@@ -806,100 +154,698 @@
       ],
       "same_net": false,
       "same_component": false,
-      "gap_mm": 0.225376
-    }
-  ],
-  "different_net_pairs_below_0_15_mm": [
+      "copper_gap_mm": 0.16003,
+      "exposed_solder_gap_mm": 0.160144
+    },
     {
       "pads": [
-        "R1.1",
-        "R3.2"
+        "U1.21",
+        "U1.1"
       ],
       "nets": [
-        "CC2",
-        "BOOT_PULL"
+        "GND",
+        "VSYS"
       ],
       "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.2"
+      ],
+      "nets": [
+        "GND",
+        "GATE_USB"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.3"
+      ],
+      "nets": [
+        "GND",
+        "D4"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.4"
+      ],
+      "nets": [
+        "GND",
+        "GATE_BAT"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.5"
+      ],
+      "nets": [
+        "GND",
+        "D3"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.6"
+      ],
+      "nets": [
+        "GND",
+        "LED2_IN"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.7"
+      ],
+      "nets": [
+        "GND",
+        "D2"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.8"
+      ],
+      "nets": [
+        "GND",
+        "VBUS_SENSE"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.9"
+      ],
+      "nets": [
+        "GND",
+        "NC_PA7"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.10"
+      ],
+      "nets": [
+        "GND",
+        "D1"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.11"
+      ],
+      "nets": [
+        "GND",
+        "TOUCH_PB1"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.12"
+      ],
+      "nets": [
+        "GND",
+        "D0"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.13"
+      ],
+      "nets": [
+        "GND",
+        "LED1_IN"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.14"
+      ],
+      "nets": [
+        "GND",
+        "NC_PB12"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.15"
+      ],
+      "nets": [
+        "GND",
+        "NC_PC18"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.16"
+      ],
+      "nets": [
+        "GND",
+        "NC_PC19"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.17"
+      ],
+      "nets": [
+        "GND",
+        "USB_DM"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.18"
+      ],
+      "nets": [
+        "GND",
+        "USB_DP"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.19"
+      ],
+      "nets": [
+        "GND",
+        "NC_PC14"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.21",
+        "U1.20"
+      ],
+      "nets": [
+        "GND",
+        "NC_PC15"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.175,
+      "exposed_solder_gap_mm": 0.175
+    },
+    {
+      "pads": [
+        "U1.1",
+        "R5.1"
+      ],
+      "nets": [
+        "VSYS",
+        "VSYS"
+      ],
+      "same_net": true,
       "same_component": false,
-      "gap_mm": 0.105
+      "copper_gap_mm": 0.18022,
+      "exposed_solder_gap_mm": 0.18022
     },
     {
       "pads": [
-        "SW1.2",
-        "R6.1"
+        "D2.2",
+        "D2.1"
       ],
       "nets": [
-        "BOOT_PULL",
-        "VBUS"
+        "LED2_IN",
+        "VSYS"
       ],
       "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.192752,
+      "exposed_solder_gap_mm": 0.192752
+    },
+    {
+      "pads": [
+        "D2.3",
+        "D2.2"
+      ],
+      "nets": [
+        "GND",
+        "LED2_IN"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.192752,
+      "exposed_solder_gap_mm": 0.192752
+    },
+    {
+      "pads": [
+        "D2.4",
+        "D2.2"
+      ],
+      "nets": [
+        "NC_LED2_DO",
+        "LED2_IN"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.192752,
+      "exposed_solder_gap_mm": 0.192752
+    },
+    {
+      "pads": [
+        "D2.5",
+        "D2.2"
+      ],
+      "nets": [
+        "GND",
+        "LED2_IN"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.192752,
+      "exposed_solder_gap_mm": 0.192752
+    },
+    {
+      "pads": [
+        "D1.2",
+        "D1.1"
+      ],
+      "nets": [
+        "LED1_IN",
+        "VSYS"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.192752,
+      "exposed_solder_gap_mm": 0.192752
+    },
+    {
+      "pads": [
+        "D1.3",
+        "D1.2"
+      ],
+      "nets": [
+        "GND",
+        "LED1_IN"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.192752,
+      "exposed_solder_gap_mm": 0.192752
+    },
+    {
+      "pads": [
+        "D1.4",
+        "D1.2"
+      ],
+      "nets": [
+        "NC_LED1_DO",
+        "LED1_IN"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.192752,
+      "exposed_solder_gap_mm": 0.192752
+    },
+    {
+      "pads": [
+        "D1.5",
+        "D1.2"
+      ],
+      "nets": [
+        "GND",
+        "LED1_IN"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.192752,
+      "exposed_solder_gap_mm": 0.192752
+    },
+    {
+      "pads": [
+        "R1.2",
+        "R2.2"
+      ],
+      "nets": [
+        "GND",
+        "GND"
+      ],
+      "same_net": true,
       "same_component": false,
-      "gap_mm": 0.11
+      "copper_gap_mm": 0.196038,
+      "exposed_solder_gap_mm": 0.196038
     },
     {
       "pads": [
-        "U2.5",
-        "U2.1"
+        "U1.2",
+        "U1.1"
       ],
       "nets": [
-        "GND",
-        "USB_3V3"
+        "GATE_USB",
+        "VSYS"
       ],
       "same_net": false,
       "same_component": true,
-      "gap_mm": 0.11962
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
     },
     {
       "pads": [
-        "U2.5",
-        "U2.3"
+        "U1.3",
+        "U1.2"
       ],
       "nets": [
-        "GND",
-        "VBUS"
+        "D4",
+        "GATE_USB"
       ],
       "same_net": false,
       "same_component": true,
-      "gap_mm": 0.11962
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
     },
     {
       "pads": [
-        "U2.5",
-        "U2.4"
+        "U1.4",
+        "U1.3"
       ],
       "nets": [
-        "GND",
-        "VBUS"
+        "GATE_BAT",
+        "D4"
       ],
       "same_net": false,
       "same_component": true,
-      "gap_mm": 0.11962
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
     },
     {
       "pads": [
-        "SW1.1",
-        "R1.2"
+        "U1.5",
+        "U1.4"
+      ],
+      "nets": [
+        "D3",
+        "GATE_BAT"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
+    },
+    {
+      "pads": [
+        "U1.7",
+        "U1.6"
+      ],
+      "nets": [
+        "D2",
+        "LED2_IN"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
+    },
+    {
+      "pads": [
+        "U1.8",
+        "U1.7"
+      ],
+      "nets": [
+        "VBUS_SENSE",
+        "D2"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
+    },
+    {
+      "pads": [
+        "U1.9",
+        "U1.8"
+      ],
+      "nets": [
+        "NC_PA7",
+        "VBUS_SENSE"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
+    },
+    {
+      "pads": [
+        "U1.10",
+        "U1.9"
+      ],
+      "nets": [
+        "D1",
+        "NC_PA7"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
+    },
+    {
+      "pads": [
+        "U1.12",
+        "U1.11"
+      ],
+      "nets": [
+        "D0",
+        "TOUCH_PB1"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
+    },
+    {
+      "pads": [
+        "U1.13",
+        "U1.12"
+      ],
+      "nets": [
+        "LED1_IN",
+        "D0"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
+    },
+    {
+      "pads": [
+        "U1.14",
+        "U1.13"
+      ],
+      "nets": [
+        "NC_PB12",
+        "LED1_IN"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
+    },
+    {
+      "pads": [
+        "U1.15",
+        "U1.14"
+      ],
+      "nets": [
+        "NC_PC18",
+        "NC_PB12"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
+    },
+    {
+      "pads": [
+        "U1.17",
+        "U1.16"
+      ],
+      "nets": [
+        "USB_DM",
+        "NC_PC19"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
+    },
+    {
+      "pads": [
+        "U1.18",
+        "U1.17"
       ],
       "nets": [
         "USB_DP",
-        "GND"
+        "USB_DM"
       ],
       "same_net": false,
-      "same_component": false,
-      "gap_mm": 0.12
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
+    },
+    {
+      "pads": [
+        "U1.19",
+        "U1.18"
+      ],
+      "nets": [
+        "NC_PC14",
+        "USB_DP"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
     },
     {
       "pads": [
         "U1.20",
-        "R2.1"
+        "U1.19"
       ],
       "nets": [
         "NC_PC15",
-        "CC1"
+        "NC_PC14"
+      ],
+      "same_net": false,
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
+    },
+    {
+      "pads": [
+        "SW1.1",
+        "SW1.1"
+      ],
+      "nets": [
+        "USB_DP",
+        "USB_DP"
+      ],
+      "same_net": true,
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
+    },
+    {
+      "pads": [
+        "SW1.2",
+        "SW1.2"
+      ],
+      "nets": [
+        "BOOT_PULL",
+        "BOOT_PULL"
+      ],
+      "same_net": true,
+      "same_component": true,
+      "copper_gap_mm": 0.2,
+      "exposed_solder_gap_mm": 0.2
+    },
+    {
+      "pads": [
+        "R4.1",
+        "Q1.3"
+      ],
+      "nets": [
+        "VSYS",
+        "BAT+"
       ],
       "same_net": false,
       "same_component": false,
-      "gap_mm": 0.139555
+      "copper_gap_mm": 0.202568,
+      "exposed_solder_gap_mm": 0.203003
     }
-  ]
+  ],
+  "exposed_solder_violations": [],
+  "between_component_copper_violations": [],
+  "mask_defined_ldo_note": "U2 uses the unmodified KiCad DQN0004A land pattern. Its ~0.120 mm copper gap is partially under solder mask; exposed solder spacing is ~0.220 mm, matching the TI layout drawing. This is not a DRC waiver.",
+  "ldo_layout_source": "https://www.ti.com/lit/ds/symlink/tlv713p.pdf#page=37"
 }

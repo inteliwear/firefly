@@ -1,31 +1,45 @@
-FireFLY GPIO power prototype — spacing audit, 2026-10-19
+FireFLY PG.1 — finalized PCB spacing/routing, 2026-10-19
 
-Component bodies and protruding leads: minimum 0.250 mm after placement
-adjustments, versus requested >0.200 mm. Uses conservative maximum package
-envelopes, nominal placement; pick-and-place accuracy is not modeled.
-Board remains 10 x 10 mm overall, two copper layers, 0.45/0.25 mm vias.
+RESULT
+Native KiCad DRC: ZERO violations and ZERO unconnected items. All former
+courtyard overlaps, solder-land conflicts and route errors are resolved.
+No new DRC exceptions. ERC: zero violations. Schematic-to-PCB comparison:
+87 numbered pads checked, zero mismatches.
 
-Native KiCad DRC: 0 unconnected; 0 copper-clearance, short, hole or edge
-errors. Two courtyard-overlap errors remain: R3/R4 and SW1/U2. No new
-exclusions were added. Schematic-to-PCB comparison: 87 pad/net matches.
+SPACING
+Package bodies and protruding leads: minimum 0.255 mm, exceeding the
+requested 0.20 mm. Conservative maximum package envelopes; nominal
+placement, without pick-and-place accuracy added.
+Copper lands on separate assembled components: minimum 0.159972 mm.
+No touching/overlapping separate-component lands remain, including VSYS.
+Exposed solder areas: zero different-net gaps below 0.15 mm.
 
-Separate copper land audit: four different-component/different-net pad
-pairs have gaps below 0.15 mm (see pad-spacing.json):
-  R1.1 / R3.2   0.105 mm
-  SW1.2 / R6.1  0.110 mm
-  SW1.1 / R1.2  0.120 mm
-  U1.20 / R2.1  0.140 mm
-R3.1/R4.1 same-net VSYS lands overlap. U2's standard footprint has three
-~0.120 mm gaps between its exposed pad and different-net pins.
-The project's native copper clearance is 0.10 mm, so a native copper DRC
-pass does not establish compliance with JLC's 0.15 mm SMD pad spacing.
+The TLV713 DQN0004A footprint is deliberately solder-mask-defined.
+Its approximately 0.120 mm copper-to-copper gap is partly covered by mask;
+the actual exposed solder areas have approximately 0.220 mm separation,
+matching TI's board-layout example (page 37). The vendor land pattern was
+not shrunk and native copper DRC was not relaxed to accommodate it.
+https://www.ti.com/lit/ds/symlink/tlv713p.pdf#page=37
+The audit models mask expansion, including the exposed pad's -0.05 mm
+margin and the separate signal-pad mask apertures.
 
-JLC's component-spacing page recommends 1 mm for QFN neighbors, whereas
-the customer's specific order-review email asked for at least 0.20 mm.
+CHANGES
+Moved the passives, MCU, switch, MOSFET and LDO slightly; flipped resistor
+orientations to permit routing. Rebuilt affected routing and ground fills.
+Board remains 10 x 10 mm overall, two copper layers, 0.8 mm thickness,
+top-only components and 0.45/0.25 mm signal vias. Pin assignments and
+power circuitry are unchanged. Updated native PCB and fabrication archive.
+
+LIMITS
+JLC's general component-spacing page recommends 1 mm around QFN packages,
+whereas the specific order-review email requested at least 0.20 mm.
+The requested geometric target is satisfied; manufacturer DFM acceptance
+is still required. Assembly/reflow acceptance cannot be proved by DRC.
 https://jlcpcb.com/help/article/minimum-spacing-for-smd-components
 https://jlcpcb.com/capabilities/pcb-assembly-capabilities
 
-Result: requested package/lead gap achieved. Fully routed. Assembly DFM
-is NOT fully resolved: pad spacing and the two courtyard overlaps remain.
-No manufacturing files were released/uploaded. Power-control firmware,
-USB recovery and electrical bench validation are still pending.
+This is a finalized engineering-prototype layout, not a validated production
+power circuit. GPIO power-control firmware, USB startup/recovery, hot-unplug
+behavior, and physical contact/connector fit still require implementation
+and bench testing. No manufacturing files were uploaded, no order changed,
+and the ordered panel archives remain separate from this PG.1 revision.

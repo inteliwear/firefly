@@ -1,23 +1,22 @@
 FireFLY PG — GPIO-assisted power prototype
 2026-10-19
 
-STATUS: Routed engineering prototype, not a fabrication release.
-Validation: 0 ERC violations; 87 pad/net matches; 0 unrouted connections;
-0 copper clearance, short, hole or board-edge violations.
-Two standard courtyard overlaps remain: R3/R4 and U2/SW1. They have not
-been hidden or excluded. The independent maximum package/lead envelope
-audit reports >=0.25 mm component separation at nominal placement.
-This does NOT mean all solder lands have 0.25 mm spacing. The separate
-pad audit found four different-component/different-net gaps below 0.15 mm:
-R1.1/R3.2 0.105; SW1.2/R6.1 0.110; SW1.1/R1.2 0.120;
-U1.20/R2.1 0.140 mm. R3/R4 same-net VSYS lands overlap. The standard
-U2 footprint also has three different-net exposed-pad gaps of ~0.120 mm.
-These require further footprint/placement review before assembly release.
-JLC's published component-spacing recommendations include 1 mm for QFN
-neighbors, more conservative than the 0.20 mm requested in this order's
-review email. This layout meets the requested body/lead target, not every
-published recommendation. See the spacing review in the reports folder.
+STATUS: PG.1 PCB layout finalized; engineering prototype, not production release.
+Validation: 0 native KiCad DRC violations, 0 unrouted connections,
+0 ERC violations, and 87 schematic/PCB pad-net matches. No courtyard
+overlaps remain and no new DRC exclusions were added.
+
+Maximum package/lead envelopes have >=0.255 mm separation at nominal
+placement. Different-component copper lands have >=0.1599 mm separation;
+exposed solder areas pass 0.15 mm clearance. U2 retains TI's mask-defined
+land pattern: its ~0.120 mm copper gap is partly under solder mask, while
+the exposed solder gap is ~0.220 mm. It is not a waived clearance error.
+
 Manufacturer DFM acceptance and runtime power/USB tests remain outstanding.
+JLC's published QFN-neighbor recommendations are more conservative than
+the >=0.20 mm requested in the original order-review email. This layout
+meets that requested package/lead target; it does not establish assembler
+acceptance of every package. See reports/castellated-power-gpio/spacing-review.txt.
 The ordered castellated revision is preserved at Git tag
 castellated-pre-cleanup-2026-10-16. No ordered manufacturing files have
 been replaced or uploaded by this revision.
@@ -74,4 +73,10 @@ Build scripts recreate placement/schematic, not a validated routed release:
   scripts/build_power_gpio_schematic.py
   scripts/build_power_gpio.py (KiCad Python; resets moved routing)
   scripts/check_power_gpio_spacing.py (KiCad Python)
+  scripts/check_power_gpio_pad_spacing.py (KiCad Python)
+  scripts/export_power_gpio.py (fabrication export; requires passing checks)
 The native saved PCB is the authority for the current routing state.
+
+PG.1 single-board fabrication files: manufacturing/jlcpcb/power-gpio-prototype/
+Use this revision's matched placement data for any future assembly order;
+the ordered revision's BOM/CPL and panels are not compatible with PG.1.

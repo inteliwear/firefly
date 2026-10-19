@@ -27,22 +27,22 @@ def add(libdir,name,ref,value,pos,pm,prefix):
  for g in list(f.GraphicalItems()):
   if g.GetLayer()==k.F_SilkS:retained.append(g);f.Remove(g)
  return f
-for ref,pos in {'U1':(96.725,100.2,-90),'SW1':(99.525,101.2,-90),'D1':(95.72,103.73,-90),'D2':(95.72,96.27,90),'R1':(100.1,98.79,-90),'R2':(99.05,98.925,0),'R3':(100.1,97.305,-90)}.items():place(fs[ref],*pos)
+for ref,pos in {'U1':(96.79,100.2298,-90.0),'SW1':(99.525,101.4262,-90.0),'D1':(95.72,103.73,-90),'D2':(95.72,96.27,90),'R1':(100.1984,98.9762,-90.0),'R2':(99.12,98.935,0.0),'R3':(100.1,97.4362,-90.0)}.items():place(fs[ref],*pos)
 add(ROOT/'hardware/Tiny.pretty','C2','C1','1uF 25V C52923',(95.5,97.745,0),{'1':'VSYS','2':'GND'},'Tiny')
 fs['C1'].SetPath(next(f.GetPath() for f in retained if hasattr(f,'GetReference') and f.GetReference()=='C1'))
-add(ROOT/'hardware/Tiny.pretty','C2','C3','1uF 25V C52923',(95.375,102.505,180),{'1':'VBUS','2':'GND'},'Tiny')
+add(ROOT/'hardware/Tiny.pretty','C2','C3','1uF 25V C52923',(95.375,102.5,180.0),{'1':'VBUS','2':'GND'},'Tiny')
 for p in fs['U1'].Pads():
  if not p.GetNumber() and p.IsOnLayer(k.F_Paste):p.SetSize(pt(.68,.68))
 fs['U1'].SetFPIDAsString('FireFLY:PG_U1')
-add(lib/'Package_SON.pretty','Texas_X2SON-4_1x1mm_P0.65mm','U2','TLV71333PDQNR',(98.35,103.475,0),{'1':'USB_3V3','2':'GND','3':'VBUS','4':'VBUS','5':'GND'},'Package_SON')
-add(lib/'Package_TO_SOT_SMD.pretty','SOT-363_SC-70-6','Q1','HSSK8811',(98.165,96.5,180),{'1':'VSYS','2':'GATE_USB','3':'BAT+','4':'VSYS','5':'GATE_BAT','6':'USB_3V3'},'Package_TO_SOT_SMD')
-place(fs['R4'],99.95,96.005,90);place(fs['C1'],95.5,97.745,0)
+add(lib/'Package_SON.pretty','Texas_X2SON-4_1x1mm_P0.65mm','U2','TLV71333PDQNR',(98.35,103.8312,0.0),{'1':'USB_3V3','2':'GND','3':'VBUS','4':'VBUS','5':'GND'},'Package_SON')
+add(lib/'Package_TO_SOT_SMD.pretty','SOT-363_SC-70-6','Q1','HSSK8811',(98.099,96.5,180.0),{'1':'VSYS','2':'GATE_USB','3':'BAT+','4':'VSYS','5':'GATE_BAT','6':'USB_3V3'},'Package_TO_SOT_SMD')
+place(fs['R4'],99.859,95.8962,-90.0);place(fs['C1'],95.5,97.745,0)
 pins(fs['U1'],{'2':'GATE_USB','3':'D4','4':'GATE_BAT','7':'D2','8':'VBUS_SENSE'})
 pins(fs['R4'],{'1':'VSYS','2':'GATE_USB'});fs['R4'].SetValue('100k')
 for ref,pos,pm in [
- ('R5',(98.3,98.125,0),{'1':'VSYS','2':'GATE_BAT'}),
- ('R6',(99.8,103.60,-90),{'1':'VBUS','2':'VBUS_SENSE'}),
- ('R7',(97.1,103.65,90),{'1':'VBUS_SENSE','2':'GND'})]:
+ ('R5',(98.3,98.13,0.0),{'1':'VSYS','2':'GATE_BAT'}),
+ ('R6',(99.8,103.8762,90.0),{'1':'VBUS','2':'VBUS_SENSE'}),
+ ('R7',(97.1,103.65,-90.0),{'1':'VBUS_SENSE','2':'GND'})]:
  add(ROOT/'hardware/Tiny.pretty','R4',ref,'100k',pos,pm,'Tiny')
 placement=OUT/'placement.json'
 if placement.exists():
@@ -56,10 +56,11 @@ for t in list(b.GetTracks()):
  coords=[t.GetPosition()] if t.GetClass()=='PCB_VIA' else [t.GetStart(),t.GetEnd()]
  if min(k.ToMM(p.x) for p in coords)<101.8:retained.append(t);b.Remove(t)
 # Ground via in the exposed-pad stencil cross, clear of every paste opening.
-v=k.PCB_VIA(b);v.SetPosition(pt(96.245,100.2));v.SetWidth(k.FromMM(.45));v.SetDrill(k.FromMM(.25));v.SetViaType(k.VIATYPE_THROUGH);v.SetLayerPair(k.F_Cu,k.B_Cu);v.SetNet(net('GND'));b.Add(v)
+v=k.PCB_VIA(b);v.SetPosition(fs['U1'].GetPosition()+pt(-.48,0));v.SetWidth(k.FromMM(.45));v.SetDrill(k.FromMM(.25));v.SetViaType(k.VIATYPE_THROUGH);v.SetLayerPair(k.F_Cu,k.B_Cu);v.SetNet(net('GND'));b.Add(v)
 # Local regulator connections do not need routing excursions.
-for nn,a,c in [('GND',(98.35,103.475),(97.92,103.8)),('VBUS',(98.78,103.15),(98.95,103.15)),('VBUS',(98.95,103.15),(98.95,103.8)),('VBUS',(98.95,103.8),(98.78,103.8))]:
- t=k.PCB_TRACK(b);t.SetStart(pt(*a));t.SetEnd(pt(*c));t.SetWidth(k.FromMM(.1));t.SetLayer(k.F_Cu);t.SetNet(net(nn));b.Add(t)
+u2=fs['U2'].GetPosition()
+for nn,a,c in [('GND',(0,0),(-.43,.325)),('VBUS',(.43,-.325),(.60,-.325)),('VBUS',(.60,-.325),(.60,.325)),('VBUS',(.60,.325),(.43,.325))]:
+ t=k.PCB_TRACK(b);t.SetStart(u2+pt(*a));t.SetEnd(u2+pt(*c));t.SetWidth(k.FromMM(.1));t.SetLayer(k.F_Cu);t.SetNet(net(nn));b.Add(t)
 for z in b.Zones():
  if not z.GetIsRuleArea():z.UnFill()
 fs['U2'].Models().clear();md=k.FP_3DMODEL();md.m_Filename='${KIPRJMOD}/models/TLV713-DQN.wrl';fs['U2'].Add3DModel(md)
@@ -72,7 +73,12 @@ for f in fs.values():
 t=b.GetTitleBlock();t.SetTitle('FireFLY - 3.3 V capless LDO / GPIO power paths');t.SetRevision('PG - routing draft');b.SetTitleBlock(t)
 shutil.copytree(SRC/'FireFLY.pretty',OUT/'FireFLY.pretty',dirs_exist_ok=True)
 shutil.copy2(SRC/'fp-lib-table',OUT/'fp-lib-table')
-shutil.copy2(SRC/'FireFLY-castellated.kicad_pro',OUT/'FireFLY-power-gpio.kicad_pro')
+settings=json.loads((SRC/'FireFLY-castellated.kicad_pro').read_text())
+settings['meta']['filename']='FireFLY-power-gpio.kicad_pro'
+for sheet in settings['schematic']['top_level_sheets']:
+ if sheet['filename']=='FireFLY-castellated.kicad_sch':
+  sheet['filename']='FireFLY-power-gpio.kicad_sch';sheet['name']='FireFLY-power-gpio'
+(OUT/'FireFLY-power-gpio.kicad_pro').write_text(json.dumps(settings,indent=2)+'\n')
 # Archive exact local footprint variants, including the paste-cross pattern.
 for ref in ['U1','U2','Q1']:
  name='PG_'+ref;fs[ref].SetFPIDAsString('FireFLY:'+name)

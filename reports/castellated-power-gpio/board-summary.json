@@ -1,0 +1,17 @@
+{
+  "overall_mm": [
+    10.0,
+    10.0
+  ],
+  "copper_layers": 2,
+  "thickness_mm": 0.8,
+  "track_segments": 859,
+  "signal_vias": 42,
+  "via_dimensions_mm": [
+    [
+      0.45,
+      0.25
+    ]
+  ],
+  "measurement": "Finished Edge.Cuts centerline outline, excluding drawing stroke width"
+}

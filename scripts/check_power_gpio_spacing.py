@@ -27,4 +27,4 @@ report={'method':'Maximum specified MCU, switch, SOT package envelopes; conserva
 (OUT/'assembly-spacing.json').write_text(json.dumps(report,indent=2));print(json.dumps({'closest':pairs[:8],'violations':report['violations'],'drill_violations':report['drill_violations']}),flush=True)
 # Save physical outlines for a visual review.
 (OUT/'assembly-envelopes.json').write_text(json.dumps({r:[list(p.exterior.coords)] if p.geom_type=='Polygon' else [list(q.exterior.coords) for q in p.geoms] for r,p in phys.items()}))
-os._exit(0)
+os._exit(1 if report['violations'] or report['drill_violations'] else 0)
