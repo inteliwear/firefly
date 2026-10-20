@@ -1,0 +1,206 @@
+{
+  "source_sha256": "eba42a7df981bc6da6bfd0552b4f70dcbd9d37a66ca0093e0ffc42f270aea3d5",
+  "method": "Actual silkscreen ink polygons against via drill openings. Visual layout audit; not a fabrication tolerance or print-loss guarantee.",
+  "accepted_compromise": "Matching 0.70 mm tall pin labels aligned near pads; minor via clipping accepted by user. Vias remain fixed.",
+  "maximum_pin_label_ink_overlap_fraction": 0.06,
+  "items": [
+    {
+      "item": "b66040a4-c8ad-491f-9a7a-004ea78e037e",
+      "layer": "F.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "b1845248-26e6-4839-8c1d-6ce09af5ecfb",
+      "layer": "F.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "28dec971-6725-4c15-af27-5443198dbb86",
+      "layer": "F.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "8f35303b-8228-4f60-bef5-5a7e4d2e02cd",
+      "layer": "F.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "5aa6999b-2b61-4770-a88c-cf4939267f24",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "d7fe8f1f-e012-4df3-86be-e0c408706ff2",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "46d2cdf1-1775-44e5-a86a-5d00cb335e3f",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "81329731-7127-488b-a796-046d3b539935",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "913e2523-fe13-41d1-aa04-d50427c59977",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "7284c243-dd39-46e0-ac44-ad2bee123cd1",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "41a6e152-f7bf-4f94-81e1-e4bfe5b477e2",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "23bb24c5-e3c6-4039-9f31-ff3142f9ff7b",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "b88e64f3-33c7-4696-b9d8-971131ef593a",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "565b589d-7249-41c8-b5d7-73ac17918b11",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "59e5816a-dd8b-4214-acff-7e8d08bab4e1",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "FireFLY",
+      "layer": "F.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    },
+    {
+      "item": "D1",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0,
+      "ink_center_mm": [
+        95.8099995,
+        100.999999
+      ],
+      "font_size_mm": [
+        0.36,
+        0.7
+      ],
+      "stroke_mm": 0.09
+    },
+    {
+      "item": "D0",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0,
+      "ink_center_mm": [
+        95.8099995,
+        102.999999
+      ],
+      "font_size_mm": [
+        0.36,
+        0.7
+      ],
+      "stroke_mm": 0.09
+    },
+    {
+      "item": "D3",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.037255,
+      "ink_center_mm": [
+        95.809999,
+        96.999999
+      ],
+      "font_size_mm": [
+        0.36,
+        0.7
+      ],
+      "stroke_mm": 0.09
+    },
+    {
+      "item": "D2",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.046649,
+      "ink_center_mm": [
+        95.809999,
+        98.999999
+      ],
+      "font_size_mm": [
+        0.36,
+        0.7
+      ],
+      "stroke_mm": 0.09
+    },
+    {
+      "item": "GND",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 5.8e-05,
+      "ink_center_mm": [
+        96.44999899999999,
+        103.97999899999999
+      ],
+      "font_size_mm": [
+        0.36,
+        0.7
+      ],
+      "stroke_mm": 0.09
+    },
+    {
+      "item": "D4",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.058094,
+      "ink_center_mm": [
+        96.449999,
+        96.04
+      ],
+      "font_size_mm": [
+        0.36,
+        0.7
+      ],
+      "stroke_mm": 0.09
+    },
+    {
+      "item": "VCC",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0,
+      "ink_center_mm": [
+        98.44999899999999,
+        96.039999
+      ],
+      "font_size_mm": [
+        0.36,
+        0.7
+      ],
+      "stroke_mm": 0.09
+    },
+    {
+      "item": "BAT",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.030642,
+      "ink_center_mm": [
+        98.44999999999999,
+        103.97999899999999
+      ],
+      "font_size_mm": [
+        0.36,
+        0.7
+      ],
+      "stroke_mm": 0.09
+    },
+    {
+      "item": "FireFLY",
+      "layer": "B.Silkscreen",
+      "drill_overlap_fraction": 0.0
+    }
+  ],
+  "violations": []
+}

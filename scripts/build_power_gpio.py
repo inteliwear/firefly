@@ -76,6 +76,7 @@ shutil.copytree(SRC/'FireFLY.pretty',OUT/'FireFLY.pretty',dirs_exist_ok=True)
 shutil.copy2(SRC/'fp-lib-table',OUT/'fp-lib-table')
 settings=json.loads((SRC/'FireFLY-castellated.kicad_pro').read_text())
 settings['meta']['filename']='FireFLY-power-gpio.kicad_pro'
+settings['board']['design_settings']['rules']['min_text_height']=0.7
 for sheet in settings['schematic']['top_level_sheets']:
  if sheet['filename']=='FireFLY-castellated.kicad_sch':
   sheet['filename']='FireFLY-power-gpio.kicad_sch';sheet['name']='FireFLY-power-gpio'
@@ -90,5 +91,7 @@ from power_gpio_logo import apply_board as apply_logo
 apply_logo(b)
 from power_gpio_touch import apply_board as apply_touch
 apply_touch(b)
+from power_gpio_silkscreen import apply_board as apply_silkscreen
+apply_silkscreen(b)
 k.SaveBoard(str(OUT/'FireFLY-power-gpio.kicad_pcb'),b)
 print('Saved GPIO power board',flush=True);os._exit(0)

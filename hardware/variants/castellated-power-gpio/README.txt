@@ -43,6 +43,18 @@ silkscreen touch marker. Local traces clear the enlarged electrode.
 See reports/castellated-power-gpio/cleanup for top/bottom before-and-after
 comparisons and validation.json. DRC/ERC and pad-net checks pass.
 
+SECOND CLEANUP / SILK ALIGNMENT (2026-10-19)
+Further straightening reduces 385 segments to 372, with all components,
+vias, pads and the outline fixed. Native DRC and connectivity pass.
+All eight pin labels use the same 0.36 x 0.70 mm font and 0.09 mm stroke.
+Actual ink centers align with their pads, with shared rows/columns.
+Minor via clipping is intentionally accepted: the largest label/drill
+intersection is 5.81% of label ink area. This geometric metric is not a
+print-quality guarantee. The project minimum text height is now 0.70 mm;
+minimum stroke remains 0.08 mm. Both wordmarks use matching sizes.
+See reports/castellated-power-gpio/silkscreen-cleanup for comparisons and
+silkscreen-clearance.json for individual label overlap and alignment.
+
 PLACEMENT UPDATE
 Q1 moved 0.75 mm inward; U2 moved 0.99 mm inward and 0.465 mm toward
 the centerline. Nearest package-to-castellation-copper gaps are 0.605 mm
