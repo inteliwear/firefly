@@ -1,0 +1,22 @@
+{
+  "FireFLY-power-gpio-panel-2x2-BOM.csv": "7a936559a23d2f0563ee0c263fd0ff8863fb085a9694d6dcee4cfb28c3882263",
+  "FireFLY-power-gpio-panel-2x2-CPL.csv": "cbada11d834715566ef832fb2961cc1eb8d7658450f33b48356cba0063d2d789",
+  "FireFLY-power-gpio-panel-2x2-Gerbers.zip": "0a8ca46bdc309998e2a3fec516762909c886ed5339ade28aba01fd8f2546e657",
+  "FireFLY-power-gpio-panel-2x2-assembly.zip": "3e1d6022f7cfea9d9ceabb040d6822db8bb640411ec0080b3843152625d64aaa",
+  "FireFLY-power-gpio-panel-2x2.kicad_dru": "edd74546c3a662048c2f81cace7014020026bf6586abc6b7333db7df5644bfc7",
+  "FireFLY-power-gpio-panel-2x2.kicad_pcb": "9a75972a9f2f7c0dc2f1ec7c3982411002f4f8a0a353c17a273e75733bd48ba7",
+  "FireFLY-power-gpio-panel-2x2.kicad_pro": "b281af0db3d3d2754a751d16c075f36a0f2979f4dfe49b0930762d3c9a39f9af",
+  "README.txt": "5a3c48cdeeeeb31f70c82cc73adcd895ba543eb6767b927d519151e1e0869e08",
+  "fp-lib-table": "39740b18f10200dcf05e8cdd6befd76968571555ca05dcf5b59eb93d01d07376",
+  "gerbers/FireFLY-power-gpio-panel-2x2-B_Cu.gbl": "000a44b6f9591ad47f1a46e0f02bd35ec9e2c7a2f52fdf20f507dc8b3225aac9",
+  "gerbers/FireFLY-power-gpio-panel-2x2-B_Mask.gbs": "142b4d90e04531100e0b355ba87895d95a79e1b6ce41baa7678833f2bcf56cf0",
+  "gerbers/FireFLY-power-gpio-panel-2x2-B_Silkscreen.gbo": "d39458771e758f8519208c6f37f551084b3485fd09c1f1db56665d6c5ca30435",
+  "gerbers/FireFLY-power-gpio-panel-2x2-Edge_Cuts.gm1": "910aecbab1caaf2cc9be6efb5a651c5206ccca617d71bc913c59c25c89a7e2b9",
+  "gerbers/FireFLY-power-gpio-panel-2x2-F_Cu.gtl": "d7c60f0fe5c5187ad999011f5e05bced584ba09feb1663b73ec9836ee41d2134",
+  "gerbers/FireFLY-power-gpio-panel-2x2-F_Mask.gts": "6d9a88039b666d466a48837cd4d628f5b3cccf944d7b1e2e501c3f5e129d367c",
+  "gerbers/FireFLY-power-gpio-panel-2x2-F_Paste.gtp": "f514b5fc53bde1bf97fb64d2c7219a41cb01ee1162393e0b8d9fcb9ebe7fc026",
+  "gerbers/FireFLY-power-gpio-panel-2x2-F_Silkscreen.gto": "cb8036f227a72687e6ffac5c2d766f245f4959dc630766963c635ec7b3a6cc2d",
+  "gerbers/FireFLY-power-gpio-panel-2x2-NPTH.drl": "1f7eb21305d5f1e204e336e8550ea30e08c86a04a880964c8ca759bde9831834",
+  "gerbers/FireFLY-power-gpio-panel-2x2-PTH.drl": "e9154828db01bf68347d5c4c57c690f1c4e59bec5cedddbcaa819443f07d8344",
+  "gerbers/FireFLY-power-gpio-panel-2x2-job.gbrjob": "74b700be8ff7cbb667ccfcd42a617fc379d8fef1b69abad50f5fdfdfd844ca72"
+}

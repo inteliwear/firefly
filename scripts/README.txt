@@ -53,3 +53,17 @@ CABLE INSERTION
 render_cable.py builds a USB-C cable presentation model around the ordered
 FireFLY assembly and renders insertion animation/stills. See
 renders/CABLE-RENDER.txt for rendering and encoding commands.
+
+PG.4 GPIO-POWER PANELS
+Using KiCad Python:
+  scripts/build_castellated_panels.py --size 2 --variant power-gpio
+  scripts/build_castellated_panels.py --size 3 --variant power-gpio
+Using ordinary Python:
+  scripts/export_castellated_panels.py --size 2 --variant power-gpio
+  scripts/export_castellated_panels.py --size 3 --variant power-gpio
+These produce manufacturing/jlcpcb/power-gpio-panel-2x2 and -3x3,
+with native boards, matching schematic-derived BOM/CPL, Gerbers and archives.
+Reports live in reports/power-gpio-panel-2x2 and -3x3. Native KiCad CPL
+angles for the new Q1/U2 require confirmation in the JLC placement preview.
+PG.4 tabs retain five holes but use a 0.04 mm inset for contact clearance.
+Omitting --variant still builds the ordered revision, not PG.4.

@@ -1,0 +1,48 @@
+FireFLY PG.4 2 x 2 — connector-tip tab PROTOTYPE
+
+Source: hardware/variants/castellated-power-gpio/FireFLY-power-gpio.kicad_pcb
+Source SHA-256: eba42a7df981bc6da6bfd0552b4f70dcbd9d37a66ca0093e0ffc42f270aea3d5
+4 identical 10 x 10 mm boards; panel 41 x 36 mm.
+Two copper layers, 0.8 mm thick, top-only assembly; 60 placements.
+Five-mm outer frame, three-mm internal vertical supports, two-mm routing
+clearance. Each unit attaches only at its USB tip; castellated edges are free.
+Eight contacts per unit, 2 mm grid; 1.1 mm top / 1.2 mm bottom lands,
+0.6 mm plated drills. All source footprints, traces, vias and nets preserved.
+
+TABS
+One 5 mm wide tab per unit, five 0.8 mm NPTH holes at 1.05 mm pitch.
+The hole row is 0.36 mm outside the nominal tip;
+its inner edge enters the tip by 0.04 mm. This shallower inset clears PG.4's
+shortened contact lip under the unchanged 0.2 mm hole-clearance rule.
+Three 2 mm tooling holes and three 1 mm fiducials on each face, no paste.
+
+FINISHING / REVIEW
+Tip-only support requires assembler mechanical review. Support each board
+when separating; trim raised tab remnants flush before USB insertion.
+Do not trim the contact fingers. Mouse bites are not a finished mating edge.
+Native DRC does not establish panel stiffness, depaneling or USB fit.
+
+ASSEMBLY
+FireFLY-power-gpio-panel-2x2-Gerbers.zip: fabrication layers and PTH/NPTH drill files.
+FireFLY-power-gpio-panel-2x2-assembly.zip: same plus the matched panel BOM/CPL and this README.
+B0 is upper left; numbering proceeds left-to-right then downward.
+CPL is absolute mm, X right / Y up, top face, native KiCad footprint angles.
+Q1 is now HSSK8811 / C845587, not the old SI2101A; its old rotation override
+is deliberately not reused. U2 is TLV71333PDQNR / C2867340. Verify pin 1 and
+polarity in the JLC assembly preview, especially Q1/U2 and both LEDs.
+BOM part numbers come from the current schematic. Stock is not rechecked.
+No order is placed or changed by this export.
+
+VALIDATION
+Native KiCad DRC: zero violations and zero unconnected items after refill.
+Independent check: exact circuit replication, pad rings/drills, 0.8 mm
+stack-up, 5 holes per unit, 60 matched BOM/CPL entries, model paths.
+Source assembly-spacing checks remain applicable because placement is unchanged.
+Reports/previews: reports/power-gpio-panel-2x2/
+
+This is an engineering prototype. GPIO power-control firmware and USB/battery
+bench validation remain required; see the source variant README.
+
+REBUILD
+KiCad Python: scripts/build_castellated_panels.py --size 2 --variant power-gpio
+Ordinary Python: scripts/export_castellated_panels.py --size 2 --variant power-gpio

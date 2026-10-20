@@ -1,0 +1,1 @@
+PASS: 9 exact circuit copies; unchanged contacts and pad rings; 0.8 mm / two layers; 45 mouse bites inset 0.04 mm; 135 top placements; BOM/CPL match source; all 3D models found. CPL native angles require JLC library preview verification for new parts. Mechanical handling and finished USB tip fit require fabrication review.

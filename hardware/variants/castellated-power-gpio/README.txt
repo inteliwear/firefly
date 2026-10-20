@@ -138,3 +138,12 @@ The native saved PCB is the authority for the current routing state.
 PG.4 single-board fabrication files: manufacturing/jlcpcb/power-gpio-prototype/
 Use this revision's matched placement data for any future assembly order;
 the ordered revision's BOM/CPL and panels are not compatible with PG.4.
+
+PG.4 PANELS (2026-10-19)
+2x2: manufacturing/jlcpcb/power-gpio-panel-2x2 (41 x 36 mm; 60 placements).
+3x3: manufacturing/jlcpcb/power-gpio-panel-3x3 (58 x 48 mm; 135 placements).
+Both include exact copies of this board, new matched BOM/CPL and Gerbers.
+Five-hole USB-tip tabs are inset 0.04 mm to clear the shortened contacts;
+castellated edges remain free. Panel DRC and replication checks pass.
+These new panel BOM/CPL files match PG.4; the older ordered files do not.
+See each panel README for native-angle placement review and tip finishing.

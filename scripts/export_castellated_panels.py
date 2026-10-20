@@ -1,22 +1,23 @@
 """DRC-check, export and package the current 2x2 and 3x3 tip-tab panels."""
 from pathlib import Path
 import argparse,hashlib,json,subprocess,zipfile
+from panel_profiles import profile, VARIANTS
 ROOT=Path(__file__).resolve().parents[1]
 CLI='/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
 PYTHON='/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3'
-parser=argparse.ArgumentParser();parser.add_argument('--size',type=int,choices=[2,3],required=True);n=parser.parse_args().size
-out=ROOT/f'manufacturing/jlcpcb/castellated-panel-{n}x{n}';report=ROOT/f'reports/castellated-panel-{n}x{n}'
-name=f'FireFLY-castellated-panel-{n}x{n}';board=out/f'{name}.kicad_pcb';gerbers=out/'gerbers';gerbers.mkdir(exist_ok=True)
+parser=argparse.ArgumentParser();parser.add_argument('--size',type=int,choices=[2,3],required=True);parser.add_argument('--variant',choices=VARIANTS,default='ordered');args=parser.parse_args();n=args.size;variant=args.variant;cfg=profile(variant,n)
+out=cfg['out'];report=cfg['report']
+name=cfg['name'];board=out/f'{name}.kicad_pcb';gerbers=out/'gerbers';gerbers.mkdir(exist_ok=True)
 def cli(*args):subprocess.run([CLI,*map(str,args)],check=True,cwd=ROOT)
 cli('pcb','drc','--refill-zones','--save-board','--format','json','-o',report/'drc.json',board)
 drc=json.loads((report/'drc.json').read_text());assert not drc['violations'] and not drc['unconnected_items'], 'Resolve panel DRC before packaging'
 cli('pcb','drc','-o',report/'drc.txt',board)
 with (report/'validation.txt').open('w') as f:
- subprocess.run([PYTHON,str(ROOT/'scripts/validate_castellated_panel.py'),'--size',str(n)],stdout=f,check=True,cwd=ROOT)
+ subprocess.run([PYTHON,str(ROOT/'scripts/validate_castellated_panel.py'),'--size',str(n),'--variant',variant],stdout=f,check=True,cwd=ROOT)
 cli('pcb','export','gerbers','--layers','F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,Edge.Cuts','--exclude-refdes','--exclude-value','--subtract-soldermask','-o',str(gerbers)+'/',board)
 cli('pcb','export','drill','--excellon-separate-th','-o',str(gerbers)+'/',board)
 meta=json.loads((report/'geometry.json').read_text());w,h=meta['panel_mm']
-(out/'README.txt').write_text(f'''FireFLY castellated {n} x {n} — connector-tip tab PROTOTYPE
+readme=f'''FireFLY castellated {n} x {n} — connector-tip tab PROTOTYPE
 
 {n*n} identical current 10 x 10 mm boards; panel {w} x {h} mm.
 Two copper layers, 0.8 mm thick, top-only assembly; {12*n*n} placements.
@@ -69,7 +70,58 @@ JLCPCB lists 5 mm minimum mouse-bite tab width, 0.5–0.8 mm holes,
 0.2–0.3 mm inter-hole webs, 2 mm spacing and 5 mm SMT handling rails.
 These dimensional checks do not constitute acceptance of tip-only support.
 https://jlcpcb.com/help/article/panelizing-your-pcb-for-assembly
-''')
+'''
+if variant=='power-gpio':
+ readme=f'''FireFLY PG.4 {n} x {n} — connector-tip tab PROTOTYPE
+
+Source: {meta['source']}
+Source SHA-256: {meta['source_sha256']}
+{n*n} identical 10 x 10 mm boards; panel {w} x {h} mm.
+Two copper layers, 0.8 mm thick, top-only assembly; {15*n*n} placements.
+Five-mm outer frame, three-mm internal vertical supports, two-mm routing
+clearance. Each unit attaches only at its USB tip; castellated edges are free.
+Eight contacts per unit, 2 mm grid; 1.1 mm top / 1.2 mm bottom lands,
+0.6 mm plated drills. All source footprints, traces, vias and nets preserved.
+
+TABS
+One 5 mm wide tab per unit, five 0.8 mm NPTH holes at 1.05 mm pitch.
+The hole row is {meta['tip_row_offset_mm']:.2f} mm outside the nominal tip;
+its inner edge enters the tip by {meta['tip_scallop_depth_mm']:.2f} mm. This shallower inset clears PG.4's
+shortened contact lip under the unchanged 0.2 mm hole-clearance rule.
+Three 2 mm tooling holes and three 1 mm fiducials on each face, no paste.
+
+FINISHING / REVIEW
+Tip-only support requires assembler mechanical review. Support each board
+when separating; trim raised tab remnants flush before USB insertion.
+Do not trim the contact fingers. Mouse bites are not a finished mating edge.
+Native DRC does not establish panel stiffness, depaneling or USB fit.
+
+ASSEMBLY
+{name}-Gerbers.zip: fabrication layers and PTH/NPTH drill files.
+{name}-assembly.zip: same plus the matched panel BOM/CPL and this README.
+B0 is upper left; numbering proceeds left-to-right then downward.
+CPL is absolute mm, X right / Y up, top face, native KiCad footprint angles.
+Q1 is now HSSK8811 / C845587, not the old SI2101A; its old rotation override
+is deliberately not reused. U2 is TLV71333PDQNR / C2867340. Verify pin 1 and
+polarity in the JLC assembly preview, especially Q1/U2 and both LEDs.
+BOM part numbers come from the current schematic. Stock is not rechecked.
+No order is placed or changed by this export.
+
+VALIDATION
+Native KiCad DRC: zero violations and zero unconnected items after refill.
+Independent check: exact circuit replication, pad rings/drills, 0.8 mm
+stack-up, 5 holes per unit, {15*n*n} matched BOM/CPL entries, model paths.
+Source assembly-spacing checks remain applicable because placement is unchanged.
+Reports/previews: reports/power-gpio-panel-{n}x{n}/
+
+This is an engineering prototype. GPIO power-control firmware and USB/battery
+bench validation remain required; see the source variant README.
+
+REBUILD
+KiCad Python: scripts/build_castellated_panels.py --size {n} --variant power-gpio
+Ordinary Python: scripts/export_castellated_panels.py --size {n} --variant power-gpio
+'''
+(out/'README.txt').write_text(readme)
 files=sorted(f for f in gerbers.iterdir() if f.is_file() and not f.name.startswith('.'))
 for kind in ['Gerbers','assembly']:
  zip_path=out/f'{name}-{kind}.zip'

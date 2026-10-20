@@ -1,0 +1,54 @@
+{
+  "variant": "power-gpio",
+  "placements_per_unit": 15,
+  "source": "hardware/variants/castellated-power-gpio/FireFLY-power-gpio.kicad_pcb",
+  "source_sha256": "eba42a7df981bc6da6bfd0552b4f70dcbd9d37a66ca0093e0ffc42f270aea3d5",
+  "size": [
+    2,
+    2
+  ],
+  "panel_mm": [
+    41,
+    36
+  ],
+  "unit_mm": [
+    10,
+    10
+  ],
+  "tab_width_mm": 5,
+  "mouse_bite_drill_mm": 0.8,
+  "mouse_bite_pitch_mm": 1.05,
+  "mouse_bites_per_unit": 5,
+  "tip_row_offset_mm": 0.36,
+  "tip_scallop_depth_mm": 0.04,
+  "units": [
+    {
+      "index": 0,
+      "x": 7,
+      "y": 7,
+      "dx": -87.45,
+      "dy": -88
+    },
+    {
+      "index": 1,
+      "x": 24,
+      "y": 7,
+      "dx": -70.45,
+      "dy": -88
+    },
+    {
+      "index": 2,
+      "x": 7,
+      "y": 19,
+      "dx": -87.45,
+      "dy": -76
+    },
+    {
+      "index": 3,
+      "x": 24,
+      "y": 19,
+      "dx": -70.45,
+      "dy": -76
+    }
+  ]
+}
