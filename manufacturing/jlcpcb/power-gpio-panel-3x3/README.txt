@@ -10,7 +10,9 @@ Eight contacts per unit, 2 mm grid; 1.1 mm top / 1.2 mm bottom lands,
 0.6 mm plated drills. All source footprints, traces, vias and nets preserved.
 
 TABS
-One 5 mm wide tab per unit, five 0.8 mm NPTH holes at 1.05 mm pitch.
+One 5 mm wide tab per unit, five 0.8 mm NPTH holes at 1.25 mm pitch.
+The first and fifth hole centers sit on the tab side edges, half on the tab.
+The inter-hole material webs are 0.45 mm; assembler review is still required.
 The hole row is 0.36 mm outside the nominal tip;
 its inner edge enters the tip by 0.04 mm. This shallower inset clears PG.4's
 shortened contact lip under the unchanged 0.2 mm hole-clearance rule.
@@ -26,9 +28,11 @@ ASSEMBLY
 FireFLY-power-gpio-panel-3x3-Gerbers.zip: fabrication layers and PTH/NPTH drill files.
 FireFLY-power-gpio-panel-3x3-assembly.zip: same plus the matched panel BOM/CPL and this README.
 B0 is upper left; numbering proceeds left-to-right then downward.
-CPL is absolute mm, X right / Y up, top face, native KiCad footprint angles.
-Q1 is now HSSK8811 / C845587, not the old SI2101A; its old rotation override
-is deliberately not reused. U2 is TLV71333PDQNR / C2867340. Verify pin 1 and
+CPL is absolute mm, X right / Y up, top face. Q1 HSSK8811 / C845587
+uses native KiCad angle minus 90 degrees: current CPL rotation 90 degrees.
+This aligns all six numbered pins with the JLC/EasyEDA footprint.
+With USB to the right, pin 1 is the lower-right Q1 lead. All other CPL
+angles are unchanged. U2 is TLV71333PDQNR / C2867340. Verify pin 1 and
 polarity in the JLC assembly preview, especially Q1/U2 and both LEDs.
 BOM part numbers come from the current schematic. Stock is not rechecked.
 No order is placed or changed by this export.

@@ -1,0 +1,84 @@
+{
+  "part": "HSSK8811",
+  "lcsc": "C845587",
+  "source": "https://easyeda.com/api/products/C845587/components?version=6.4.19.5",
+  "footprint_uuid": "df6c31a494854168af6fc0f668e7abca",
+  "native_kicad_degrees": 180,
+  "corrected_cpl_degrees": 90,
+  "offset_degrees": -90,
+  "pin_checks": [
+    {
+      "pin": "1",
+      "pcb_relative_mm": [
+        0.8375,
+        0.65
+      ],
+      "jlc_90_relative_mm": [
+        0.990092,
+        0.649986
+      ],
+      "net": "VSYS"
+    },
+    {
+      "pin": "2",
+      "pcb_relative_mm": [
+        0.8375,
+        -0.0
+      ],
+      "jlc_90_relative_mm": [
+        0.990092,
+        -0.0
+      ],
+      "net": "GATE_USB"
+    },
+    {
+      "pin": "3",
+      "pcb_relative_mm": [
+        0.8375,
+        -0.65
+      ],
+      "jlc_90_relative_mm": [
+        0.990092,
+        -0.649986
+      ],
+      "net": "BAT+"
+    },
+    {
+      "pin": "4",
+      "pcb_relative_mm": [
+        -0.8375,
+        -0.65
+      ],
+      "jlc_90_relative_mm": [
+        -0.990092,
+        -0.649986
+      ],
+      "net": "VSYS"
+    },
+    {
+      "pin": "5",
+      "pcb_relative_mm": [
+        -0.8375,
+        -0.0
+      ],
+      "jlc_90_relative_mm": [
+        -0.990092,
+        -0.0
+      ],
+      "net": "GATE_BAT"
+    },
+    {
+      "pin": "6",
+      "pcb_relative_mm": [
+        -0.8375,
+        0.65
+      ],
+      "jlc_90_relative_mm": [
+        -0.990092,
+        0.649986
+      ],
+      "net": "USB_3V3"
+    }
+  ],
+  "result": "All six numbered pad row/column positions agree; pin 1 lower-right with USB on right. JLC re-upload preview remains to be checked."
+}

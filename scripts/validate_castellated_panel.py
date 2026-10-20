@@ -2,7 +2,7 @@
 from pathlib import Path
 from collections import Counter
 import argparse,csv,json,os,hashlib
-from panel_profiles import profile, assembly_source, VARIANTS
+from panel_profiles import profile, assembly_source, placement_rotation, VARIANTS
 import pcbnew as k,wx
 ROOT=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser();parser.add_argument('--size',type=int,choices=[2,3],required=True);parser.add_argument('--variant',choices=VARIANTS,default='ordered');args=parser.parse_args();n=args.size;variant=args.variant;cfg=profile(variant,n)
@@ -41,9 +41,12 @@ for u in meta['units']:
   assert pad.GetAttribute()==k.PAD_ATTRIB_NPTH
   assert abs(k.ToMM(pad.GetDrillSize().x)-.8)<1e-6
   x,y=xy(pad.GetPosition());assert abs(x-u['x']-10-cfg['tip_row_offset_mm'])<1e-5
-  assert abs(y-u['y']-(2.9+1.05*j))<1e-5
+  assert abs(y-u['y']-(cfg['mouse_bite_first_y_mm']+cfg['mouse_bite_pitch_mm']*j))<1e-5
   # Drill inner edge enters the nominal tip by the documented inset.
   assert abs((u['x']+10)-(x-.4)-meta['tip_scallop_depth_mm'])<1e-5
+if variant=='power-gpio':
+ assert cfg['mouse_bite_first_y_mm']==2.5
+ assert cfg['mouse_bite_first_y_mm']+4*cfg['mouse_bite_pitch_mm']==7.5
 assert sum(ref.startswith('MB') for ref in fs)==5*n*n
 cpl=list(csv.DictReader((out/f'{name}-CPL.csv').open()))
 bom=list(csv.DictReader((out/f'{name}-BOM.csv').open()))
@@ -55,7 +58,9 @@ for row in cpl:
  assert abs(float(row['Mid X'])-k.ToMM(f.GetPosition().x))<1e-5
  assert abs(float(row['Mid Y'])+k.ToMM(f.GetPosition().y))<1e-5
  if variant=='ordered' and row['Designator'].endswith('_Q1'):assert float(row['Rotation'])==0
- if variant=='power-gpio':assert abs(float(row['Rotation'])-f.GetOrientationDegrees()%360)<1e-6
+ if variant=='power-gpio':
+  lcsc='C845587' if row['Designator'].endswith('_Q1') else None
+  assert abs(float(row['Rotation'])-placement_rotation(variant,f,lcsc))<1e-6
  for model in f.Models():
   path=Path(model.m_Filename.replace('${KIPRJMOD}',str(out)).replace('${KICAD10_3DMODEL_DIR}',os.environ.get('KICAD10_3DMODEL_DIR','/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels')))
   assert path.exists(),path
@@ -67,6 +72,6 @@ assert actual==expected
 report=(f"PASS: {n*n} exact circuit copies; unchanged contacts and pad rings; "
         f"0.8 mm / two layers; {5*n*n} mouse bites inset {meta['tip_scallop_depth_mm']:.2f} mm; "
         f"{cfg['placements_per_unit']*n*n} top placements; BOM/CPL match source; all 3D models found. "
-        "CPL native angles require JLC library preview verification for new parts. "
+        "CPL rotations checked, including C845587 Q1 native angle minus 90 degrees; verify the upload preview. "
         "Mechanical handling and finished USB tip fit require fabrication review.\n")
 print(report,end="",flush=True);os._exit(0)

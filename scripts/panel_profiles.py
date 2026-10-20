@@ -18,10 +18,24 @@ def profile(variant, size):
         report=ROOT/'reports'/folder,
         placements_per_unit=15 if pg else 12,
         tip_row_offset_mm=.36 if pg else .25,
+        mouse_bite_pitch_mm=1.25 if pg else 1.05,
+        mouse_bite_first_y_mm=2.5 if pg else 2.9,
     )
 
+def placement_rotation(variant, footprint, lcsc=None):
+    """JLC/EasyEDA C845587 pin 1 is bottom-left at zero; KiCad is top-left.
+
+    A -90 degree correction puts pin 1 bottom-right on the current Q1.
+    Verified against all six numbered pads, not just the package outline.
+    """
+    angle = footprint.GetOrientationDegrees()
+    if variant == 'power-gpio' and lcsc == 'C845587':
+        angle -= 90
+    return angle % 360
+
+
 def assembly_source(variant, board):
-    """Return BOM plus native-position CPL templates; no old Q1 override for PG.4."""
+    """Return BOM and CPL templates with part-specific JLC rotation corrections."""
     if variant == 'ordered':
         base=ROOT/'manufacturing/jlcpcb/castellated-10x10'
         return (list(csv.DictReader((base/'FireFLY-castellated-BOM.csv').open())),
@@ -46,7 +60,7 @@ def assembly_source(variant, board):
         key=(p['MPN'],package,p['LCSC'])
         groups.setdefault(key,[]).append(ref)
         cpl.append({'Designator':ref,'Mid X':'','Mid Y':'','Layer':'Top',
-                    'Rotation':f'{f.GetOrientationDegrees()%360:g}'})
+                    'Rotation':f'{placement_rotation(variant, f, p["LCSC"]):g}'})
     bom=[{'Comment':mpn,'Designator':','.join(refs),'Footprint':package,'LCSC Part #':lcsc}
          for (mpn,package,lcsc),refs in groups.items()]
     return bom,cpl
