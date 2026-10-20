@@ -47,13 +47,31 @@ SECOND CLEANUP / SILK ALIGNMENT (2026-10-19)
 Further straightening reduces 385 segments to 372, with all components,
 vias, pads and the outline fixed. Native DRC and connectivity pass.
 All eight pin labels use the same 0.36 x 0.70 mm font and 0.09 mm stroke.
-Actual ink centers align with their pads, with shared rows/columns.
-Minor via clipping is intentionally accepted: the largest label/drill
-intersection is 5.81% of label ink area. This geometric metric is not a
-print-quality guarantee. The project minimum text height is now 0.70 mm;
+The initial ink centers aligned with their pads; the final polish below
+adds small offsets to avoid drill openings while retaining rows/columns.
+The original silk placement accepted small via clips; the final polish
+below supersedes that compromise and removes every text/drill overlap. The project minimum text height is now 0.70 mm;
 minimum stroke remains 0.08 mm. Both wordmarks use matching sizes.
 See reports/castellated-power-gpio/silkscreen-cleanup for comparisons and
 silkscreen-clearance.json for individual label overlap and alignment.
+
+FINAL SENSE / SILK POLISH (2026-10-19)
+VBUS_SENSE is shortened from 15.148 to 13.245 mm. Its bottom route changes
+from 107 segments to 12, with zero segments shorter than 0.06 mm (was 60).
+An implicit T-junction was made explicit before smoothing; connectivity is
+preserved. The board now has 269 track segments. No footprints, vias,
+contact geometry, outline, GPIO assignments or touch geometry changed.
+
+All text strokes clear via drill openings by >=0.05 mm; some strokes still
+extend above tented copper annuli. Small label offsets preserve a shared
+side column and shared top/bottom rows; D3 is offset 0.60 mm vertically,
+D2 0.175 mm, and D4 0.35 mm sideways. The tiny battery icon is removed.
+The 0.70 mm pin-label height / 0.09 mm stroke remains an intentional compact
+print compromise, below the 1.0 / 0.15 mm legibility guideline cited in the
+review. It is not a claim of guideline compliance or print-quality assurance.
+The front wordmark and VCC clear the drills in their actual stroke geometry.
+See final-polish/ and silkscreen-clearance.json under the variant reports.
+Native DRC, spacing and 87 schematic-to-board pad-net matches pass.
 
 PLACEMENT UPDATE
 Q1 moved 0.75 mm inward; U2 moved 0.99 mm inward and 0.465 mm toward

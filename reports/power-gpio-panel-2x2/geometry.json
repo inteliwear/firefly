@@ -2,7 +2,7 @@
   "variant": "power-gpio",
   "placements_per_unit": 15,
   "source": "hardware/variants/castellated-power-gpio/FireFLY-power-gpio.kicad_pcb",
-  "source_sha256": "eba42a7df981bc6da6bfd0552b4f70dcbd9d37a66ca0093e0ffc42f270aea3d5",
+  "source_sha256": "8463a5b9927f07af84c3a3420f8777fbf96667fb701fab700701df6aea995beb",
   "size": [
     2,
     2

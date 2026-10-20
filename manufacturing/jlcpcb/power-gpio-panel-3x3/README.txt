@@ -1,7 +1,7 @@
 FireFLY PG.4 3 x 3 — connector-tip tab PROTOTYPE
 
 Source: hardware/variants/castellated-power-gpio/FireFLY-power-gpio.kicad_pcb
-Source SHA-256: eba42a7df981bc6da6bfd0552b4f70dcbd9d37a66ca0093e0ffc42f270aea3d5
+Source SHA-256: 8463a5b9927f07af84c3a3420f8777fbf96667fb701fab700701df6aea995beb
 9 identical 10 x 10 mm boards; panel 58 x 48 mm.
 Two copper layers, 0.8 mm thick, top-only assembly; 135 placements.
 Five-mm outer frame, three-mm internal vertical supports, two-mm routing

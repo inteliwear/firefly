@@ -1,0 +1,28 @@
+{
+  "before_commit": "3fcc5fd",
+  "before": {
+    "sha256": "eba42a7df981bc6da6bfd0552b4f70dcbd9d37a66ca0093e0ffc42f270aea3d5",
+    "total_segments": 372,
+    "sense_segments": 124,
+    "sense_length_mm": 15.147540796085467,
+    "sense_bottom_segments": 107,
+    "sense_bottom_segments_under_0_06_mm": 60
+  },
+  "after": {
+    "sha256": "8463a5b9927f07af84c3a3420f8777fbf96667fb701fab700701df6aea995beb",
+    "total_segments": 269,
+    "sense_segments": 21,
+    "sense_length_mm": 13.245458389065174,
+    "sense_bottom_segments": 12,
+    "sense_bottom_segments_under_0_06_mm": 0
+  },
+  "unchanged": [
+    "footprints including component positions, pad centers and touch electrode",
+    "all 40 vias",
+    "board outline and USB contacts",
+    "pin assignments and schematic"
+  ],
+  "silkscreen": "No text/drill overlap, at least 0.05 mm actual ink-to-drill clearance; matching 0.7 mm high, 0.09 mm stroke pin labels; seven tiny battery-symbol strokes removed. D3 offset 0.60 mm vertically; some ink may extend over tented via annuli but never drill openings.",
+  "native_drc": "reports/castellated-power-gpio/drc.json",
+  "assembly_and_nets": "Source spacing/pad-net checks rerun."
+}

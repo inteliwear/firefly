@@ -92,6 +92,6 @@ apply_logo(b)
 from power_gpio_touch import apply_board as apply_touch
 apply_touch(b)
 from power_gpio_silkscreen import apply_board as apply_silkscreen
-apply_silkscreen(b)
+retained.extend(apply_silkscreen(b))
 k.SaveBoard(str(OUT/'FireFLY-power-gpio.kicad_pcb'),b)
 print('Saved GPIO power board',flush=True);os._exit(0)

@@ -1,362 +1,275 @@
-[
-  {
-    "uuid": "b66040a4-c8ad-491f-9a7a-004ea78e037e",
-    "type": "gr_line",
-    "layer": "F.Silkscreen",
-    "start": [
-      100.85,
-      97.61
-    ],
-    "end": [
-      101.649999,
-      97.61
-    ],
-    "width": 0.12
-  },
-  {
-    "uuid": "b1845248-26e6-4839-8c1d-6ce09af5ecfb",
-    "type": "gr_line",
-    "layer": "F.Silkscreen",
-    "start": [
-      100.967157,
-      97.327157
-    ],
-    "end": [
-      101.53284,
-      97.892842
-    ],
-    "width": 0.12
-  },
-  {
-    "uuid": "28dec971-6725-4c15-af27-5443198dbb86",
-    "type": "gr_line",
-    "layer": "F.Silkscreen",
-    "start": [
-      101.25,
-      97.21
-    ],
-    "end": [
-      101.25,
-      98.01
-    ],
-    "width": 0.12
-  },
-  {
-    "uuid": "8f35303b-8228-4f60-bef5-5a7e4d2e02cd",
-    "type": "gr_line",
-    "layer": "F.Silkscreen",
-    "start": [
-      101.53284,
-      97.327157
-    ],
-    "end": [
-      100.967157,
-      97.892842
-    ],
-    "width": 0.12
-  },
-  {
-    "uuid": "5aa6999b-2b61-4770-a88c-cf4939267f24",
-    "type": "gr_line",
-    "layer": "B.Silkscreen",
-    "start": [
-      97.477967,
-      104.357073
-    ],
-    "end": [
-      97.477967,
-      104.463948
-    ],
-    "width": 0.1
-  },
-  {
-    "uuid": "d7fe8f1f-e012-4df3-86be-e0c408706ff2",
-    "type": "gr_line",
-    "layer": "B.Silkscreen",
-    "start": [
-      97.477967,
-      104.592199
-    ],
-    "end": [
-      97.477967,
-      104.720448
-    ],
-    "width": 0.1
-  },
-  {
-    "uuid": "46d2cdf1-1775-44e5-a86a-5d00cb335e3f",
-    "type": "gr_line",
-    "layer": "B.Silkscreen",
-    "start": [
-      97.477967,
-      104.656323
-    ],
-    "end": [
-      97.392467,
-      104.656323
-    ],
-    "width": 0.1
-  },
-  {
-    "uuid": "81329731-7127-488b-a796-046d3b539935",
-    "type": "gr_line",
-    "layer": "B.Silkscreen",
-    "start": [
-      97.584842,
-      104.528074
-    ],
-    "end": [
-      97.584842,
-      104.784574
-    ],
-    "width": 0.1
-  },
-  {
-    "uuid": "913e2523-fe13-41d1-aa04-d50427c59977",
-    "type": "gr_line",
-    "layer": "B.Silkscreen",
-    "start": [
-      97.606217,
-      104.357073
-    ],
-    "end": [
-      97.606217,
-      104.463948
-    ],
-    "width": 0.1
-  },
-  {
-    "uuid": "7284c243-dd39-46e0-ac44-ad2bee123cd1",
-    "type": "gr_line",
-    "layer": "B.Silkscreen",
-    "start": [
-      97.659655,
-      104.41051
-    ],
-    "end": [
-      97.55278,
-      104.41051
-    ],
-    "width": 0.1
-  },
-  {
-    "uuid": "41a6e152-f7bf-4f94-81e1-e4bfe5b477e2",
-    "type": "gr_line",
-    "layer": "B.Silkscreen",
-    "start": [
-      97.670343,
-      104.656323
-    ],
-    "end": [
-      97.584842,
-      104.656323
-    ],
-    "width": 0.1
-  },
-  {
-    "uuid": "23bb24c5-e3c6-4039-9f31-ff3142f9ff7b",
-    "type": "gr_line",
-    "layer": "B.Silkscreen",
-    "start": [
-      100.365999,
-      97.274999
-    ],
-    "end": [
-      101.133999,
-      97.274999
-    ],
-    "width": 0.1152
-  },
-  {
-    "uuid": "b88e64f3-33c7-4696-b9d8-971131ef593a",
-    "type": "gr_line",
-    "layer": "B.Silkscreen",
-    "start": [
-      100.47847,
-      97.00347
-    ],
-    "end": [
-      101.021528,
-      97.546528
-    ],
-    "width": 0.1152
-  },
-  {
-    "uuid": "565b589d-7249-41c8-b5d7-73ac17918b11",
-    "type": "gr_line",
-    "layer": "B.Silkscreen",
-    "start": [
-      100.749999,
-      96.890999
-    ],
-    "end": [
-      100.749999,
-      97.658999
-    ],
-    "width": 0.1152
-  },
-  {
-    "uuid": "59e5816a-dd8b-4214-acff-7e8d08bab4e1",
-    "type": "gr_line",
-    "layer": "B.Silkscreen",
-    "start": [
-      101.021528,
-      97.00347
-    ],
-    "end": [
-      100.47847,
-      97.546528
-    ],
-    "width": 0.1152
-  },
-  {
-    "uuid": "cc85b7b2-1e87-4fd3-bee6-e58fe5612e41",
-    "type": "gr_text",
-    "layer": "F.Silkscreen",
-    "text": "FireFLY",
-    "at": [
-      101.15,
-      101.87
-    ],
-    "size": [
-      0.4,
-      0.8
-    ],
-    "width": 0.1
-  },
-  {
-    "uuid": "d46367ef-4feb-4c02-87c5-21d7b8747a49",
-    "type": "gr_text",
-    "layer": "B.Silkscreen",
-    "text": "D1",
-    "at": [
-      95.818572,
-      101.030846
-    ],
-    "size": [
-      0.36,
-      0.7
-    ],
-    "width": 0.09
-  },
-  {
-    "uuid": "dc313a4d-539c-4587-b49d-a904e7934bfc",
-    "type": "gr_text",
-    "layer": "B.Silkscreen",
-    "text": "D0",
-    "at": [
-      95.818955,
-      103.030846
-    ],
-    "size": [
-      0.36,
-      0.7
-    ],
-    "width": 0.09
-  },
-  {
-    "uuid": "ab1d23e4-9c0c-46c6-ad28-810908076d79",
-    "type": "gr_text",
-    "layer": "B.Silkscreen",
-    "text": "D3",
-    "at": [
-      95.818972,
-      97.030846
-    ],
-    "size": [
-      0.36,
-      0.7
-    ],
-    "width": 0.09
-  },
-  {
-    "uuid": "810fd1ec-794e-4557-b473-fb86cc651117",
-    "type": "gr_text",
-    "layer": "B.Silkscreen",
-    "text": "D2",
-    "at": [
-      95.818997,
-      99.030846
-    ],
-    "size": [
-      0.36,
-      0.7
-    ],
-    "width": 0.09
-  },
-  {
-    "uuid": "029fd156-738e-4b1d-87a5-2d304537407d",
-    "type": "gr_text",
-    "layer": "B.Silkscreen",
-    "text": "GND",
-    "at": [
-      96.45,
-      104.010846
-    ],
-    "size": [
-      0.36,
-      0.7
-    ],
-    "width": 0.09
-  },
-  {
-    "uuid": "09b06ada-0a51-4a71-a13f-1b1774634e61",
-    "type": "gr_text",
-    "layer": "B.Silkscreen",
-    "text": "D4",
-    "at": [
-      96.467143,
-      96.087509
-    ],
-    "size": [
-      0.36,
-      0.7
-    ],
-    "width": 0.09
-  },
-  {
-    "uuid": "53686e75-6f56-4ef0-ac66-22a3cc8efdda",
-    "type": "gr_text",
-    "layer": "B.Silkscreen",
-    "text": "VCC",
-    "at": [
-      98.432722,
-      96.070846
-    ],
-    "size": [
-      0.36,
-      0.7
-    ],
-    "width": 0.09
-  },
-  {
-    "uuid": "8f57b833-6000-42c3-b34c-0a4088162b39",
-    "type": "gr_text",
-    "layer": "B.Silkscreen",
-    "text": "BAT",
-    "at": [
-      98.475715,
-      104.010846
-    ],
-    "size": [
-      0.36,
-      0.7
-    ],
-    "width": 0.09
-  },
-  {
-    "uuid": "2c468755-f8a9-4d2c-b7e5-61b3c8953fd2",
-    "type": "gr_text",
-    "layer": "B.Silkscreen",
-    "text": "FireFLY",
-    "at": [
-      100.75,
-      100.828126
-    ],
-    "size": [
-      0.4,
-      0.8
-    ],
-    "width": 0.1
-  }
-]
+{
+  "remove": [
+    "41a6e152-f7bf-4f94-81e1-e4bfe5b477e2",
+    "46d2cdf1-1775-44e5-a86a-5d00cb335e3f",
+    "5aa6999b-2b61-4770-a88c-cf4939267f24",
+    "7284c243-dd39-46e0-ac44-ad2bee123cd1",
+    "81329731-7127-488b-a796-046d3b539935",
+    "913e2523-fe13-41d1-aa04-d50427c59977",
+    "d7fe8f1f-e012-4df3-86be-e0c408706ff2"
+  ],
+  "items": [
+    {
+      "uuid": "b66040a4-c8ad-491f-9a7a-004ea78e037e",
+      "type": "gr_line",
+      "layer": "F.Silkscreen",
+      "start": [
+        100.85,
+        97.61
+      ],
+      "end": [
+        101.649999,
+        97.61
+      ],
+      "width": 0.12
+    },
+    {
+      "uuid": "b1845248-26e6-4839-8c1d-6ce09af5ecfb",
+      "type": "gr_line",
+      "layer": "F.Silkscreen",
+      "start": [
+        100.967157,
+        97.327157
+      ],
+      "end": [
+        101.53284,
+        97.892842
+      ],
+      "width": 0.12
+    },
+    {
+      "uuid": "28dec971-6725-4c15-af27-5443198dbb86",
+      "type": "gr_line",
+      "layer": "F.Silkscreen",
+      "start": [
+        101.25,
+        97.21
+      ],
+      "end": [
+        101.25,
+        98.01
+      ],
+      "width": 0.12
+    },
+    {
+      "uuid": "8f35303b-8228-4f60-bef5-5a7e4d2e02cd",
+      "type": "gr_line",
+      "layer": "F.Silkscreen",
+      "start": [
+        101.53284,
+        97.327157
+      ],
+      "end": [
+        100.967157,
+        97.892842
+      ],
+      "width": 0.12
+    },
+    {
+      "uuid": "23bb24c5-e3c6-4039-9f31-ff3142f9ff7b",
+      "type": "gr_line",
+      "layer": "B.Silkscreen",
+      "start": [
+        100.365999,
+        97.274999
+      ],
+      "end": [
+        101.133999,
+        97.274999
+      ],
+      "width": 0.1152
+    },
+    {
+      "uuid": "b88e64f3-33c7-4696-b9d8-971131ef593a",
+      "type": "gr_line",
+      "layer": "B.Silkscreen",
+      "start": [
+        100.47847,
+        97.00347
+      ],
+      "end": [
+        101.021528,
+        97.546528
+      ],
+      "width": 0.1152
+    },
+    {
+      "uuid": "565b589d-7249-41c8-b5d7-73ac17918b11",
+      "type": "gr_line",
+      "layer": "B.Silkscreen",
+      "start": [
+        100.749999,
+        96.890999
+      ],
+      "end": [
+        100.749999,
+        97.658999
+      ],
+      "width": 0.1152
+    },
+    {
+      "uuid": "59e5816a-dd8b-4214-acff-7e8d08bab4e1",
+      "type": "gr_line",
+      "layer": "B.Silkscreen",
+      "start": [
+        101.021528,
+        97.00347
+      ],
+      "end": [
+        100.47847,
+        97.546528
+      ],
+      "width": 0.1152
+    },
+    {
+      "uuid": "cc85b7b2-1e87-4fd3-bee6-e58fe5612e41",
+      "type": "gr_text",
+      "layer": "F.Silkscreen",
+      "text": "FireFLY",
+      "at": [
+        101.15,
+        101.87
+      ],
+      "size": [
+        0.4,
+        0.8
+      ],
+      "width": 0.1
+    },
+    {
+      "uuid": "d46367ef-4feb-4c02-87c5-21d7b8747a49",
+      "type": "gr_text",
+      "layer": "B.Silkscreen",
+      "text": "D1",
+      "at": [
+        95.633572,
+        101.030846
+      ],
+      "size": [
+        0.36,
+        0.7
+      ],
+      "width": 0.09
+    },
+    {
+      "uuid": "dc313a4d-539c-4587-b49d-a904e7934bfc",
+      "type": "gr_text",
+      "layer": "B.Silkscreen",
+      "text": "D0",
+      "at": [
+        95.633955,
+        103.030846
+      ],
+      "size": [
+        0.36,
+        0.7
+      ],
+      "width": 0.09
+    },
+    {
+      "uuid": "ab1d23e4-9c0c-46c6-ad28-810908076d79",
+      "type": "gr_text",
+      "layer": "B.Silkscreen",
+      "text": "D3",
+      "at": [
+        95.633972,
+        97.630846
+      ],
+      "size": [
+        0.36,
+        0.7
+      ],
+      "width": 0.09
+    },
+    {
+      "uuid": "810fd1ec-794e-4557-b473-fb86cc651117",
+      "type": "gr_text",
+      "layer": "B.Silkscreen",
+      "text": "D2",
+      "at": [
+        95.633997,
+        99.205846
+      ],
+      "size": [
+        0.36,
+        0.7
+      ],
+      "width": 0.09
+    },
+    {
+      "uuid": "09b06ada-0a51-4a71-a13f-1b1774634e61",
+      "type": "gr_text",
+      "layer": "B.Silkscreen",
+      "text": "D4",
+      "at": [
+        96.117143,
+        96.147509
+      ],
+      "size": [
+        0.36,
+        0.7
+      ],
+      "width": 0.09
+    },
+    {
+      "uuid": "029fd156-738e-4b1d-87a5-2d304537407d",
+      "type": "gr_text",
+      "layer": "B.Silkscreen",
+      "text": "GND",
+      "at": [
+        96.375,
+        103.955846
+      ],
+      "size": [
+        0.36,
+        0.7
+      ],
+      "width": 0.09
+    },
+    {
+      "uuid": "8f57b833-6000-42c3-b34c-0a4088162b39",
+      "type": "gr_text",
+      "layer": "B.Silkscreen",
+      "text": "BAT",
+      "at": [
+        98.225715,
+        103.955846
+      ],
+      "size": [
+        0.36,
+        0.7
+      ],
+      "width": 0.09
+    },
+    {
+      "uuid": "53686e75-6f56-4ef0-ac66-22a3cc8efdda",
+      "type": "gr_text",
+      "layer": "B.Silkscreen",
+      "text": "VCC",
+      "at": [
+        98.432722,
+        96.130846
+      ],
+      "size": [
+        0.36,
+        0.7
+      ],
+      "width": 0.09
+    },
+    {
+      "uuid": "2c468755-f8a9-4d2c-b7e5-61b3c8953fd2",
+      "type": "gr_text",
+      "layer": "B.Silkscreen",
+      "text": "FireFLY",
+      "at": [
+        100.75,
+        100.828126
+      ],
+      "size": [
+        0.4,
+        0.8
+      ],
+      "width": 0.1
+    }
+  ]
+}
