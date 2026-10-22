@@ -1,0 +1,26 @@
+{
+  "revision": "PG.4",
+  "pcb_sha256": "8463a5b9927f07af84c3a3420f8777fbf96667fb701fab700701df6aea995beb",
+  "source": "hardware/variants/castellated-power-gpio/FireFLY-power-gpio.kicad_pcb",
+  "via_holes": "omitted only in presentation copy",
+  "framing": {
+    "firefly-hero": [
+      0.17575997114181519,
+      0.08376364409923553,
+      0.8247678279876709,
+      0.9170969724655151
+    ],
+    "firefly-top": [
+      0.13508296012878418,
+      0.08278914541006088,
+      0.864249587059021,
+      0.9161224961280823
+    ],
+    "firefly-bottom": [
+      0.1354166716337204,
+      0.0833333358168602,
+      0.8645833134651184,
+      0.9166666865348816
+    ]
+  }
+}

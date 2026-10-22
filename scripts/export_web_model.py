@@ -16,10 +16,11 @@ parser.add_argument('--kicad-cli', default=shutil.which('kicad-cli') or '/Applic
 parser.add_argument('--kicad-python', default='/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3')
 parser.add_argument('--output', type=Path, default=ROOT / 'website/dist/assets/FireFLY.glb',
                     help='Output GLB path; defaults to the website viewer asset')
+parser.add_argument('--board', type=Path, default=ROOT / 'hardware/variants/castellated-power-gpio/FireFLY-power-gpio.kicad_pcb')
 args = parser.parse_args()
 output = args.output.resolve()
 output.parent.mkdir(parents=True, exist_ok=True)
-board = ROOT / 'hardware/variants/castellated-10x10/FireFLY-castellated.kicad_pcb'
+board = args.board.resolve()
 before = hashlib.sha256(board.read_bytes()).digest()
 preview = ROOT / '.build/web-model/FireFLY-preview.kicad_pcb'
 preview.parent.mkdir(parents=True, exist_ok=True)
@@ -36,7 +37,7 @@ k.SaveBoard(sys.argv[2], b)
 print('Presentation-only via holes omitted:', len(vias), flush=True)
 os._exit(0)
 ''', str(board), str(preview)], check=True)
-preview.write_text(preview.read_text().replace('${KIPRJMOD}/../../models/', '${KIPRJMOD}/models/'))
+preview.write_text(preview.read_text().replace('${KIPRJMOD}', str(board.parent)))
 subprocess.run([args.kicad_cli, 'pcb', 'export', 'glb', '--force', '--subst-models',
     '--include-tracks', '--include-pads', '--include-zones', '--include-silkscreen',
     '--include-soldermask', '--user-origin', '100x100mm',

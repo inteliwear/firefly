@@ -1,0 +1,16 @@
+{
+  "revision": "PG.4",
+  "source_pcb_sha256": "8463a5b9927f07af84c3a3420f8777fbf96667fb701fab700701df6aea995beb",
+  "site_commit": "0ffd9ebded8c070d4854478e4863ebdb82823e28",
+  "site_version": 12,
+  "deployment_status": "succeeded",
+  "url": "https://firefly.inteliwear.xyz/#model",
+  "checks": [
+    "GLB exported from current board; native PCB hash unchanged",
+    "All rendered mesh bounds within camera with margin",
+    "Local HTML asset links resolve; app.js syntax passes",
+    "Browser: model loads; bottom control works; D2 details show PA5",
+    "Published custom domain shows PG.4 model and gallery"
+  ],
+  "scope": "Hero, top/bottom gallery, interactive model, matching pinout and hardware references. Earlier videos remain explicitly marked as archived October 16 revision."
+}

@@ -29,8 +29,9 @@ arduino/ contains the board support, installer, examples and USB boot reset.
 Select Tools > PCB version > 10 mm castellated (D4 = PA2).
 See arduino/README.txt for installation and the current pin mapping.
 website/dist/ is the public site at https://firefly.inteliwear.xyz.
-It documents the ordered castellated revision, with the current interactive
-pinout, 3D model, cable film and narrated hardware walkthrough.
+The hero, paired top/bottom renders, interactive model and pinout now show
+the PG.4 GPIO-power prototype. Earlier cable/studio/walkthrough videos and
+Arduino v0.1.0 are explicitly labeled as the October 16 ordered revision.
 
 USEFUL FILES
 hardware/variants/castellated-10x10/README.txt   current pinout and board notes

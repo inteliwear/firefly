@@ -35,3 +35,16 @@ See WALKTHROUGH.txt for its transcript, captions and editable Blender scene.
 CABLE INSERTION
 FireFLY-cable.mp4 shows the PCB tongue sliding into a USB-C cable plug.
 Two 3200 x 1800 stills and an editable scene are included. See CABLE-RENDER.txt.
+
+CURRENT WEBSITE STILLS — PG.4 (21 OCTOBER 2026)
+The hero, top/bottom gallery and interactive model now use
+hardware/variants/castellated-power-gpio/FireFLY-power-gpio.kicad_pcb.
+The films above remain the archived October 16 revision, labeled on the site.
+Rebuild current web assets from the repository root:
+  python3 scripts/export_web_model.py
+  /Applications/Blender.app/Contents/MacOS/Blender -b --python scripts/render_web_pg4.py
+Outputs: website/dist/assets/FireFLY.glb, firefly-hero.png, firefly-top.png,
+firefly-bottom.png, and board-revision.json (source hash and framing checks).
+The export only suppresses vias in a temporary presentation copy. Native
+PCB and assembly data are untouched. To export the older ordered PCB, pass
+--board hardware/variants/castellated-10x10/FireFLY-castellated.kicad_pcb.
