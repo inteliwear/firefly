@@ -34,7 +34,9 @@ Upload normally without pressing BOOT. On the USB Serial target, select
 USB automatic and the FireFLY serial port. Arduino resets the board over USB.
 If Arduino cannot reset it, unplug USB and disconnect any battery. Press
 and hold BOOT before plugging USB back in. Keep holding it as you plug in,
-then release it once connected. This starts the factory loader. Use USB
+then release it once connected. This starts the factory loader, which
+exits again after about a minute if no flashing tool is already waiting
+(see AGENTS.md for the order of steps). Use USB
 recovery for the USB Serial target, then switch back to USB automatic.
 For a missing UF2 runtime, follow the resident recovery steps in
 arduino/UF2-README.txt instead.

@@ -57,6 +57,12 @@ overwrites the resident, so keep FireFLY UF2 selected for sketches.
    unplug USB and disconnect the battery. Press and hold BOOT before
    plugging USB back in, keep holding it while plugging in, then release
    it once connected. The script waits for the loader, flashes and verifies.
+   Start the script BEFORE plugging in: the factory loader leaves boot mode
+   about a minute after connecting if no ISP tool talks to it. A board
+   without a working resident shows nothing on USB until BOOT is used.
+   If the UID is unknown, use .build/wchisp info in factory mode first.
+   A mismatch stops the flasher before it writes. Confirm the target UID
+   and retry while the loader is still active.
 5. When FIREFLY mounts, upload the first sketch from Arduino IDE.
 
 On 2026-10-28 the assembled CH32X035F8U6 with UID [device ID omitted]

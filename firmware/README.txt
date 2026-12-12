@@ -187,6 +187,10 @@ the board over USB, unplug USB and disconnect the battery. Press and hold
 BOOT before reconnecting USB. Keep it pressed while plugging in the board,
 then release it once connected. This enters the WCH factory loader. Use
 arduino/UF2-README.txt to restore the resident if needed.
+The loader exits by itself after about a minute with no ISP traffic, so have
+flash_resident.py already waiting (--wait-seconds) before plugging in.
+A board with no working resident does not enumerate at all until then.
+AGENTS.md has the short bench sequence, including verification.
 
 Every resident profile supports three USB triggers, independent of the installed
 Runtime application (also available when no valid app is installed):
