@@ -1,0 +1,13 @@
+Runtime MSC driver from the pinned TinyUSB commit in ../arduino/UPSTREAM.txt.
+Original MIT license and copyright are retained in msc_device.c.
+
+FireFLY-local changes:
+- Reference-only transport status snapshots for USB bring-up.
+- tud_msc_command_reset_cb() at init/deinit, USB reset, BOT reset and the
+  beginning of a new valid CBW, to discard any pending disk boot command.
+- tud_msc_write10_result_cb(lun, success) after the WRITE10 CSW is acknowledged,
+  passing the actual CSW success status. This lets the resident schedule ROM
+  recovery only after the disk write finishes successfully. Existing TinyUSB
+  completion callbacks retain their original behavior.
+
+The shared legacy Arduino core is unchanged.

@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "overall_mm": [
+    10,
+    10
+  ],
+  "body_width_mm": 6.1,
+  "body_width_gain_mm": 0.55,
+  "body_area_gain_mm2": 5.5,
+  "tip_margin_mm": 0.25,
+  "power_ground_ahead_of_data_mm": 0.2,
+  "pads": [
+    {
+      "pad": "A1",
+      "net": "GND",
+      "length_mm": 2.05,
+      "tip_x_mm": 104.2
+    },
+    {
+      "pad": "A4",
+      "net": "VBUS",
+      "length_mm": 2.05,
+      "tip_x_mm": 104.2
+    },
+    {
+      "pad": "A5",
+      "net": "CC1",
+      "length_mm": 1.85,
+      "tip_x_mm": 104.0
+    },
+    {
+      "pad": "A6",
+      "net": "USB_DP",
+      "length_mm": 1.85,
+      "tip_x_mm": 104.0
+    },
+    {
+      "pad": "A7",
+      "net": "USB_DM",
+      "length_mm": 1.85,
+      "tip_x_mm": 104.0
+    },
+    {
+      "pad": "A9",
+      "net": "VBUS",
+      "length_mm": 2.05,
+      "tip_x_mm": 104.2
+    },
+    {
+      "pad": "A12",
+      "net": "GND",
+      "length_mm": 2.05,
+      "tip_x_mm": 104.2
+    },
+    {
+      "pad": "B1",
+      "net": "GND",
+      "length_mm": 2.05,
+      "tip_x_mm": 104.2
+    },
+    {
+      "pad": "B4",
+      "net": "VBUS",
+      "length_mm": 2.05,
+      "tip_x_mm": 104.2
+    },
+    {
+      "pad": "B5",
+      "net": "CC2",
+      "length_mm": 1.85,
+      "tip_x_mm": 104.0
+    },
+    {
+      "pad": "B6",
+      "net": "USB_DP",
+      "length_mm": 1.85,
+      "tip_x_mm": 104.0
+    },
+    {
+      "pad": "B7",
+      "net": "USB_DM",
+      "length_mm": 1.85,
+      "tip_x_mm": 104.0
+    },
+    {
+      "pad": "B9",
+      "net": "VBUS",
+      "length_mm": 2.05,
+      "tip_x_mm": 104.2
+    },
+    {
+      "pad": "B12",
+      "net": "GND",
+      "length_mm": 2.05,
+      "tip_x_mm": 104.2
+    }
+  ],
+  "limitation": "Mechanical prototype; physical cable fit and contact sequencing not validated. Power33 LDO layout is separate and unfinished."
+}

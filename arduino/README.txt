@@ -1,3 +1,8 @@
+UF2 WORKFLOW (2026-10-28)
+For the resident runtime / FIREFLY drive workflow, see UF2-README.txt and run
+python3 install_uf2.py. Select the separate FireFLY UF2 board in Arduino IDE.
+The original USB-ISP board support described below replaces the resident.
+
 FireFLY Arduino support 0.1.2 — development preview
 =================================================
 CH32X035F8U6 • 48 MHz • 62 KiB sketch flash • 20 KiB RAM
@@ -33,28 +38,31 @@ INSTALL
    the original solder-pad board. Select MCU supply for USB: 5 V for FireFLY,
    or regulated 3.3 V for a reference board with that MCU supply.
 
-FIRST UPLOAD / RECOVERY
-1. Tools > Upload mode > USB recovery.
-2. Hold the BOOT button while plugging the board into USB; release it.
-3. Open examples/USBSerial/USBSerial.ino from this package, then Upload.
-   The ROM loader is a USB device, not a serial COM port. In recovery mode
-   Arduino does not attempt a serial reset. Only one WCH ISP device should
-   be attached: wchisp selects the first compatible device.
-4. After the sketch starts, select its FireFLY USB Serial port and choose
-   Tools > Upload mode > USB automatic.
+NORMAL UPLOADS
+Choose Tools > Upload mode > USB automatic and select the FireFLY USB Serial
+port. Close Serial Monitor, open examples/USBSerial/USBSerial.ino and click
+Upload. Leave BOOT released. Arduino requests a reset over USB at 1200 baud.
+The firmware disconnects and resets into the WCH factory loader. The uploader
+waits up to 12 seconds for the loader and retries only the no-device error.
+
+RECOVERY IF ARDUINO CANNOT RESET THE BOARD OVER USB
+Use this if the sketch no longer responds or the board has no USB firmware.
+1. Choose Tools > Upload mode > USB recovery. Disconnect USB and any battery
+   so the board powers off. Disconnect other WCH ISP devices too, since
+   wchisp selects the first compatible device.
+2. Press and hold BOOT before plugging in USB. Keep holding it while you
+   plug in the board, then release it once connected. Pressing BOOT after
+   power-up is too late.
+3. Click Upload. Recovery skips the serial reset. The WCH factory loader
+   appears as a USB device and does not need a serial port.
+4. When the sketch starts, select its FireFLY USB Serial port and switch
+   Tools > Upload mode back to USB automatic.
 
 On Windows the ROM loader requires a libusb-compatible driver (WinUSB), while
 sketch CDC uses the standard USB serial driver. Install the ROM driver only
 for 4348:55e0 / 1a86:55e0, not the sketch's serial interface. On Linux USB ISP
 may require a udev permission rule; CDC may require dialout group membership.
 See wchisp's official platform instructions: https://github.com/ch32-rs/wchisp
-
-NORMAL UPLOADS
-Close Serial Monitor before uploading. Click Upload with FireFLY's port selected.
-Arduino sends the 1200-baud touch; the firmware schedules a clean USB disconnect,
-selects factory boot mode and resets. The upload wrapper waits up to 12 seconds
-for ROM enumeration. It retries only the no-device error, never a failed flash.
-An interrupted or unresponsive sketch is recoverable with the BOOT procedure.
 
 SERIAL / USB BEHAVIOR
 Serial.begin(115200) is supported; the baud value does not change USB speed.

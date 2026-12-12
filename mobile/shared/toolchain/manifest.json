@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "compiler": "Clang 22.1.0",
+  "target": "riscv32-unknown-elf / RV32IM",
+  "source": "https://mokxi.com/toolchain/clang-rv32-v1/clang.wasm",
+  "sourceCommit": "97196c8eeb1d495fa43bb8af2fb26af5ef5b89fb",
+  "wasiShim": "0.4.2",
+  "assets": {
+    "clang.wasm": {
+      "bytes": 74585123,
+      "sha256": "9f2b92d7a4cb859a12368c202f435990305853c153e3bbdb8af75cebc0c47d92"
+    },
+    "sdk.json": {
+      "bytes": 44253,
+      "sha256": "fbbfe5ab21e3a6e35738ac58b5afbcaa65ea3261dcb6ffef22e9f79c3f067d38"
+    },
+    "builtins.a": {
+      "bytes": 116232,
+      "sha256": "0a6ae9ecd6f2bed0d0b3ee451def85088c86178a1d8d8576674297399ecb6c41"
+    }
+  },
+  "sources": {
+    "toolchain/worker-entry.mjs": "006f15091c7be9f014df94fbcd6686a2ee8e19bb0dec102156c220ccec67f121",
+    "toolchain/web-entry.mjs": "8c09c665629f739a98f032140e34fd08cf65391530e6749a692e594e5ad72719",
+    "shared/toolchain/compiler.mjs": "1ce587f780578815e4471a390c6e7773e77f442fd22dce9b30b1f1d29f24218d",
+    "shared/toolchain/wasi/debug.js": "a91848ee180529e2a60c05dfb9584cad19cd4e1c6f391fdb76a938bcae4c0328",
+    "shared/toolchain/wasi/fd.js": "9e82e1fc1bfd3e3573f64349dc42b4b624ed61d24e5c553f2bb4d041444f166c",
+    "shared/toolchain/wasi/fs_mem.js": "85dbc9e0ee784d9ff8b55452644e00bf7058e32355aab974f8b71d7d85772324",
+    "shared/toolchain/wasi/fs_opfs.js": "4b96aaeb5ac5986cf802cbf22b975c656682d22a38248160c96fc2ded5644869",
+    "shared/toolchain/wasi/index.js": "7e2fd52ee3f728bb0b1d6e449724e0f13e3d586bb25bde6e02a66366175b5605",
+    "shared/toolchain/wasi/strace.js": "ece435d3784d928d02bff4d015b7cb686f8c06de8536ff9f8ebc38a8f403a3be",
+    "shared/toolchain/wasi/wasi.js": "168eb977a826f75ab0c39f9322f78cc58dbd5b233019ad1d6a7e940af8a7c4aa",
+    "shared/toolchain/wasi/wasi_defs.js": "0db0f42ba330749a7b05095ea1fd0ff63fd2b30e84cead30fe4c28359d15f194"
+  }
+}

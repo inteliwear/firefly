@@ -10,8 +10,11 @@ USING IT
 2. Select USB automatic and the FireFLY USB Serial port, then Upload.
 3. Open Serial Monitor at 115200 baud. Send text; the same text comes back.
 
-For the first upload or an unresponsive sketch, use USB recovery mode and your
-board's physical BOOT procedure. Then return to USB automatic for normal uploads.
+Leave BOOT released for normal uploads. If Arduino cannot reset FireFLY over
+USB, select Tools > Upload mode > USB recovery. Unplug USB and disconnect
+any battery. Press and hold BOOT before plugging USB back in. Keep holding
+it while you plug in, then release it and click Upload. Return to USB
+automatic and reselect the FireFLY serial port once the sketch starts.
 
 USB IS PART OF THE BOARD SUPPORT
 The board package initializes USB before setup(), services it between loop()

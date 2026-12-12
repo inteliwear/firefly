@@ -1,0 +1,756 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/user/pgit/firefly/hardware/carrier-cr2032/FireFLY-CR2032.kicad_sch</source>
+    <date>2026-10-17T09:14:36</date>
+    <tool>Eeschema 10.0.4</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>FireFLY CR2032 pendant carrier</title>
+        <company/>
+        <rev>A - prototype</rev>
+        <date/>
+        <source>FireFLY-CR2032.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="BT1">
+      <value>MY-2032-08-R / CR2032</value>
+      <footprint>Carrier:MY-2032-08-R</footprint>
+      <fields>
+        <field name="Footprint">Carrier:MY-2032-08-R</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="Battery" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2fe80357-725b-46c4-8ba5-7419304624b0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="C" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6149be93-cb07-4943-b239-85d8f6271c91</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="C" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d9e7a4f8-fe16-400b-af2e-afcce360a691</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="C" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bde3e9c8-dd12-4061-a69a-77fe2ddd8108</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="C" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7bf14910-be0b-4235-9032-467bf3f58ba9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="M1">
+      <value>FireFLY castellated 10x10</value>
+      <footprint>Carrier:FireFLY_Castellated</footprint>
+      <fields>
+        <field name="Footprint">Carrier:FireFLY_Castellated</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="FireFLY" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>066a2928-228e-4a85-9a6a-16f9871b0dcd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="6"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="R" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2a1b9a8b-f87f-41e7-beb7-335c738ce144</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="R" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>be7ab7ba-3076-4444-9895-3c1c942071a2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>VCC</value>
+      <footprint>Carrier:Proto_1.3</footprint>
+      <fields>
+        <field name="Footprint">Carrier:Proto_1.3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="Pad" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b18d4bba-6bd5-4487-a053-0c6909b0f486</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>BAT</value>
+      <footprint>Carrier:Proto_1.3</footprint>
+      <fields>
+        <field name="Footprint">Carrier:Proto_1.3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="Pad" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>16cd448b-749a-423a-b99e-9e798a7fe663</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>GND</value>
+      <footprint>Carrier:Proto_1.3</footprint>
+      <fields>
+        <field name="Footprint">Carrier:Proto_1.3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="Pad" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b8a0a873-5029-4ba9-859c-326973d7b967</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>3V3</value>
+      <footprint>Carrier:Proto_1.3</footprint>
+      <fields>
+        <field name="Footprint">Carrier:Proto_1.3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="Pad" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3374d63e-2b59-42c6-900a-6076109a2739</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>P1</value>
+      <footprint>Carrier:Proto_1.3</footprint>
+      <fields>
+        <field name="Footprint">Carrier:Proto_1.3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="Pad" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>81dd8720-1e45-4444-8697-3a2989f0d0f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>P2</value>
+      <footprint>Carrier:Proto_1.3</footprint>
+      <fields>
+        <field name="Footprint">Carrier:Proto_1.3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="Pad" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0331167f-f748-4af5-9b8b-58960cfee469</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>P3</value>
+      <footprint>Carrier:Proto_1.3</footprint>
+      <fields>
+        <field name="Footprint">Carrier:Proto_1.3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="Pad" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7416a7d-5903-4c47-beb4-5c65de467b34</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP8">
+      <value>P4</value>
+      <footprint>Carrier:Proto_1.3</footprint>
+      <fields>
+        <field name="Footprint">Carrier:Proto_1.3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="Pad" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a82fbd8e-8100-42a0-ac1d-76698c73ce29</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP9">
+      <value>D3</value>
+      <footprint>Carrier:Proto_1.3</footprint>
+      <fields>
+        <field name="Footprint">Carrier:Proto_1.3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="Pad" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b68158bc-eb5b-4814-8b84-a2bdbb769b17</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP10">
+      <value>D2</value>
+      <footprint>Carrier:Proto_1.3</footprint>
+      <fields>
+        <field name="Footprint">Carrier:Proto_1.3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="Pad" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b95fa5a3-5aa7-4720-b4e2-25785c5fb660</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP11">
+      <value>D1</value>
+      <footprint>Carrier:Proto_1.3</footprint>
+      <fields>
+        <field name="Footprint">Carrier:Proto_1.3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="Pad" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>50a47c03-c2da-4c03-892d-dfa30b4965bd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP12">
+      <value>D0</value>
+      <footprint>Carrier:Proto_1.3</footprint>
+      <fields>
+        <field name="Footprint">Carrier:Proto_1.3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="Pad" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>933e408a-aea0-4749-8029-323da412fb27</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP13">
+      <value>D4</value>
+      <footprint>Carrier:Proto_1.3</footprint>
+      <fields>
+        <field name="Footprint">Carrier:Proto_1.3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="Pad" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>83b91342-69cb-4d10-80a5-52b94b5c5553</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>SC7A20HTR</value>
+      <footprint>Package_LGA:LGA-12_2x2mm_P0.5mm</footprint>
+      <fields>
+        <field name="Footprint">Package_LGA:LGA-12_2x2mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="SC7A20H" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>caf80512-dcc4-44a2-9055-a748e1191017</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="12"/>
+            <pin num="4"/>
+            <pin num="3"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="7"/>
+            <pin num="5"/>
+            <pin num="10"/>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TPS7A0233PDQNR</value>
+      <footprint>Package_SON:Texas_X2SON-4_1x1mm_P0.65mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SON:Texas_X2SON-4_1x1mm_P0.65mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Carrier" part="LDO" description=""/>
+      <property name="Sheetname" value="FireFLY-CR2032"/>
+      <property name="Sheetfile" value="FireFLY-CR2032.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5b003a72-22a8-4047-8f5a-93851bf29ac1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="5"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Carrier" part="Battery">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Battery</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="power_out"/>
+        <pin num="2" name="-" type="power_out"/>
+        <pin num="3" name="+" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Carrier" part="C">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Carrier" part="FireFLY">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">FireFLY</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="D0_/_PB3" type="bidirectional"/>
+        <pin num="2" name="D1_/_PB0" type="bidirectional"/>
+        <pin num="3" name="D2_/_PA6" type="input"/>
+        <pin num="4" name="D3_/_PA3" type="bidirectional"/>
+        <pin num="5" name="D4_/_PA2" type="bidirectional"/>
+        <pin num="6" name="VCC" type="power_out"/>
+        <pin num="7" name="BAT" type="power_in"/>
+        <pin num="8" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Carrier" part="LDO">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LDO</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VOUT" type="power_out"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="VIN" type="power_in"/>
+        <pin num="5" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Carrier" part="Pad">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Pad</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Carrier" part="R">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Carrier" part="SC7A20H">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SC7A20H</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SDO_/_SA0" type="input"/>
+        <pin num="2" name="SDA" type="bidirectional"/>
+        <pin num="3" name="VDDIO" type="power_in"/>
+        <pin num="4" name="NC_/_tie_GND" type="passive"/>
+        <pin num="5" name="INT1" type="output"/>
+        <pin num="6" name="INT2" type="output"/>
+        <pin num="7" name="VDD" type="power_in"/>
+        <pin num="8" name="GNDIO" type="power_in"/>
+        <pin num="9" name="GND" type="power_in"/>
+        <pin num="10" name="CS" type="input"/>
+        <pin num="11" name="NC" type="no_connect"/>
+        <pin num="12" name="SCL" type="input"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Carrier">
+      <uri>${KIPRJMOD}/Carrier.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="TP4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="SDO_/_SA0_1" pintype="input"/>
+      <node ref="U1" pin="10" pinfunction="CS_10" pintype="input"/>
+      <node ref="U1" pin="3" pinfunction="VDDIO_3" pintype="power_in"/>
+      <node ref="U1" pin="7" pinfunction="VDD_7" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="VOUT_1" pintype="power_out"/>
+    </net>
+    <net code="2" name="/BAT" class="Default">
+      <node ref="BT1" pin="1" pinfunction="+_1" pintype="power_out"/>
+      <node ref="BT1" pin="3" pinfunction="+_3" pintype="passive"/>
+      <node ref="M1" pin="7" pinfunction="BAT_7" pintype="power_in"/>
+      <node ref="TP2" pin="1" pintype="passive"/>
+    </net>
+    <net code="3" name="/D0" class="Default">
+      <node ref="M1" pin="1" pinfunction="D0_/_PB3_1" pintype="bidirectional"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="TP12" pin="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="SDA_2" pintype="bidirectional"/>
+    </net>
+    <net code="4" name="/D1" class="Default">
+      <node ref="M1" pin="2" pinfunction="D1_/_PB0_2" pintype="bidirectional"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="TP11" pin="1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="SCL_12" pintype="input"/>
+    </net>
+    <net code="5" name="/D2" class="Default">
+      <node ref="M1" pin="3" pinfunction="D2_/_PA6_3" pintype="input"/>
+      <node ref="TP10" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="INT1_5" pintype="output"/>
+    </net>
+    <net code="6" name="/D3" class="Default">
+      <node ref="M1" pin="4" pinfunction="D3_/_PA3_4" pintype="bidirectional"/>
+      <node ref="TP9" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/D4" class="Default">
+      <node ref="M1" pin="5" pinfunction="D4_/_PA2_5" pintype="bidirectional"/>
+      <node ref="TP13" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="/VCC" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="M1" pin="6" pinfunction="VCC_6" pintype="power_out"/>
+      <node ref="TP1" pin="1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="U2" pin="4" pinfunction="VIN_4" pintype="power_in"/>
+    </net>
+    <net code="9" name="GND" class="Default">
+      <node ref="BT1" pin="2" pinfunction="-_2" pintype="power_out"/>
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="M1" pin="8" pinfunction="GND_8" pintype="power_in"/>
+      <node ref="TP3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="NC_/_tie_GND_4" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="GNDIO_8" pintype="power_in"/>
+      <node ref="U1" pin="9" pinfunction="GND_9" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U2" pin="5" pinfunction="EP_5" pintype="power_in"/>
+    </net>
+    <net code="10" name="unconnected-(TP5-Pad1)" class="Default">
+      <node ref="TP5" pin="1" pintype="passive+no_connect"/>
+    </net>
+    <net code="11" name="unconnected-(TP6-Pad1)" class="Default">
+      <node ref="TP6" pin="1" pintype="passive+no_connect"/>
+    </net>
+    <net code="12" name="unconnected-(TP7-Pad1)" class="Default">
+      <node ref="TP7" pin="1" pintype="passive+no_connect"/>
+    </net>
+    <net code="13" name="unconnected-(TP8-Pad1)" class="Default">
+      <node ref="TP8" pin="1" pintype="passive+no_connect"/>
+    </net>
+    <net code="14" name="unconnected-(U1-INT2-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="INT2_6" pintype="output+no_connect"/>
+    </net>
+    <net code="15" name="unconnected-(U1-NC-Pad11)" class="Default">
+      <node ref="U1" pin="11" pinfunction="NC_11" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

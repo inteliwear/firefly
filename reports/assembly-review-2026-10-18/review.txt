@@ -1,0 +1,47 @@
+FireFLY assembly spacing review — 2026-10-18
+Order: [order omitted]
+
+JLCPCB flags all four instances in the 2x2 panel. The saved 2x2 native
+board, BOM, CPL and archives still match the ordered-version hashes.
+The same placement is repeated on every unit.
+
+Measured gaps using existing native F.Fab body outlines:
+D2 to U1: 0.125 mm (0.075 mm below the order email requirement).
+R1/R2 to SW1: 0.085 mm (0.115 mm below requirement).
+R1/R2 to Q1: 0.080 mm (0.120 mm below requirement).
+These are layout measurements, not independent maximum-package tolerance,
+lead-envelope or stencil-aperture validation.
+
+Cause: custom courtyards allowed bodies closer than 0.2 mm; electrical
+clearance and courtyard non-overlap checks did not enforce assembly spacing.
+The old clean DRC report does not establish JLC assembly acceptance.
+
+Do not depopulate U1: it is the MCU. R1 and R2 are the CC2 and CC1 5.1k
+USB-C sink resistors, needed for normal USB-C power detection.
+
+Required correction: redistribute component placement, reroute affected
+nets, and regenerate matching Gerbers and CPL. A CPL-only offset is not a
+substitute for moving the solder lands. Aim for margin over 0.2 mm, subject
+to JLC confirmation of its measurement method and package tolerances.
+The resistor corridor needs 0.235 mm more total height if bodies remain
+in the same arrangement; moving only the resistors cannot fix both sides.
+Keep the USB insertion region component-free. Preserve circuit and pinout;
+do not mix the proposed LDO redesign into this ordered-board repair.
+
+JLC general guidance is more conservative for QFN than this order email:
+https://jlcpcb.com/help/article/minimum-spacing-for-smd-components
+Request confirmation that 0.2 mm is the accepted requirement for these
+specific pairs and whether measured body-to-body or including terminals.
+
+Suggested reply (NOT SENT):
+Hello, thank you for checking order [order omitted].
+Please activate Replace File and keep the order on hold. Please do not
+leave any U1, R1 or R2 parts unpopulated. We intend to revise the spacing
+and provide matching PCB fabrication and placement files.
+Please confirm that at least 0.2 mm spacing is acceptable for the flagged
+component pairs, and whether you measure it between component bodies or
+include their terminals. Also please confirm which files can be replaced
+and whether PCB fabrication has already started.
+Thank you.
+
+Status: audit complete; no PCB/CPL/Gerber changes and no supplier message sent.

@@ -1,0 +1,60 @@
+FireFLY P4 power-path review — updated 2026-10-19
+User decision: 4 V LDO first, followed by a MOSFET body diode; variable VCC accepted.
+
+USB VBUS -> U2 SL73AL40SA (4 V) -> USB_4V -> Q1A body diode -> VSYS / VCC
+BAT+ -> Q1B battery switch -> VSYS / VCC
+
+Q1 = KY6801 C3029283, SOT-23-6L, two independent P-channel MOSFETs.
+Pin 1 G1 = VSYS; pin 5 S1 = VSYS; pin 6 D1 = USB_4V.
+Q1A is held OFF by tying gate to source; D-to-S body diode supplies VSYS.
+Pin 3 G2 = USB_4V; pin 2 S2 = VSYS; pin 4 D2 = BAT+.
+R4 = 10k from USB_4V to GND. This revision senses the regulated USB rail,
+not raw VBUS, so the battery switch waits for that rail to fall on unplug.
+Q1B is a controlled battery switch, not an ideal-diode controller.
+
+U2 = Slkor SL73AL40SA C53207067, three-pin SOT-23.
+Pin 1 GND; pin 2 OUT = USB_4V; pin 3 IN = VBUS.
+Fixed 4 V +/-2% at the specified test condition, 300 mA nominal rating.
+No EN pin or specified active output discharge. R4 supplies an explicit
+output discharge path: R4*C4 alone is 47 ms nominal; input capacitance,
+regulator behavior and board load also affect the real decay waveform.
+R4 draws 0.4 mA at 4 V while USB is supplying power.
+C3 = 1uF 25V input bypass; C4 = 4.7uF 10V output bypass.
+C1 = 1uF 25V C52923 on VSYS. C2 is removed: the two parallel bypass
+capacitors are consolidated to fit the assembly spacing. Three capacitors total.
+
+VCC is NOT regulated 3.3 V. VCC = regulator output minus Vf(I,T).
+KY6801 specifies body-diode Vf max 1.2 V at 2 A, not a fixed 0.7 V drop;
+there is no minimum Vf specification at FireFLY's light-load currents.
+VCC can approach the regulator output at light load. Do not label this
+rail 3V3 or promise it is safe for arbitrary 3.3 V-only peripherals.
+The user explicitly accepted this behavior for the prototype.
+
+On a nominal 3 V battery, the LDO is bypassed. USB absent: Q1B's gate is
+pulled low and its channel powers the board. Q1A's reverse-biased body
+diode isolates the battery rail from the LDO output, apart from leakage.
+No reverse-battery protection, charger, or undervoltage cutoff is provided.
+A battery high enough relative to the USB-derived VCC can still supply
+current through Q1B's body diode even while its channel is off.
+
+Bench checks still required: VCC vs current and temperature, USB PHY
+voltage configuration, USB enumeration/recovery, USB plug/unplug waveforms,
+any transient reverse current into BAT, and operation with a depleted cell.
+WS2816A's specified supply begins at 3.3 V: operation below that on battery
+or during high diode drop remains unguaranteed. No prototype was tested.
+
+Observed JLC availability on 2026-10-19:
+SL73AL40SA C53207067: 40 available; $0.0843 first-tier unit price.
+This does not cover a 100-board build. Recheck stock before ordering.
+KY6801 C3029283 previously observed: $0.0411 (1-99), $0.0335 (100-299).
+Both ICs are Extended parts; these prices exclude assembly/loading fees.
+
+References:
+https://www.slkoric.com/upload/file/20240815/5.pdf
+https://jlcpcb.com/partdetail/Slkor-SL73AL40SA/C53207067
+https://jlcpcb.com/partdetail/KY-KY6801/C3029283
+https://xonstorage.z8.web.core.windows.net/pdf/kangyang_ky6801_apr22_xonlink.pdf
+https://atta.szlcsc.com/upload/public/pdf/source/20240620/B27DFD595C35CDEF25E05C2287757C03.pdf
+
+This is a separate power-revision prototype. The ordered PCB, panel,
+Gerbers, BOM and CPL are preserved. No replacement files were uploaded.

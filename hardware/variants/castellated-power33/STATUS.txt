@@ -1,0 +1,24 @@
+The 3.3 V circuit draft is superseded by castellated-power4, following the user's explicit selection of 4 V LDO first and variable VCC. The short-lip mechanical study remains useful.
+
+FireFLY next revision - WORK IN PROGRESS
+
+FireFLY-short-lip.kicad_pcb is a mechanical-only study using the old power
+circuit. The four GND fingers are shortened from 2.40 to 2.05 mm to match
+VBUS. Power and ground tips remain 0.20 mm ahead of CC/data. The connector
+moves outward 0.55 mm while the tip is shortened by 0.55 mm, retaining a
+0.25 mm bare leading margin and 10 x 10 mm overall dimensions. The body is
+now 6.10 x 10 mm before corner rounding. Contact tails, spacing and latch
+positions relative to the connector datum are retained. Component placement
+has not yet been rearranged to use the extra space.
+
+This study passes KiCad DRC with zero violations and zero unconnected items.
+That does not validate cable mating, insertion sequencing, USB compliance,
+or JLCPCB component spacing. The existing assembly-spacing concerns remain.
+The render short-lip-top.png shows this mechanical study, NOT the new LDO.
+
+FireFLY-power33.kicad_pcb is an unfinished placement draft for both ORing
+diodes BEFORE the DS8561-33C5 LDO. It shares the new connector geometry.
+It still needs placement, routing, schematic update and assembly validation.
+Do not fabricate from this draft. No replacement Gerbers/BOM/CPL are released.
+
+The already ordered castellated-10x10 revision is unchanged.

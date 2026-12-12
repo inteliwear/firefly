@@ -1,0 +1,2 @@
+(fp_lib_table (version 7) (lib (name "Tiny") (type "KiCad") (uri "${KIPRJMOD}/../../Tiny.pretty") (options "") (descr "Local prototype footprints"))  (lib (name "FireFLY") (type "KiCad") (uri "${KIPRJMOD}/FireFLY.pretty") (options "") (descr "Castellated contact"))
+)

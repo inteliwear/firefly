@@ -1,0 +1,1 @@
+{"name":"firefly-studio","private":true,"type":"module","version":"0.2.0","devDependencies":{"esbuild":"0.28.2"},"scripts":{"prepare:toolchain":"python3 tools/prepare_toolchain.py","test:local":"node tests/local-compiler.mjs","build:web":"python3 tools/build_web.py"}}

@@ -1,0 +1,29 @@
+name=FireFLY UF2 Boards
+version=0.1.0
+compiler.path={runtime.tools.riscv-none-embed-gcc-8.2.0.path}/bin/
+compiler.common.flags=-march=rv32im -mabi=ilp32 -Os -g -ffunction-sections -fdata-sections -fno-common -msmall-data-limit=0 -mno-relax -fno-pic -DF_CPU={build.f_cpu} -DARDUINO={runtime.ide.version} -DARDUINO_ARCH_FIREFLY_RUNTIME -DARDUINO_FIREFLY_UF2
+compiler.cpp.flags={compiler.common.flags} -std=c++14 -fno-exceptions -fno-rtti -fno-threadsafe-statics -fno-use-cxa-atexit
+compiler.warning_flags.none=-w
+compiler.warning_flags.default=
+compiler.warning_flags.more=-Wall
+compiler.warning_flags.all=-Wall -Wextra
+compiler.c.extra_flags=
+compiler.cpp.extra_flags=
+compiler.S.extra_flags=
+compiler.c.elf.extra_flags=
+compiler.libraries.ldflags=
+recipe.c.o.pattern="{compiler.path}riscv-none-embed-gcc" {compiler.common.flags} {compiler.warning_flags} -std=gnu11 -MMD -c {compiler.c.extra_flags} {includes} "{source_file}" -o "{object_file}"
+recipe.cpp.o.pattern="{compiler.path}riscv-none-embed-g++" {compiler.cpp.flags} {compiler.warning_flags} -MMD -c {compiler.cpp.extra_flags} {includes} "{source_file}" -o "{object_file}"
+recipe.S.o.pattern="{compiler.path}riscv-none-embed-gcc" {compiler.common.flags} -x assembler-with-cpp -c {compiler.S.extra_flags} {includes} "{source_file}" -o "{object_file}"
+recipe.ar.pattern="{compiler.path}riscv-none-embed-ar" rcs "{archive_file_path}" "{object_file}"
+recipe.c.combine.pattern="{compiler.path}riscv-none-embed-g++" -march=rv32im -mabi=ilp32 -mno-relax -nostdlib -Wl,--gc-sections "-Wl,-Map,{build.path}/{build.project_name}.map" "-T{build.core.path}/app.ld" {compiler.c.elf.extra_flags} {object_files} "{archive_file_path}" {compiler.libraries.ldflags} -lgcc -o "{build.path}/{build.project_name}.elf"
+recipe.objcopy.bin.pattern="{compiler.path}riscv-none-embed-objcopy" -O binary "{build.path}/{build.project_name}.elf" "{build.path}/{build.project_name}.bin"
+recipe.hooks.objcopy.postobjcopy.1.pattern="{tools.uf2.python}" "{runtime.platform.path}/tools/upload.py" convert "{build.path}/{build.project_name}.bin" "{build.path}/{build.project_name}.uf2"
+recipe.size.pattern="{compiler.path}riscv-none-embed-size" -A "{build.path}/{build.project_name}.elf"
+recipe.size.regex=^(?:\.header|\.text|\.data|\.init_array)\s+([0-9]+).*
+recipe.size.regex.data=^(?:\.data|\.bss)\s+([0-9]+).*
+recipe.output.tmp_file={build.project_name}.uf2
+recipe.output.save_file={build.project_name}.uf2
+recipe.preproc.macros="{compiler.path}riscv-none-embed-g++" {compiler.cpp.flags} -w -x c++ -E -CC {compiler.cpp.extra_flags} {includes} "{source_file}" -o "{preprocessed_file_path}"
+tools.uf2.python=python3
+tools.uf2.upload.pattern="{python}" "{runtime.platform.path}/tools/upload.py" upload "{build.path}/{build.project_name}.uf2"

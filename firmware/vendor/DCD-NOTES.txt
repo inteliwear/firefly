@@ -1,0 +1,5 @@
+Runtime USBFS driver forked from the shared Arduino TinyUSB driver.
+Original copyright and MIT license are retained in the source.
+Local fixes: X035 suspend/resume uses MIS_ST; dcd_deinit stops DMA, resets
+the SIE and clears pending transfers so TinyUSB shutdown does not trap.
+Bench-only snapshots expose endpoint state. The Arduino core is unchanged.

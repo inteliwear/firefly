@@ -1,0 +1,143 @@
+{
+  "order": "[order omitted]",
+  "basis": "Existing native F.Fab body geometry, not independent package tolerance validation; excludes lead envelopes and pad/paste clearance. Order email specifies 0.2 mm.",
+  "near_pairs": [
+    {
+      "parts": [
+        "Q1",
+        "R2"
+      ],
+      "fab_body_gap_mm": 0.08,
+      "below_order_0p2mm": true
+    },
+    {
+      "parts": [
+        "Q1",
+        "R1"
+      ],
+      "fab_body_gap_mm": 0.08,
+      "below_order_0p2mm": true
+    },
+    {
+      "parts": [
+        "R2",
+        "SW1"
+      ],
+      "fab_body_gap_mm": 0.085,
+      "below_order_0p2mm": true
+    },
+    {
+      "parts": [
+        "R1",
+        "SW1"
+      ],
+      "fab_body_gap_mm": 0.085,
+      "below_order_0p2mm": true
+    },
+    {
+      "parts": [
+        "D2",
+        "U1"
+      ],
+      "fab_body_gap_mm": 0.125,
+      "below_order_0p2mm": true
+    },
+    {
+      "parts": [
+        "SW1",
+        "U1"
+      ],
+      "fab_body_gap_mm": 0.28,
+      "below_order_0p2mm": false
+    },
+    {
+      "parts": [
+        "C1",
+        "D2"
+      ],
+      "fab_body_gap_mm": 0.33,
+      "below_order_0p2mm": false
+    }
+  ],
+  "body_bounds_mm": {
+    "D3": [
+      98.14,
+      95.48,
+      99.44,
+      96.38000000000001
+    ],
+    "D2": [
+      95.25,
+      95.62,
+      96.55,
+      96.91999999999999
+    ],
+    "C2": [
+      95.175,
+      99.95,
+      95.675,
+      100.95
+    ],
+    "R2": [
+      98.225,
+      101.88499999999999,
+      99.275,
+      102.425
+    ],
+    "R3": [
+      95.155,
+      101.475,
+      95.69500000000001,
+      102.525
+    ],
+    "Q1": [
+      97.595,
+      102.505,
+      98.845,
+      104.50500000000001
+    ],
+    "R4": [
+      95.155,
+      98.375,
+      95.69500000000001,
+      99.425
+    ],
+    "D1": [
+      95.25,
+      103.08000000000001,
+      96.55,
+      104.38
+    ],
+    "C1": [
+      94.95,
+      97.25,
+      95.95,
+      97.75
+    ],
+    "U1": [
+      96.67500000000001,
+      96.92,
+      99.675,
+      99.91999999999999
+    ],
+    "R1": [
+      96.675,
+      101.88499999999999,
+      97.72500000000001,
+      102.425
+    ],
+    "SW1": [
+      96.9,
+      100.2,
+      99.39999999999999,
+      101.8
+    ]
+  },
+  "ordered_2x2_files_unchanged": {
+    "manufacturing/jlcpcb/castellated-panel-2x2/FireFLY-castellated-panel-2x2-BOM.csv": true,
+    "manufacturing/jlcpcb/castellated-panel-2x2/FireFLY-castellated-panel-2x2-CPL.csv": true,
+    "manufacturing/jlcpcb/castellated-panel-2x2/FireFLY-castellated-panel-2x2-Gerbers.zip": true,
+    "manufacturing/jlcpcb/castellated-panel-2x2/FireFLY-castellated-panel-2x2-assembly.zip": true,
+    "manufacturing/jlcpcb/castellated-panel-2x2/FireFLY-castellated-panel-2x2.kicad_pcb": true
+  }
+}

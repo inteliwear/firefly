@@ -25,9 +25,20 @@ Reports are in reports/castellated-10x10/ and reports/castellated-panel-*/.
 Physical USB fit, LED operation and assembly yield await hardware validation.
 
 FIRMWARE AND WEBSITE
-arduino/ contains the board support, installer, examples and USB boot reset.
-Select Tools > PCB version > 10 mm castellated (D4 = PA2).
-See arduino/README.txt for installation and the current pin mapping.
+PG.4 with the FIREFLY drive uses FireFLY UF2. See arduino/UF2-README.txt
+for Arduino setup and firmware/README.txt for the resident USB runtime.
+For the October 16 board, see arduino/README.txt and select Tools > PCB
+version > 10 mm castellated (D4 = PA2). This target replaces the UF2 runtime.
+
+Upload normally without pressing BOOT. On the USB Serial target, select
+USB automatic and the FireFLY serial port. Arduino resets the board over USB.
+If Arduino cannot reset it, unplug USB and disconnect any battery. Press
+and hold BOOT before plugging USB back in. Keep holding it as you plug in,
+then release it once connected. This starts the factory loader. Use USB
+recovery for the USB Serial target, then switch back to USB automatic.
+For a missing UF2 runtime, follow the resident recovery steps in
+arduino/UF2-README.txt instead.
+
 website/dist/ is the public site at https://firefly.inteliwear.xyz.
 The hero, paired top/bottom renders, interactive model and pinout now show
 the PG.4 GPIO-power prototype. Earlier cable/studio/walkthrough videos and

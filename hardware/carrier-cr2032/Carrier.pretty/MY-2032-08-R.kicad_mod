@@ -1,0 +1,98 @@
+(footprint "MY-2032-08-R"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "BT1"
+		(at 0 0 180)
+		(layer "B.SilkS")
+		(hide yes)
+		(uuid "6d6f5d0c-b111-4d2c-b1da-1600f6845f49")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Value" "MY-2032-08-R / CR2032"
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "cd05126e-9939-4429-bab2-83f0fb2c36de")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "ba40e00e-16d3-444f-a755-cd1896939625")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "e882ee75-c741-4dc0-ae1e-d1f7175de75a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd rect
+		(at 0 10.875)
+		(size 5.6 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "3222a1ee-f8ce-444c-ad8a-b72bffd2f962")
+	)
+	(pad "2" smd circle
+		(at -2.5 0)
+		(size 6 6)
+		(layers "F.Cu" "F.Mask")
+		(uuid "afb8a0ec-f124-4969-8910-1efd5c91f2e9")
+	)
+	(pad "3" smd rect
+		(at 0 -10.875)
+		(size 5.6 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "71640d37-d91a-4da5-a2b4-b8dff022993a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/CR2032.step"
+		(offset
+			(xyz 0 0 0.2)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/models/MY-2032-08-envelope.step"
+		(offset
+			(xyz 0 0 0.2)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

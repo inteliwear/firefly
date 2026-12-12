@@ -1,0 +1,14 @@
+firefly.name=FireFLY UF2 (resident USB runtime)
+firefly.build.core=firefly
+firefly.build.board=FIREFLY_UF2
+firefly.build.mcu=CH32X035F8U6
+firefly.build.f_cpu=48000000L
+firefly.upload.maximum_size=38656
+firefly.upload.maximum_data_size=6144
+firefly.upload.tool=uf2
+firefly.upload.tool.default=uf2
+firefly.upload.protocol=uf2
+firefly.upload.use_1200bps_touch=false
+firefly.upload.wait_for_upload_port=false
+firefly.vid.0=0x1209
+firefly.pid.0=0x0001

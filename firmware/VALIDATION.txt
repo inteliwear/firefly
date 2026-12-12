@@ -1,0 +1,178 @@
+FireFLY PG.4 validation update — 28 October 2026
+================================================
+
+The historical reference-board record below is retained. Its unverified UF2
+and host-mount statements describe the earlier board/session, not PG.4 today.
+
+CURRENT ASSEMBLED BOARD
+CH32X035F8U6 UID [device ID omitted], factory ISP 02.60.
+PG.4 profile uses the TLV71333/HSSK8811 GPIO-assisted power pin map.
+USB-only bring-up; no battery/current/rail measurements have been made.
+
+VERIFIED
+- Identity-checked resident factory flashing and readback verification passed.
+- FIREFLY mounts. Arduino-built UF2 uploads commit, automatically reboot after
+  acknowledged write completion and 750 ms quiet, then remount the disk.
+- Repeated CLI and Arduino IDE USBSerial uploads passed. USBSerial passed 55
+  exact binary serial checks after reboot. The startup MPP privilege fault was
+  fixed before those checks.
+- The first LED driver omitted the WS2816A-1313's 16-bit current-gain prefix.
+  Current firmware sends that prefix plus 48-bit GRB, uses a fixed SRAM pulse
+  sequence and enforces reset low. The user confirmed the LEDs work after the
+  correction; they requested smoother transitions afterward.
+- Installed Fireflies sketch now uses independent irregular pauses, eased
+  450-800 ms rises and 800-1500 ms falls, and 10 ms updates without random
+  brightness jumps. The smooth revision was uploaded via UF2 successfully.
+- Compiled RV32 simulation verifies separate glows, dark pauses, bounded
+  brightness steps, timer wrap and battery dimming. All 29 runtime functional
+  checks and the actual WS2816 frame-encoding test pass.
+
+Current resident/build evidence: .build/firefly-runtime/pg4-fireflies/.
+Runtime status, LED frame/color samples and serial evidence:
+.build/arduino-uf2/. Final smoothness is not visually confirmed yet.
+Physical pulse timing/current and battery power switching still need bench
+measurements; no claim of those measurements is implied by the simulation.
+
+
+FireFLY runtime development validation — 18 October 2026
+=======================================================
+
+CURRENT HARDWARE
+Regulated 3.3 V CH32X035F8U6 reference board, factory ISP 02.60, UID
+[device ID omitted]. This is not the ordered FireFLY PCB. The reference
+profile uses the 3.3 V USB PHY, skips battery/PVD detection and disables the
+FireFLY RGB output routine. Its extra SDK pin 8 maps only to the user-confirmed
+reference-board LED on PB12; no pin 8 exists in the FireFLY PCB profile.
+
+Installed application: ReferenceBlink (PB12, 500 ms per level, plus CDC echo).
+Installed combined-image SHA-256:
+bd900b7373b0c9239816945c9f8e0dae15e57061f3434b1ccfa7abc6ef223730
+Factory ISP verified all 63,488 bytes after the latest flash. No option bytes
+or factory BOOT code were changed. SidePulseDot was not targeted.
+
+PHYSICAL RESULTS
+- USB device, CDC serial and 4 MiB MSC enumerate with the correct board UID.
+- Four-byte zero gaps were reproduced with WFI in the USB service loop:
+  24 failed reads out of 200 in the first probe and 36/400 in a repeat.
+  Turning off CPU idle through the bench diagnostic interface gave 600 clean
+  reads and then 2,000 clean reads. The permanent USB-attached busy service
+  loop passed another 2,000 reads after reflashing. Battery STOP code remains.
+- The final PB12 application passed 1,000 further direct USB pattern/sector
+  reads and 30 exact binary serial transfers, up to 1,024 bytes each.
+  The earlier GPIO-free app also passed 60 serial transfers.
+- GPIO readback verified PB12 output and input levels agree and alternate.
+  Measured full half-periods were 499, 503 and 501 ms (2.3-second observation).
+  See reference-blink/pb12-test.json. The physical LED itself was not observed
+  through a camera; PB12 is the user's stated LED connection.
+- Both supported vendor recovery and standard CDC 1200-baud/DTR recovery now
+  enter the factory ISP and allow identity-checked reflashing without BOOT.
+  The missing dcd_deinit implementation had trapped inside tud_deinit;
+  the runtime-local driver now shuts down DMA and permits reinitialization.
+- Factory vendor request 0x44 is now built into both profiles, with exact
+  direction/recipient/value/index/length checks and reset scheduling after
+  the status ACK. Four malformed requests stalled on hardware without reset.
+  tools/enter_bootloader.py selects the board by UID and checks USB identity;
+  both its vendor and CDC methods entered factory ISP and allowed verified
+  reflashing. Its CDC method explicitly asserts DTR after opening, changes
+  baud to 1200 and then drops DTR. The host test starts ISP access immediately;
+  unattended factory entry eventually returns to the runtime on this board.
+- The updated resident passed 200 further direct USB reads, 30 exact binary
+  serial transfers and PB12 GPIO readback (487-518 ms observed edge intervals).
+- The disk-command build passed 200 direct USB reads, PB12 GPIO toggling and
+  one exact 1,024-byte serial echo after verified factory flashing. FACTORY.UF2
+  is generated in both profiles (512 bytes; SHA-256
+  64088289842fc37cb94b9aab15454a8a1a6376faf20010a37355ad13917d8d93).
+  It requests recovery only after a successful WRITE10 status acknowledgement;
+  it does not call the flash writer. Physical MSC recovery is UNVERIFIED:
+  the administrator authorization for a guarded raw-disk test timed out after
+  180 seconds, before the write helper ran. No disk command was sent.
+- MSC tracing shows nine sector callbacks, with the latest READ10 fully
+  transferred: 1,536/1,536 bytes, zero residue, no sense error, command stage
+  idle, OUT endpoint armed for the next command. The synthesized sectors also
+  match the simulator disk image through EP0.
+
+REMAINING HOST BLOCKER / UF2 STATUS
+macOS has not mounted the current board. A known-good, read-only simulator
+image also stalled during mounting, while fsck_msdos -n passes all filesystem
+checks. This points to the host disk-mount service as an additional blocker;
+it does not prove the complete MSC write/update path works.
+The user authorized restarting that system service; its earlier administrator
+request did not resolve the mount problem and is no longer pending. A later
+administrator request for the disk-command test timed out without a write.
+The comparison image remains attached as disk47,
+read-only, after its detach request also timed out; detach that task-owned
+image after restoring the service before selecting a USB mount point.
+Physical UF2 copying and in-application flash programming remain UNVERIFIED.
+Do not describe the runtime as fully hardware-validated until those pass.
+All board-specific logs are under .build/firefly-runtime, especially
+reference-blink, msc-state-3v3, stable-usb-3v3 and diagnostic-3v3.
+
+BUILD / MEMORY
+WCH GCC 8.2.0: rv32imacxw resident, rv32im applications. LLVM clang 22.1.8
+compiles the shared C updater/disk model to WASM.
+Current FireFLY profile resident: 21,348 bytes, limit 24,576.
+Installed reference resident: 21,384 bytes.
+Application capacity: 38,656 bytes including its 64-byte header; static RAM:
+6,144 bytes, shared stack: 4,096 bytes. PB12 application image: 320 bytes;
+UF2: 1,024 bytes. Exact build reports and flash-result hashes are authoritative.
+The flash writer executes from SRAM and uses physical FLASH_BASE addresses,
+bounded polling, instruction fences and a linker-symbol location guard.
+
+SOFTWARE CHECKS
+27 functional checks pass in node firmware/tests/runtime.mjs:
+- Empty recovery, shuffled UF2 pages and identical duplicates.
+- Duplicate completion packets preserve the committed application.
+- FAT writes and foreign-family images do not erase an application.
+- Resident/metadata/out-of-range addresses, malformed flags/payloads rejected.
+- Corrupt payload, conflicting duplicate and missing-page timeout handling.
+- Unplug/reset/retry and simulated flash-program failure without a commit.
+- Commit CRC detects later corruption; reset retains a valid application.
+- Maximum 151-page image preserves resident bytes.
+- Different applications replace each other without resetting the drive.
+- Failed upload can retry the same image.
+- Malformed application cannot address resident RAM through its header.
+- Coherent synthesized FAT12 geometry and identity files.
+- Real compiled RV32 app exercises LEDs, serial, USB and sleep through the ABI.
+- Instruction-budget recovery and simulator-only resident-RAM write isolation.
+- Compiled C++ static data and constructors initialize correctly.
+- Compiled PB12 sketch uses 500 ms output levels and cooperative 1 ms sleep.
+- Canonical FACTORY.UF2 preserves every flash byte and waits for successful
+  completion before requesting recovery; reset restores the existing app.
+- Failed status, aborted command and unplug cancel pending disk recovery.
+- Each of 512 single-byte command mutations fails to request recovery.
+- Empty recovery accepts the command, battery-only operation refuses it.
+Four native C driver checks pass against mock registers in tests/usbfs.c:
+- Suspend and resume are distinguished using MIS_ST; the original driver
+  fails this regression.
+- Exact 512-byte MSC IN transfer over eight packets.
+- MSC OUT packets with stale DATA toggles do not advance transfer state.
+- Shutdown disables DMA, clears armed transfers and permits reinitialization.
+Mock registers do not model electrical/DMA/bus arbitration timing.
+Three additional C checks pass in tests/usb_recovery.c:
+defer reset until status ACK, propagate a refused status transfer,
+and reject wrong direction/recipient/request/value/index/length. The disk
+checks bring the total to 34 software checks.
+
+EARLIER SIMULATOR / FILESYSTEM / BROWSER VERIFICATION
+fsck_msdos -n FIREFLY.img passes, with three files, coherent FATs and no orphan
+clusters. A local custom C++ compile returned UF2/HTTP 200, invalid C++ returned
+422 and a foreign browser Origin was rejected with 403.
+The in-app browser previously verified recovery, demo upload, source Compile
+& run, USB/battery simulation, host suspend/resume, runaway-loop recovery and
+serial echo. The simulator runs compiled app instructions and shared C update
+logic; it does not emulate the electrical USB controller or hardware flash.
+The updated browser accepted FACTORY.UF2 through the normal file chooser,
+showed factory mode with drive/serial disconnected, then restarted the same
+application on reset. The command file has a download link in the simulator.
+
+NOT YET HARDWARE-VERIFIED
+The ordered FireFLY PCB, 3 V battery current, PVD thresholds, insertion wake,
+AWU timing, watchdog/STOP interaction and USB suspend-current budget require
+measurement. USB-attached service currently keeps the CPU awake to prevent
+the reproduced DMA corruption. Capacitive touch and the carrier accelerometer
+are not implemented. Addressable LED wire timing remains prototype code.
+WS2816A has no power gate on the PCB and 3 V is below its stated 3.3 V minimum.
+The SDK is a cooperative Arduino-style subset, not a full Arduino IDE core or
+CircuitPython port. Arbitrary legacy binaries and full Arduino libraries are
+not supported. Hardware app isolation is not provided. Development VID/PID
+and experimental UF2 family ID require production allocation/reconciliation.

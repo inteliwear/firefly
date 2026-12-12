@@ -1,0 +1,17 @@
+{
+  "resident_bytes": 21348,
+  "resident_limit": 24576,
+  "application_bytes": 480,
+  "application_capacity": 38656,
+  "app_ram_bytes": 6144,
+  "shared_stack_bytes": 4096,
+  "target": "CH32X035F8U6 castellated ordered revision",
+  "profile": "firefly",
+  "hardware_tested": false,
+  "sha256": {
+    "resident.bin": "7f3f0ad69db43e04226e527b17bc11571ec92e22abe1be332bf9219ef56da79e",
+    "factory-combined.bin": "abb1fa3796d37819e4e6f357a2968e7326466f3b9cc8042f510e2ccfc508bea4",
+    "Firefly.uf2": "0792c6c46eedb1b6d3259db35cd9a906d135ad434ca259beeebe9761bbe60a1e",
+    "FACTORY.UF2": "64088289842fc37cb94b9aab15454a8a1a6376faf20010a37355ad13917d8d93"
+  }
+}

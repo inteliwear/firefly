@@ -1,0 +1,2000 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-18T23:25:31",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.4",
+    "schematic_parity": [],
+    "source": "FireFLY-power33.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of C3 on F.Cu",
+                    "pos": {
+                        "x": 96.96,
+                        "y": 102.15
+                    },
+                    "uuid": "14a7d154-6078-4baf-bd33-5dcdcd98bebb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 104.0
+                    },
+                    "uuid": "c37aa0aa-e2ba-46a5-bf17-d13086c7efd4"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of D3 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 95.93
+                    },
+                    "uuid": "5606a837-2fca-40b1-9790-1787da23b23c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of C3 on F.Cu",
+                    "pos": {
+                        "x": 96.96,
+                        "y": 102.15
+                    },
+                    "uuid": "14a7d154-6078-4baf-bd33-5dcdcd98bebb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A9 [VBUS] of J1 on F.Cu",
+                    "pos": {
+                        "x": 103.175,
+                        "y": 98.75
+                    },
+                    "uuid": "66ff5f7b-d8ba-431c-bbcb-b673c624e0cd"
+                },
+                {
+                    "description": "Pad B4 [VBUS] of J1 on B.Cu",
+                    "pos": {
+                        "x": 103.175,
+                        "y": 98.75
+                    },
+                    "uuid": "8714d1b7-596f-421d-8f12-176a806dc5b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B4 [VBUS] of J1 on B.Cu",
+                    "pos": {
+                        "x": 103.175,
+                        "y": 98.75
+                    },
+                    "uuid": "8714d1b7-596f-421d-8f12-176a806dc5b5"
+                },
+                {
+                    "description": "Pad 2 [VBUS] of D3 on F.Cu",
+                    "pos": {
+                        "x": 99.49,
+                        "y": 95.93
+                    },
+                    "uuid": "c221c6a5-be7f-4f25-9619-e16c5caea48e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B9 [VBUS] of J1 on B.Cu",
+                    "pos": {
+                        "x": 103.175,
+                        "y": 101.25
+                    },
+                    "uuid": "3e63665b-1414-4af5-8951-cdd40302b0c4"
+                },
+                {
+                    "description": "Pad A4 [VBUS] of J1 on F.Cu",
+                    "pos": {
+                        "x": 103.175,
+                        "y": 101.25
+                    },
+                    "uuid": "1cd700e1-36db-4eac-b5cd-558d150d9f5e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B9 [VBUS] of J1 on B.Cu",
+                    "pos": {
+                        "x": 103.175,
+                        "y": 101.25
+                    },
+                    "uuid": "3e63665b-1414-4af5-8951-cdd40302b0c4"
+                },
+                {
+                    "description": "Pad B4 [VBUS] of J1 on B.Cu",
+                    "pos": {
+                        "x": 103.175,
+                        "y": 98.75
+                    },
+                    "uuid": "8714d1b7-596f-421d-8f12-176a806dc5b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] of C1 on F.Cu",
+                    "pos": {
+                        "x": 95.05,
+                        "y": 97.5
+                    },
+                    "uuid": "a738dde5-7e1f-4922-84dd-1e532b9d5786"
+                },
+                {
+                    "description": "Pad 1 [VSYS] of R3 on F.Cu",
+                    "pos": {
+                        "x": 95.425,
+                        "y": 101.56
+                    },
+                    "uuid": "fba4a14a-1ec7-4961-acf3-dc331426733e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] of R3 on F.Cu",
+                    "pos": {
+                        "x": 95.425,
+                        "y": 101.56
+                    },
+                    "uuid": "fba4a14a-1ec7-4961-acf3-dc331426733e"
+                },
+                {
+                    "description": "Pad 1 [VSYS] of D1 on F.Cu",
+                    "pos": {
+                        "x": 96.3,
+                        "y": 103.5
+                    },
+                    "uuid": "bf6a327d-a382-4ad0-a09c-7c3b378abf26"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] of D2 on F.Cu",
+                    "pos": {
+                        "x": 95.5,
+                        "y": 96.5
+                    },
+                    "uuid": "105b80ef-d63b-4c81-b483-774570f25f52"
+                },
+                {
+                    "description": "Pad 1 [VSYS] of C1 on F.Cu",
+                    "pos": {
+                        "x": 95.05,
+                        "y": 97.5
+                    },
+                    "uuid": "a738dde5-7e1f-4922-84dd-1e532b9d5786"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] of D1 on F.Cu",
+                    "pos": {
+                        "x": 96.3,
+                        "y": 103.5
+                    },
+                    "uuid": "bf6a327d-a382-4ad0-a09c-7c3b378abf26"
+                },
+                {
+                    "description": "Pad 1 [VSYS] of C2 on F.Cu",
+                    "pos": {
+                        "x": 98.51,
+                        "y": 102.15
+                    },
+                    "uuid": "458454c7-e6a8-4b40-98ac-759615bc1574"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [VSYS] of TP1",
+                    "pos": {
+                        "x": 98.225,
+                        "y": 95.0
+                    },
+                    "uuid": "e05df491-7de3-4766-82e9-08e0efbf6a0f"
+                },
+                {
+                    "description": "Pad 1 [VSYS] of D2 on F.Cu",
+                    "pos": {
+                        "x": 95.5,
+                        "y": 96.5
+                    },
+                    "uuid": "105b80ef-d63b-4c81-b483-774570f25f52"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] of C2 on F.Cu",
+                    "pos": {
+                        "x": 98.51,
+                        "y": 102.15
+                    },
+                    "uuid": "458454c7-e6a8-4b40-98ac-759615bc1574"
+                },
+                {
+                    "description": "Pad 5 [VSYS] of U2 on F.Cu",
+                    "pos": {
+                        "x": 99.1375,
+                        "y": 102.7
+                    },
+                    "uuid": "368669c8-cbae-408b-b600-9b0147ea0de1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VSYS] of U1 on F.Cu",
+                    "pos": {
+                        "x": 98.975,
+                        "y": 97.02
+                    },
+                    "uuid": "2274481f-99fa-44aa-b048-e22b1091c455"
+                },
+                {
+                    "description": "PTH pad 1 [VSYS] of TP1",
+                    "pos": {
+                        "x": 98.225,
+                        "y": 95.0
+                    },
+                    "uuid": "e05df491-7de3-4766-82e9-08e0efbf6a0f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [LED2_IN] of D2 on F.Cu",
+                    "pos": {
+                        "x": 95.9,
+                        "y": 96.1
+                    },
+                    "uuid": "7986eb64-efd7-4a71-a696-66682f70b530"
+                },
+                {
+                    "description": "Track [LED2_IN] on F.Cu, length 0.4250 mm",
+                    "pos": {
+                        "x": 95.925,
+                        "y": 96.425
+                    },
+                    "uuid": "6cfda0a8-e9fe-4c35-9f18-8798f0e61ec3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [BAT+] of TP10",
+                    "pos": {
+                        "x": 98.225,
+                        "y": 105.0
+                    },
+                    "uuid": "ee3cbb74-8238-4158-84c0-23258d1d9426"
+                },
+                {
+                    "description": "Pad 2 [BAT+] of D4 on F.Cu",
+                    "pos": {
+                        "x": 99.49,
+                        "y": 96.75
+                    },
+                    "uuid": "b968545d-2403-40d3-9315-c3ae0c280772"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [CC1] of R2 on F.Cu",
+                    "pos": {
+                        "x": 95.425,
+                        "y": 100.89
+                    },
+                    "uuid": "f37e28b4-3cb8-40e8-aef2-5b4d1d563a68"
+                },
+                {
+                    "description": "Track [CC1] on F.Cu, length 0.2828 mm",
+                    "pos": {
+                        "x": 99.425,
+                        "y": 102.024999
+                    },
+                    "uuid": "93f74f0b-6d02-42f4-b98e-78bd0130a9fd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [CC2] of R1 on F.Cu",
+                    "pos": {
+                        "x": 95.425,
+                        "y": 99.34
+                    },
+                    "uuid": "ad9d2008-e8f6-4cb1-95eb-491833f586ea"
+                },
+                {
+                    "description": "Track [CC2] on B.Cu, length 0.1768 mm",
+                    "pos": {
+                        "x": 98.625,
+                        "y": 98.325
+                    },
+                    "uuid": "568d791b-3157-41cf-b420-8bf380f03b69"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [LED1_IN] of D1 on F.Cu",
+                    "pos": {
+                        "x": 95.9,
+                        "y": 103.9
+                    },
+                    "uuid": "f5f28bea-d570-48e9-bb71-9856c3afc124"
+                },
+                {
+                    "description": "Track [LED1_IN] on F.Cu, length 0.3750 mm",
+                    "pos": {
+                        "x": 95.9,
+                        "y": 103.2
+                    },
+                    "uuid": "48665274-a1a6-435b-b47f-b300a059115a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Items shorting two nets (nets GND and PWR_IN)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0250 mm",
+                    "pos": {
+                        "x": 97.975,
+                        "y": 102.55
+                    },
+                    "uuid": "00e6f528-f1ff-4c76-a44a-334f6b9166db"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets PWR_IN and D4)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                },
+                {
+                    "description": "Track [D4] on F.Cu, length 0.0354 mm",
+                    "pos": {
+                        "x": 97.775,
+                        "y": 96.425
+                    },
+                    "uuid": "f937e98c-6404-4fc9-bb4f-05f5645faf4d"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets PWR_IN and D4)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                },
+                {
+                    "description": "Track [D4] on F.Cu, length 0.3250 mm",
+                    "pos": {
+                        "x": 97.8,
+                        "y": 96.45
+                    },
+                    "uuid": "6f3ac3bb-dea5-4afb-8fb3-ea090e4e7987"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0936 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                },
+                {
+                    "description": "Track [D4] on F.Cu, length 0.0250 mm",
+                    "pos": {
+                        "x": 97.7,
+                        "y": 96.35
+                    },
+                    "uuid": "a043e6a3-6929-4647-892c-f86af3046d5e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0772 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                },
+                {
+                    "description": "Track [D4] on F.Cu, length 0.0250 mm",
+                    "pos": {
+                        "x": 97.725,
+                        "y": 96.35
+                    },
+                    "uuid": "aac4272d-45f5-4a48-a0c5-d69fea5369ba"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0421 mm)",
+            "items": [
+                {
+                    "description": "Track [D4] on F.Cu, length 0.0250 mm",
+                    "pos": {
+                        "x": 97.75,
+                        "y": 96.375
+                    },
+                    "uuid": "164706a0-ad2a-4b7d-aad4-f33a04a29c94"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0583 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                },
+                {
+                    "description": "Track [D4] on F.Cu, length 0.0250 mm",
+                    "pos": {
+                        "x": 97.725,
+                        "y": 96.375
+                    },
+                    "uuid": "758d826e-466a-4cdc-a256-c51f67f38e6a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and CC2)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 97.84,
+                        "y": 102.15
+                    },
+                    "uuid": "1edf5ee3-ade5-4df1-8241-8cfe24ea9df5"
+                },
+                {
+                    "description": "Track [CC2] on F.Cu, length 0.8485 mm",
+                    "pos": {
+                        "x": 97.85,
+                        "y": 101.975
+                    },
+                    "uuid": "8d9afb04-ec41-4139-a19d-6c28c8050310"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets CC1 and GND)",
+            "items": [
+                {
+                    "description": "Track [CC1] on F.Cu, length 0.2828 mm",
+                    "pos": {
+                        "x": 99.425,
+                        "y": 102.024999
+                    },
+                    "uuid": "93f74f0b-6d02-42f4-b98e-78bd0130a9fd"
+                },
+                {
+                    "description": "Pad 2 [GND] of C2 on F.Cu",
+                    "pos": {
+                        "x": 99.39,
+                        "y": 102.15
+                    },
+                    "uuid": "b5049282-4bda-456a-b34f-e1e6676a8858"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0533 mm)",
+            "items": [
+                {
+                    "description": "Track [CC1] on F.Cu, length 0.1750 mm",
+                    "pos": {
+                        "x": 99.625,
+                        "y": 101.825
+                    },
+                    "uuid": "14109f1f-9c7b-452e-a6d9-069dcd541edd"
+                },
+                {
+                    "description": "Pad 2 [GND] of C2 on F.Cu",
+                    "pos": {
+                        "x": 99.39,
+                        "y": 102.15
+                    },
+                    "uuid": "b5049282-4bda-456a-b34f-e1e6676a8858"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Items shorting two nets (nets PWR_IN and GND)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0250 mm",
+                    "pos": {
+                        "x": 97.399999,
+                        "y": 102.675
+                    },
+                    "uuid": "f7b0bb87-e88a-42a6-b7c6-1d91453a72e7"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0730 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 104.0
+                    },
+                    "uuid": "c37aa0aa-e2ba-46a5-bf17-d13086c7efd4"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.73,
+                        "y": 104.32
+                    },
+                    "uuid": "f44c0452-bfc1-486a-82d9-e4be4c9e9af7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Items shorting two nets (nets PWR_IN and GND)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0500 mm",
+                    "pos": {
+                        "x": 97.35,
+                        "y": 102.6
+                    },
+                    "uuid": "f7bf7c4d-9538-4593-a454-47b5e40f2de2"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and PWR_IN)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.305,
+                        "y": 102.735
+                    },
+                    "uuid": "44e425e9-4d84-46c7-9779-76ee59d21b44"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets PWR_IN and GND)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.4250 mm",
+                    "pos": {
+                        "x": 97.425,
+                        "y": 102.625
+                    },
+                    "uuid": "ec448f56-7489-4b35-b78d-e6f04f569831"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets PWR_IN and GND)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 97.925,
+                        "y": 102.6
+                    },
+                    "uuid": "dad952da-c8e0-4814-9611-1624003e8b78"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets PWR_IN and GND)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of C3 on F.Cu",
+                    "pos": {
+                        "x": 96.96,
+                        "y": 102.15
+                    },
+                    "uuid": "14a7d154-6078-4baf-bd33-5dcdcd98bebb"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.1250 mm",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 102.375
+                    },
+                    "uuid": "d87b4094-9d93-4fac-87ce-dc0459dfd150"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets PWR_IN and GND)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0500 mm",
+                    "pos": {
+                        "x": 97.875,
+                        "y": 102.6
+                    },
+                    "uuid": "d38a523e-74da-416b-b50a-14e471627909"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets PWR_IN and GND)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.1061 mm",
+                    "pos": {
+                        "x": 97.325,
+                        "y": 102.75
+                    },
+                    "uuid": "b0405c02-edbc-4564-9f97-9b084c0fa5d0"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets PWR_IN and GND)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of C3 on F.Cu",
+                    "pos": {
+                        "x": 96.96,
+                        "y": 102.15
+                    },
+                    "uuid": "14a7d154-6078-4baf-bd33-5dcdcd98bebb"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.3182 mm",
+                    "pos": {
+                        "x": 97.125,
+                        "y": 102.375
+                    },
+                    "uuid": "9d4cf9e4-7081-4aed-83e2-d328ef7b6e5e"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and LED1_IN)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.8000 mm",
+                    "pos": {
+                        "x": 95.5,
+                        "y": 104.13
+                    },
+                    "uuid": "9e37d8d1-e991-4143-a442-e14d06bb3c0a"
+                },
+                {
+                    "description": "Pad 2 [LED1_IN] of D1 on F.Cu",
+                    "pos": {
+                        "x": 95.9,
+                        "y": 103.9
+                    },
+                    "uuid": "f5f28bea-d570-48e9-bb71-9856c3afc124"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and PWR_IN)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0354 mm",
+                    "pos": {
+                        "x": 97.85,
+                        "y": 102.625
+                    },
+                    "uuid": "8804673e-f801-4c70-88f9-aba8fc69e13a"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and PWR_IN)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0354 mm",
+                    "pos": {
+                        "x": 97.399999,
+                        "y": 102.649999
+                    },
+                    "uuid": "398a9094-4817-4077-9d96-7e8c39e02c4e"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and PWR_IN)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.1768 mm",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 102.55
+                    },
+                    "uuid": "76b55327-2dc3-4407-b60b-1f89800c7abf"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and PWR_IN)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0354 mm",
+                    "pos": {
+                        "x": 97.399999,
+                        "y": 102.6
+                    },
+                    "uuid": "03fc752f-b7ed-4022-bdfe-8c43289ce6b6"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0300 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of D3 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 95.93
+                    },
+                    "uuid": "5606a837-2fca-40b1-9790-1787da23b23c"
+                },
+                {
+                    "description": "PTH pad 1 [VSYS] of TP1",
+                    "pos": {
+                        "x": 98.225,
+                        "y": 95.0
+                    },
+                    "uuid": "e05df491-7de3-4766-82e9-08e0efbf6a0f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0850 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                },
+                {
+                    "description": "Pad 2 [NC_PA0] of U1 on F.Cu",
+                    "pos": {
+                        "x": 98.575,
+                        "y": 97.02
+                    },
+                    "uuid": "778377e2-fa97-4e27-9616-6c06ed62b340"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Items shorting two nets (nets PWR_IN and NC_PA1)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                },
+                {
+                    "description": "Pad 3 [NC_PA1] of U1 on F.Cu",
+                    "pos": {
+                        "x": 98.175,
+                        "y": 97.02
+                    },
+                    "uuid": "fd162158-0b6e-48be-89f1-c8bc2a321f8a"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets PWR_IN and D4)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                },
+                {
+                    "description": "Pad 4 [D4] of U1 on F.Cu",
+                    "pos": {
+                        "x": 97.775,
+                        "y": 97.02
+                    },
+                    "uuid": "7e6abdd8-ec1b-4ff6-9cd9-d24dfce00ab4"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and D4)",
+            "items": [
+                {
+                    "description": "Pad 5 [GND] of D2 on F.Cu",
+                    "pos": {
+                        "x": 96.3,
+                        "y": 95.7
+                    },
+                    "uuid": "5f38253d-bc85-471e-9c48-33b3c0c4910c"
+                },
+                {
+                    "description": "PTH pad 1 [D4] of TP5",
+                    "pos": {
+                        "x": 96.225,
+                        "y": 95.0
+                    },
+                    "uuid": "58160ca5-20b0-4c75-8268-99dd1bc6284c"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.305,
+                        "y": 102.735
+                    },
+                    "uuid": "44e425e9-4d84-46c7-9779-76ee59d21b44"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1730 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 104.0
+                    },
+                    "uuid": "c37aa0aa-e2ba-46a5-bf17-d13086c7efd4"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 96.73,
+                        "y": 104.32
+                    },
+                    "uuid": "f44c0452-bfc1-486a-82d9-e4be4c9e9af7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D3",
+                    "pos": {
+                        "x": 98.79,
+                        "y": 95.93
+                    },
+                    "uuid": "0bd9398a-a72a-4224-8dab-f760b74221da"
+                },
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 98.79,
+                        "y": 96.75
+                    },
+                    "uuid": "47fddc08-cd80-42ee-a61c-fbc245c1e654"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 97.4,
+                        "y": 102.15
+                    },
+                    "uuid": "32636244-77e9-490c-9a27-43200f511a2a"
+                },
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 98.3,
+                        "y": 103.35
+                    },
+                    "uuid": "9b14b845-397d-4242-9b36-8e2fc90b33a8"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 98.95,
+                        "y": 102.15
+                    },
+                    "uuid": "328e87b3-0cdd-4594-a444-2002ed2abe0c"
+                },
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 98.3,
+                        "y": 103.35
+                    },
+                    "uuid": "9b14b845-397d-4242-9b36-8e2fc90b33a8"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 98.79,
+                        "y": 96.75
+                    },
+                    "uuid": "47fddc08-cd80-42ee-a61c-fbc245c1e654"
+                },
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 98.175,
+                        "y": 98.42
+                    },
+                    "uuid": "fa1696d2-cf39-4aa7-81bd-643f509f7586"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0250 mm",
+                    "pos": {
+                        "x": 97.399999,
+                        "y": 102.675
+                    },
+                    "uuid": "f7b0bb87-e88a-42a6-b7c6-1d91453a72e7"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.1768 mm",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 102.55
+                    },
+                    "uuid": "76b55327-2dc3-4407-b60b-1f89800c7abf"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0500 mm",
+                    "pos": {
+                        "x": 97.35,
+                        "y": 102.6
+                    },
+                    "uuid": "f7bf7c4d-9538-4593-a454-47b5e40f2de2"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.3182 mm",
+                    "pos": {
+                        "x": 97.125,
+                        "y": 102.375
+                    },
+                    "uuid": "9d4cf9e4-7081-4aed-83e2-d328ef7b6e5e"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of C3 on F.Cu",
+                    "pos": {
+                        "x": 96.96,
+                        "y": 102.15
+                    },
+                    "uuid": "14a7d154-6078-4baf-bd33-5dcdcd98bebb"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [CC2] on F.Cu, length 0.8485 mm",
+                    "pos": {
+                        "x": 97.85,
+                        "y": 101.975
+                    },
+                    "uuid": "8d9afb04-ec41-4139-a19d-6c28c8050310"
+                },
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 97.84,
+                        "y": 102.15
+                    },
+                    "uuid": "1edf5ee3-ade5-4df1-8241-8cfe24ea9df5"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.3182 mm",
+                    "pos": {
+                        "x": 97.125,
+                        "y": 102.375
+                    },
+                    "uuid": "9d4cf9e4-7081-4aed-83e2-d328ef7b6e5e"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.305,
+                        "y": 102.735
+                    },
+                    "uuid": "44e425e9-4d84-46c7-9779-76ee59d21b44"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0354 mm",
+                    "pos": {
+                        "x": 97.85,
+                        "y": 102.625
+                    },
+                    "uuid": "8804673e-f801-4c70-88f9-aba8fc69e13a"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 5 [GND] of D2 on F.Cu",
+                    "pos": {
+                        "x": 96.3,
+                        "y": 95.7
+                    },
+                    "uuid": "5f38253d-bc85-471e-9c48-33b3c0c4910c"
+                },
+                {
+                    "description": "PTH pad 1 [D4] of TP5",
+                    "pos": {
+                        "x": 96.225,
+                        "y": 95.0
+                    },
+                    "uuid": "58160ca5-20b0-4c75-8268-99dd1bc6284c"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [CC1] on F.Cu, length 0.2828 mm",
+                    "pos": {
+                        "x": 99.425,
+                        "y": 102.024999
+                    },
+                    "uuid": "93f74f0b-6d02-42f4-b98e-78bd0130a9fd"
+                },
+                {
+                    "description": "Pad 2 [GND] of C2 on F.Cu",
+                    "pos": {
+                        "x": 99.39,
+                        "y": 102.15
+                    },
+                    "uuid": "b5049282-4bda-456a-b34f-e1e6676a8858"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.8000 mm",
+                    "pos": {
+                        "x": 95.5,
+                        "y": 104.13
+                    },
+                    "uuid": "9e37d8d1-e991-4143-a442-e14d06bb3c0a"
+                },
+                {
+                    "description": "Pad 2 [LED1_IN] of D1 on F.Cu",
+                    "pos": {
+                        "x": 95.9,
+                        "y": 103.9
+                    },
+                    "uuid": "f5f28bea-d570-48e9-bb71-9856c3afc124"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.1061 mm",
+                    "pos": {
+                        "x": 97.325,
+                        "y": 102.75
+                    },
+                    "uuid": "b0405c02-edbc-4564-9f97-9b084c0fa5d0"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [D4] on F.Cu, length 0.0354 mm",
+                    "pos": {
+                        "x": 97.775,
+                        "y": 96.425
+                    },
+                    "uuid": "f937e98c-6404-4fc9-bb4f-05f5645faf4d"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0500 mm",
+                    "pos": {
+                        "x": 97.875,
+                        "y": 102.6
+                    },
+                    "uuid": "d38a523e-74da-416b-b50a-14e471627909"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0250 mm",
+                    "pos": {
+                        "x": 97.975,
+                        "y": 102.55
+                    },
+                    "uuid": "00e6f528-f1ff-4c76-a44a-334f6b9166db"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                },
+                {
+                    "description": "Pad 3 [NC_PA1] of U1 on F.Cu",
+                    "pos": {
+                        "x": 98.175,
+                        "y": 97.02
+                    },
+                    "uuid": "fd162158-0b6e-48be-89f1-c8bc2a321f8a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0354 mm",
+                    "pos": {
+                        "x": 97.399999,
+                        "y": 102.6
+                    },
+                    "uuid": "03fc752f-b7ed-4022-bdfe-8c43289ce6b6"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.1250 mm",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 102.375
+                    },
+                    "uuid": "d87b4094-9d93-4fac-87ce-dc0459dfd150"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of C3 on F.Cu",
+                    "pos": {
+                        "x": 96.96,
+                        "y": 102.15
+                    },
+                    "uuid": "14a7d154-6078-4baf-bd33-5dcdcd98bebb"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [D4] on F.Cu, length 0.3250 mm",
+                    "pos": {
+                        "x": 97.8,
+                        "y": 96.45
+                    },
+                    "uuid": "6f3ac3bb-dea5-4afb-8fb3-ea090e4e7987"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 4 [D4] of U1 on F.Cu",
+                    "pos": {
+                        "x": 97.775,
+                        "y": 97.02
+                    },
+                    "uuid": "7e6abdd8-ec1b-4ff6-9cd9-d24dfce00ab4"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of D4 on F.Cu",
+                    "pos": {
+                        "x": 98.09,
+                        "y": 96.75
+                    },
+                    "uuid": "2e6d5945-0e06-4a58-8918-42a78121b474"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0354 mm",
+                    "pos": {
+                        "x": 97.399999,
+                        "y": 102.649999
+                    },
+                    "uuid": "398a9094-4817-4077-9d96-7e8c39e02c4e"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 97.925,
+                        "y": 102.6
+                    },
+                    "uuid": "dad952da-c8e0-4814-9611-1624003e8b78"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.4250 mm",
+                    "pos": {
+                        "x": 97.425,
+                        "y": 102.625
+                    },
+                    "uuid": "ec448f56-7489-4b35-b78d-e6f04f569831"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of U2 on F.Cu",
+                    "pos": {
+                        "x": 97.4625,
+                        "y": 102.7
+                    },
+                    "uuid": "af3d632e-0501-4adf-ab5d-1b7373161b16"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [LED2_IN] on F.Cu, length 0.4250 mm",
+                    "pos": {
+                        "x": 95.925,
+                        "y": 96.425
+                    },
+                    "uuid": "6cfda0a8-e9fe-4c35-9f18-8798f0e61ec3"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [LED1_IN] on F.Cu, length 0.3750 mm",
+                    "pos": {
+                        "x": 95.9,
+                        "y": 103.2
+                    },
+                    "uuid": "48665274-a1a6-435b-b47f-b300a059115a"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U2 on F.Silkscreen",
+                    "pos": {
+                        "x": 97.565,
+                        "y": 102.24
+                    },
+                    "uuid": "dc9a9b91-8d61-4212-8018-e5b4d11a4895"
+                },
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 97.84,
+                        "y": 102.15
+                    },
+                    "uuid": "1edf5ee3-ade5-4df1-8241-8cfe24ea9df5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U2 on F.Silkscreen",
+                    "pos": {
+                        "x": 97.565,
+                        "y": 102.24
+                    },
+                    "uuid": "dc9a9b91-8d61-4212-8018-e5b4d11a4895"
+                },
+                {
+                    "description": "Pad 1 [VSYS] of C2 on F.Cu",
+                    "pos": {
+                        "x": 98.51,
+                        "y": 102.15
+                    },
+                    "uuid": "458454c7-e6a8-4b40-98ac-759615bc1574"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U2 on F.Silkscreen",
+                    "pos": {
+                        "x": 99.035,
+                        "y": 104.46
+                    },
+                    "uuid": "916cb25b-bed1-4310-bd00-d3e147999119"
+                },
+                {
+                    "description": "PTH pad 1 [BAT+] of TP10",
+                    "pos": {
+                        "x": 98.225,
+                        "y": 105.0
+                    },
+                    "uuid": "ee3cbb74-8238-4158-84c0-23258d1d9426"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U2 on F.Silkscreen",
+                    "pos": {
+                        "x": 97.565,
+                        "y": 102.265
+                    },
+                    "uuid": "5a77c238-42cb-4fd4-8ce7-1e55fb28a909"
+                },
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 97.84,
+                        "y": 102.15
+                    },
+                    "uuid": "1edf5ee3-ade5-4df1-8241-8cfe24ea9df5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon of U2 on F.Silkscreen",
+                    "pos": {
+                        "x": 97.12,
+                        "y": 102.26
+                    },
+                    "uuid": "48cb40c1-c0f3-4ece-af44-ce2c1c1593a3"
+                },
+                {
+                    "description": "Pad 1 [PWR_IN] of C3 on F.Cu",
+                    "pos": {
+                        "x": 96.96,
+                        "y": 102.15
+                    },
+                    "uuid": "14a7d154-6078-4baf-bd33-5dcdcd98bebb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

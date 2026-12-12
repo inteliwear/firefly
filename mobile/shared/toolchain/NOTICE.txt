@@ -1,0 +1,25 @@
+FireFLY Studio bundled local compiler
+
+clang.wasm is Clang/LLVM 22.1.0, built from YoWASP/llvm-project commit
+97196c8eeb1d495fa43bb8af2fb26af5ef5b89fb, targeting RISC-V, with Clang,
+ld.lld and llvm-objcopy dispatched by argv[0]. Prebuilt binary retrieved from
+https://mokxi.com/toolchain/clang-rv32-v1/clang.wasm and pinned in manifest.json.
+Build background: https://mokxi.com/docs/compile
+Source: https://github.com/YoWASP/llvm-project/tree/97196c8eeb1d495fa43bb8af2fb26af5ef5b89fb
+LLVM is Apache-2.0 WITH LLVM-exception; see LICENSE.llvm.
+
+Compiler resource headers are LLVM headers distributed with that toolchain.
+The original toolchain bundle's firmware is not included or used.
+
+builtins.a contains freestanding RISC-V compiler-rt builtins from upstream
+llvm/llvm-project tag llvmorg-22.1.0, plus FireFLY's MIT memory.c helpers.
+Corresponding source and LLVM license are in mobile/toolchain/compiler-rt.
+Rebuild with mobile/tools/rebuild_builtins.py using LLVM Clang 22.
+
+The JavaScript WASI host is @bjorn3/browser_wasi_shim 0.4.2, by bjorn3 and
+contributors, under MIT OR Apache-2.0. Both license texts are under wasi/.
+Source: https://github.com/bjorn3/browser_wasi_shim
+It is bundled into compiler-worker.js for the apps and browser worker.
+
+FireFLY SDK, local compiler orchestration, ELF/UF2 conversion, and UI are
+project code. All compiler input and build products stay on the device.

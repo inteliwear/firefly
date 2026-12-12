@@ -1,0 +1,1076 @@
+{
+  "method": "Maximum specified MCU, switch, SOT package envelopes; conservative 1.05 x 0.55 mm passives and 1.4 x 1.4 mm LEDs; includes SOT and switch leads. Nominal placement; placement accuracy not included.",
+  "minimum_component_gap_mm": 0.2,
+  "pairs": [
+    {
+      "parts": [
+        "Q1",
+        "R2"
+      ],
+      "gap_mm": 0.2
+    },
+    {
+      "parts": [
+        "C4",
+        "C3"
+      ],
+      "gap_mm": 0.2
+    },
+    {
+      "parts": [
+        "D1",
+        "C3"
+      ],
+      "gap_mm": 0.2
+    },
+    {
+      "parts": [
+        "U1",
+        "R2"
+      ],
+      "gap_mm": 0.2
+    },
+    {
+      "parts": [
+        "U1",
+        "Q1"
+      ],
+      "gap_mm": 0.2
+    },
+    {
+      "parts": [
+        "U1",
+        "C4"
+      ],
+      "gap_mm": 0.2
+    },
+    {
+      "parts": [
+        "R1",
+        "R2"
+      ],
+      "gap_mm": 0.2
+    },
+    {
+      "parts": [
+        "SW1",
+        "U2"
+      ],
+      "gap_mm": 0.2
+    },
+    {
+      "parts": [
+        "R4",
+        "D2"
+      ],
+      "gap_mm": 0.205
+    },
+    {
+      "parts": [
+        "Q1",
+        "R3"
+      ],
+      "gap_mm": 0.21
+    },
+    {
+      "parts": [
+        "C1",
+        "D2"
+      ],
+      "gap_mm": 0.21
+    },
+    {
+      "parts": [
+        "R1",
+        "Q1"
+      ],
+      "gap_mm": 0.21
+    },
+    {
+      "parts": [
+        "U2",
+        "C4"
+      ],
+      "gap_mm": 0.22
+    },
+    {
+      "parts": [
+        "Q1",
+        "D2"
+      ],
+      "gap_mm": 0.245
+    },
+    {
+      "parts": [
+        "C1",
+        "Q1"
+      ],
+      "gap_mm": 0.29
+    },
+    {
+      "parts": [
+        "U2",
+        "D1"
+      ],
+      "gap_mm": 0.3
+    },
+    {
+      "parts": [
+        "SW1",
+        "U1"
+      ],
+      "gap_mm": 0.3
+    },
+    {
+      "parts": [
+        "SW1",
+        "R2"
+      ],
+      "gap_mm": 0.32
+    },
+    {
+      "parts": [
+        "C1",
+        "R4"
+      ],
+      "gap_mm": 0.35
+    },
+    {
+      "parts": [
+        "SW1",
+        "R1"
+      ],
+      "gap_mm": 0.365
+    },
+    {
+      "parts": [
+        "U1",
+        "C1"
+      ],
+      "gap_mm": 0.39
+    },
+    {
+      "parts": [
+        "U1",
+        "R4"
+      ],
+      "gap_mm": 0.395
+    },
+    {
+      "parts": [
+        "U1",
+        "U2"
+      ],
+      "gap_mm": 0.395
+    },
+    {
+      "parts": [
+        "R1",
+        "R3"
+      ],
+      "gap_mm": 0.55
+    },
+    {
+      "parts": [
+        "D1",
+        "C4"
+      ],
+      "gap_mm": 0.56
+    },
+    {
+      "parts": [
+        "U1",
+        "C3"
+      ],
+      "gap_mm": 0.56
+    },
+    {
+      "parts": [
+        "U2",
+        "C3"
+      ],
+      "gap_mm": 0.82
+    },
+    {
+      "parts": [
+        "SW1",
+        "Q1"
+      ],
+      "gap_mm": 1.07
+    },
+    {
+      "parts": [
+        "R3",
+        "R2"
+      ],
+      "gap_mm": 1.113115
+    },
+    {
+      "parts": [
+        "R4",
+        "Q1"
+      ],
+      "gap_mm": 1.19
+    },
+    {
+      "parts": [
+        "U1",
+        "D1"
+      ],
+      "gap_mm": 1.31
+    },
+    {
+      "parts": [
+        "R1",
+        "U1"
+      ],
+      "gap_mm": 1.45
+    },
+    {
+      "parts": [
+        "SW1",
+        "C4"
+      ],
+      "gap_mm": 1.525
+    },
+    {
+      "parts": [
+        "U1",
+        "D2"
+      ],
+      "gap_mm": 1.65
+    },
+    {
+      "parts": [
+        "U1",
+        "R3"
+      ],
+      "gap_mm": 1.81701
+    },
+    {
+      "parts": [
+        "SW1",
+        "R3"
+      ],
+      "gap_mm": 1.965
+    },
+    {
+      "parts": [
+        "C1",
+        "R2"
+      ],
+      "gap_mm": 2.234301
+    },
+    {
+      "parts": [
+        "SW1",
+        "D1"
+      ],
+      "gap_mm": 2.373315
+    },
+    {
+      "parts": [
+        "R2",
+        "D2"
+      ],
+      "gap_mm": 2.714134
+    },
+    {
+      "parts": [
+        "SW1",
+        "C1"
+      ],
+      "gap_mm": 2.724261
+    },
+    {
+      "parts": [
+        "SW1",
+        "C3"
+      ],
+      "gap_mm": 2.775
+    },
+    {
+      "parts": [
+        "U2",
+        "R2"
+      ],
+      "gap_mm": 2.946871
+    },
+    {
+      "parts": [
+        "C4",
+        "R2"
+      ],
+      "gap_mm": 3.097277
+    },
+    {
+      "parts": [
+        "R4",
+        "R2"
+      ],
+      "gap_mm": 3.125064
+    },
+    {
+      "parts": [
+        "R1",
+        "U2"
+      ],
+      "gap_mm": 3.282701
+    },
+    {
+      "parts": [
+        "R3",
+        "D2"
+      ],
+      "gap_mm": 3.405
+    },
+    {
+      "parts": [
+        "C1",
+        "R3"
+      ],
+      "gap_mm": 3.45
+    },
+    {
+      "parts": [
+        "R1",
+        "C1"
+      ],
+      "gap_mm": 3.45
+    },
+    {
+      "parts": [
+        "SW1",
+        "D2"
+      ],
+      "gap_mm": 3.500757
+    },
+    {
+      "parts": [
+        "C4",
+        "Q1"
+      ],
+      "gap_mm": 3.502799
+    },
+    {
+      "parts": [
+        "SW1",
+        "R4"
+      ],
+      "gap_mm": 3.519407
+    },
+    {
+      "parts": [
+        "R1",
+        "D2"
+      ],
+      "gap_mm": 3.579811
+    },
+    {
+      "parts": [
+        "C1",
+        "C4"
+      ],
+      "gap_mm": 3.69
+    },
+    {
+      "parts": [
+        "U2",
+        "Q1"
+      ],
+      "gap_mm": 3.695
+    },
+    {
+      "parts": [
+        "R4",
+        "C4"
+      ],
+      "gap_mm": 3.747486
+    },
+    {
+      "parts": [
+        "R1",
+        "C4"
+      ],
+      "gap_mm": 3.868805
+    },
+    {
+      "parts": [
+        "C1",
+        "C3"
+      ],
+      "gap_mm": 4.05
+    },
+    {
+      "parts": [
+        "R4",
+        "C3"
+      ],
+      "gap_mm": 4.055
+    },
+    {
+      "parts": [
+        "C3",
+        "R2"
+      ],
+      "gap_mm": 4.102161
+    },
+    {
+      "parts": [
+        "Q1",
+        "C3"
+      ],
+      "gap_mm": 4.102645
+    },
+    {
+      "parts": [
+        "U2",
+        "C1"
+      ],
+      "gap_mm": 4.199673
+    },
+    {
+      "parts": [
+        "R4",
+        "R3"
+      ],
+      "gap_mm": 4.35
+    },
+    {
+      "parts": [
+        "R1",
+        "R4"
+      ],
+      "gap_mm": 4.35
+    },
+    {
+      "parts": [
+        "D1",
+        "R2"
+      ],
+      "gap_mm": 4.420817
+    },
+    {
+      "parts": [
+        "U2",
+        "R4"
+      ],
+      "gap_mm": 4.621377
+    },
+    {
+      "parts": [
+        "D1",
+        "Q1"
+      ],
+      "gap_mm": 4.691375
+    },
+    {
+      "parts": [
+        "U2",
+        "R3"
+      ],
+      "gap_mm": 4.785825
+    },
+    {
+      "parts": [
+        "D1",
+        "C1"
+      ],
+      "gap_mm": 4.8
+    },
+    {
+      "parts": [
+        "D1",
+        "R4"
+      ],
+      "gap_mm": 4.805
+    },
+    {
+      "parts": [
+        "C4",
+        "D2"
+      ],
+      "gap_mm": 4.95
+    },
+    {
+      "parts": [
+        "R1",
+        "C3"
+      ],
+      "gap_mm": 5.035837
+    },
+    {
+      "parts": [
+        "C4",
+        "R3"
+      ],
+      "gap_mm": 5.145061
+    },
+    {
+      "parts": [
+        "R1",
+        "D1"
+      ],
+      "gap_mm": 5.181028
+    },
+    {
+      "parts": [
+        "C3",
+        "D2"
+      ],
+      "gap_mm": 5.31
+    },
+    {
+      "parts": [
+        "U2",
+        "D2"
+      ],
+      "gap_mm": 5.373409
+    },
+    {
+      "parts": [
+        "D1",
+        "D2"
+      ],
+      "gap_mm": 6.06
+    },
+    {
+      "parts": [
+        "C3",
+        "R3"
+      ],
+      "gap_mm": 6.165683
+    },
+    {
+      "parts": [
+        "D1",
+        "R3"
+      ],
+      "gap_mm": 6.472948
+    }
+  ],
+  "violations": [],
+  "drill_clearance": [
+    {
+      "part": "Q1",
+      "hole": "TP1",
+      "gap_mm": 0.1
+    },
+    {
+      "part": "D2",
+      "hole": "TP6",
+      "gap_mm": 0.27
+    },
+    {
+      "part": "D2",
+      "hole": "TP5",
+      "gap_mm": 0.27
+    },
+    {
+      "part": "D1",
+      "hole": "TP9",
+      "gap_mm": 0.27
+    },
+    {
+      "part": "D1",
+      "hole": "TP4",
+      "gap_mm": 0.27
+    },
+    {
+      "part": "U2",
+      "hole": "TP10",
+      "gap_mm": 0.471538
+    },
+    {
+      "part": "R4",
+      "hole": "TP2",
+      "gap_mm": 0.47155
+    },
+    {
+      "part": "C3",
+      "hole": "TP4",
+      "gap_mm": 0.480321
+    },
+    {
+      "part": "U1",
+      "hole": "TP2",
+      "gap_mm": 0.525
+    },
+    {
+      "part": "U1",
+      "hole": "TP3",
+      "gap_mm": 0.525
+    },
+    {
+      "part": "R4",
+      "hole": "TP6",
+      "gap_mm": 0.525379
+    },
+    {
+      "part": "Q1",
+      "hole": "TP5",
+      "gap_mm": 0.535304
+    },
+    {
+      "part": "U2",
+      "hole": "TP9",
+      "gap_mm": 0.562708
+    },
+    {
+      "part": "C3",
+      "hole": "TP3",
+      "gap_mm": 0.882696
+    },
+    {
+      "part": "C1",
+      "hole": "TP2",
+      "gap_mm": 1.201414
+    },
+    {
+      "part": "C1",
+      "hole": "TP6",
+      "gap_mm": 1.233967
+    },
+    {
+      "part": "C4",
+      "hole": "TP3",
+      "gap_mm": 1.513721
+    },
+    {
+      "part": "D2",
+      "hole": "TP1",
+      "gap_mm": 1.592883
+    },
+    {
+      "part": "D1",
+      "hole": "TP10",
+      "gap_mm": 1.592883
+    },
+    {
+      "part": "C4",
+      "hole": "TP4",
+      "gap_mm": 1.645104
+    },
+    {
+      "part": "D2",
+      "hole": "TP2",
+      "gap_mm": 1.648249
+    },
+    {
+      "part": "D1",
+      "hole": "TP3",
+      "gap_mm": 1.648249
+    },
+    {
+      "part": "U1",
+      "hole": "TP4",
+      "gap_mm": 1.661904
+    },
+    {
+      "part": "R3",
+      "hole": "TP1",
+      "gap_mm": 1.876162
+    },
+    {
+      "part": "C1",
+      "hole": "TP5",
+      "gap_mm": 1.88
+    },
+    {
+      "part": "C3",
+      "hole": "TP9",
+      "gap_mm": 1.894203
+    },
+    {
+      "part": "Q1",
+      "hole": "TP6",
+      "gap_mm": 1.920772
+    },
+    {
+      "part": "U2",
+      "hole": "TP4",
+      "gap_mm": 1.97
+    },
+    {
+      "part": "U1",
+      "hole": "TP6",
+      "gap_mm": 1.97487
+    },
+    {
+      "part": "R4",
+      "hole": "TP5",
+      "gap_mm": 2.000701
+    },
+    {
+      "part": "Q1",
+      "hole": "TP2",
+      "gap_mm": 2.030014
+    },
+    {
+      "part": "C4",
+      "hole": "TP9",
+      "gap_mm": 2.23
+    },
+    {
+      "part": "SW1",
+      "hole": "TP10",
+      "gap_mm": 2.286644
+    },
+    {
+      "part": "U2",
+      "hole": "TP3",
+      "gap_mm": 2.433575
+    },
+    {
+      "part": "C4",
+      "hole": "TP10",
+      "gap_mm": 2.448927
+    },
+    {
+      "part": "C1",
+      "hole": "TP1",
+      "gap_mm": 2.559189
+    },
+    {
+      "part": "R4",
+      "hole": "TP3",
+      "gap_mm": 2.680121
+    },
+    {
+      "part": "C3",
+      "hole": "TP10",
+      "gap_mm": 2.88035
+    },
+    {
+      "part": "C1",
+      "hole": "TP3",
+      "gap_mm": 2.942932
+    },
+    {
+      "part": "U1",
+      "hole": "TP9",
+      "gap_mm": 2.98
+    },
+    {
+      "part": "U1",
+      "hole": "TP10",
+      "gap_mm": 2.98
+    },
+    {
+      "part": "R1",
+      "hole": "TP1",
+      "gap_mm": 3.166376
+    },
+    {
+      "part": "C3",
+      "hole": "TP2",
+      "gap_mm": 3.170139
+    },
+    {
+      "part": "C4",
+      "hole": "TP2",
+      "gap_mm": 3.200296
+    },
+    {
+      "part": "R4",
+      "hole": "TP1",
+      "gap_mm": 3.206162
+    },
+    {
+      "part": "U1",
+      "hole": "TP1",
+      "gap_mm": 3.32
+    },
+    {
+      "part": "U1",
+      "hole": "TP5",
+      "gap_mm": 3.32
+    },
+    {
+      "part": "SW1",
+      "hole": "TP9",
+      "gap_mm": 3.331905
+    },
+    {
+      "part": "R2",
+      "hole": "TP1",
+      "gap_mm": 3.336881
+    },
+    {
+      "part": "Q1",
+      "hole": "TP3",
+      "gap_mm": 3.475133
+    },
+    {
+      "part": "R3",
+      "hole": "TP5",
+      "gap_mm": 3.590455
+    },
+    {
+      "part": "R2",
+      "hole": "TP2",
+      "gap_mm": 3.825
+    },
+    {
+      "part": "SW1",
+      "hole": "TP3",
+      "gap_mm": 3.925
+    },
+    {
+      "part": "D2",
+      "hole": "TP3",
+      "gap_mm": 3.935552
+    },
+    {
+      "part": "D1",
+      "hole": "TP2",
+      "gap_mm": 3.935552
+    },
+    {
+      "part": "SW1",
+      "hole": "TP2",
+      "gap_mm": 4.011043
+    },
+    {
+      "part": "R2",
+      "hole": "TP5",
+      "gap_mm": 4.01591
+    },
+    {
+      "part": "SW1",
+      "hole": "TP4",
+      "gap_mm": 4.094865
+    },
+    {
+      "part": "U2",
+      "hole": "TP2",
+      "gap_mm": 4.175426
+    },
+    {
+      "part": "SW1",
+      "hole": "TP1",
+      "gap_mm": 4.233304
+    },
+    {
+      "part": "R2",
+      "hole": "TP3",
+      "gap_mm": 4.282985
+    },
+    {
+      "part": "R2",
+      "hole": "TP6",
+      "gap_mm": 4.337901
+    },
+    {
+      "part": "R1",
+      "hole": "TP5",
+      "gap_mm": 4.434518
+    },
+    {
+      "part": "SW1",
+      "hole": "TP5",
+      "gap_mm": 4.90105
+    },
+    {
+      "part": "SW1",
+      "hole": "TP6",
+      "gap_mm": 4.994039
+    },
+    {
+      "part": "R4",
+      "hole": "TP4",
+      "gap_mm": 4.996354
+    },
+    {
+      "part": "R3",
+      "hole": "TP6",
+      "gap_mm": 5.075
+    },
+    {
+      "part": "R1",
+      "hole": "TP2",
+      "gap_mm": 5.075
+    },
+    {
+      "part": "C1",
+      "hole": "TP4",
+      "gap_mm": 5.146438
+    },
+    {
+      "part": "R3",
+      "hole": "TP2",
+      "gap_mm": 5.231868
+    },
+    {
+      "part": "R1",
+      "hole": "TP6",
+      "gap_mm": 5.301019
+    },
+    {
+      "part": "C4",
+      "hole": "TP6",
+      "gap_mm": 5.365589
+    },
+    {
+      "part": "R1",
+      "hole": "TP3",
+      "gap_mm": 5.449821
+    },
+    {
+      "part": "C3",
+      "hole": "TP6",
+      "gap_mm": 5.493828
+    },
+    {
+      "part": "Q1",
+      "hole": "TP4",
+      "gap_mm": 5.519971
+    },
+    {
+      "part": "R2",
+      "hole": "TP10",
+      "gap_mm": 5.540515
+    },
+    {
+      "part": "R2",
+      "hole": "TP4",
+      "gap_mm": 5.680345
+    },
+    {
+      "part": "R1",
+      "hole": "TP10",
+      "gap_mm": 5.788978
+    },
+    {
+      "part": "R2",
+      "hole": "TP9",
+      "gap_mm": 5.985824
+    },
+    {
+      "part": "R3",
+      "hole": "TP3",
+      "gap_mm": 6.192679
+    },
+    {
+      "part": "D2",
+      "hole": "TP4",
+      "gap_mm": 6.25485
+    },
+    {
+      "part": "D1",
+      "hole": "TP6",
+      "gap_mm": 6.25485
+    },
+    {
+      "part": "Q1",
+      "hole": "TP10",
+      "gap_mm": 6.28
+    },
+    {
+      "part": "U2",
+      "hole": "TP6",
+      "gap_mm": 6.293112
+    },
+    {
+      "part": "Q1",
+      "hole": "TP9",
+      "gap_mm": 6.36565
+    },
+    {
+      "part": "C1",
+      "hole": "TP9",
+      "gap_mm": 6.47
+    },
+    {
+      "part": "R4",
+      "hole": "TP9",
+      "gap_mm": 6.516409
+    },
+    {
+      "part": "R1",
+      "hole": "TP9",
+      "gap_mm": 6.590271
+    },
+    {
+      "part": "C4",
+      "hole": "TP5",
+      "gap_mm": 6.62
+    },
+    {
+      "part": "R1",
+      "hole": "TP4",
+      "gap_mm": 6.630461
+    },
+    {
+      "part": "C4",
+      "hole": "TP1",
+      "gap_mm": 6.703009
+    },
+    {
+      "part": "C1",
+      "hole": "TP10",
+      "gap_mm": 6.718221
+    },
+    {
+      "part": "U2",
+      "hole": "TP1",
+      "gap_mm": 6.815
+    },
+    {
+      "part": "C3",
+      "hole": "TP5",
+      "gap_mm": 6.987254
+    },
+    {
+      "part": "R4",
+      "hole": "TP10",
+      "gap_mm": 7.011856
+    },
+    {
+      "part": "U2",
+      "hole": "TP5",
+      "gap_mm": 7.025866
+    },
+    {
+      "part": "C3",
+      "hole": "TP1",
+      "gap_mm": 7.342268
+    },
+    {
+      "part": "R3",
+      "hole": "TP10",
+      "gap_mm": 7.344335
+    },
+    {
+      "part": "D2",
+      "hole": "TP9",
+      "gap_mm": 7.73
+    },
+    {
+      "part": "D1",
+      "hole": "TP5",
+      "gap_mm": 7.73
+    },
+    {
+      "part": "R3",
+      "hole": "TP4",
+      "gap_mm": 7.73687
+    },
+    {
+      "part": "D2",
+      "hole": "TP10",
+      "gap_mm": 7.930366
+    },
+    {
+      "part": "D1",
+      "hole": "TP1",
+      "gap_mm": 7.930366
+    },
+    {
+      "part": "R3",
+      "hole": "TP9",
+      "gap_mm": 7.996731
+    }
+  ],
+  "drill_violations": []
+}

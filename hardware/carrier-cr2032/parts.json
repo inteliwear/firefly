@@ -1,0 +1,14 @@
+{
+  "supplier": "JLCPCB",
+  "checked": "2026-10-17",
+  "assembly_parts": [
+    {"references": ["BT1"], "part": "MY-2032-08-R", "lcsc": "C964832", "side": "bottom", "category": "Extended", "url": "https://jlcpcb.com/partdetail/MYOUNG-MY_2032_08R/C964832"},
+    {"references": ["U1"], "part": "SC7A20HTR", "lcsc": "C19274408", "side": "top", "category": "Extended", "assembly": "Standard only; JLC lists mandatory X-ray", "url": "https://jlcpcb.com/partdetail/20603496-SC7A20HTR/C19274408"},
+    {"references": ["U2"], "part": "TPS7A0233PDQNR", "lcsc": "C2860046", "side": "top", "category": "Extended", "url": "https://jlcpcb.com/partdetail/TexasInstruments-TPS7A0233PDQNR/C2860046"},
+    {"references": ["R1", "R2"], "value": "4.7k", "package": "0402", "lcsc": "C25900", "side": "top", "category": "Basic"},
+    {"references": ["C1", "C2"], "value": "1u", "package": "0402", "lcsc": "C52923", "side": "top", "category": "Basic"},
+    {"references": ["C3", "C4"], "value": "100n", "package": "0402", "lcsc": "C1525", "side": "top", "category": "Basic"}
+  ],
+  "customer_fitted": ["M1: previously ordered FireFLY castellated module", "CR2032 cell: insert after assembly"],
+  "note": "JLC listing eligibility is not a completed quote or reserved inventory. Sensor makes this a Standard PCBA build."
+}

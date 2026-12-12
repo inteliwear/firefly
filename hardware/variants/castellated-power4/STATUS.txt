@@ -1,0 +1,39 @@
+FireFLY P4 — DESIGN DRAFT, NOT FOR FABRICATION
+Updated 2026-10-19
+
+Selected circuit:
+USB VBUS -> SL73AL40SA 4 V LDO -> KY6801 Q1A body diode -> VCC (VSYS).
+BAT+ -> KY6801 Q1B controlled battery switch -> VCC.
+Q1B gate and a 10k discharge resistor are connected to USB_4V.
+VCC is variable and may approach 4 V; it is not a regulated 3.3 V rail.
+
+Three capacitors: 1uF input, 4.7uF regulator output, 1uF VCC bypass.
+The 10k resistor and 4.7uF capacitor give a nominal 47ms discharge time
+constant; actual handover depends on the LDO, input capacitor and load.
+No hardware validation has been performed.
+
+The board remains 10 x 10mm overall, 0.8mm thick, two copper layers,
+with top-only components and the shortened bare USB tongue.
+The existing BOOT switch is retained. No smaller switch was selected.
+Original GPIO assignments are retained; no production Arduino variant changed.
+
+Validation:
+- Native KiCad schematic ERC: 0 violations.
+- All 81 numbered PCB pads match the schematic nets (NC aliases normalized).
+- Independent maximum package/lead-envelope audit: >=0.2mm component gap.
+- Castellated-drill-to-package envelope check: >=0.1mm.
+- These geometric checks do not include assembly placement error or JLC approval.
+- PCB is NOT fully routed: 47 unconnected items.
+- Native DRC still reports 12 courtyard overlaps, 1 PTH inside a courtyard,
+  7 dangling tracks and 1 dangling via. See reports/castellated-power4/drc.json.
+  Standard land-pattern courtyards remain; their warnings were not suppressed.
+- Routing experiments produced shorts/clearance errors and were not promoted
+  to this board. This file retains the checked placement with partial USB fanout.
+
+The ordered castellated board and all 56 checksummed manufacturing files
+remain unchanged. No new Gerbers, BOM/CPL release or replacement upload exists.
+
+Parts: U2 C53207067, Q1 C3029283, R4 C25744,
+C1/C3 C52923, C4 C23733. U2 and Q1 are Extended, not Basic.
+SL73AL40SA stock observed: 40; insufficient for 100 boards. Recheck availability.
+See reports/power-review-2026-10-18/KY6801-review.txt for sources and limitations.

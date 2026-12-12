@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FireFLY · Board simulator</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="brand" href="#">Fire<span>FLY</span><small>LAB</small></a><span class="version">CH32X035F8U6 / 10 × 10 mm</span><a href="README.txt" download>Simulation notes ↗</a></header>
+<main>
+ <div class="intro"><div><p class="eyebrow">A LITTLE BOARD. A RESIDENT RUNTIME.</p><h1>Plug in. Make it yours.</h1><p>Run a real sketch, drop in a UF2, and see what survives a pulled cable.</p></div><span id="status" role="status">Starting simulator…</span></div>
+ <div class="workspace">
+ <section class="board-panel" aria-label="Board and power controls">
+  <div class="panel-title"><h2>Your FireFLY</h2><span id="power-label">USB · 5 V</span></div>
+  <div class="board-stage"><div class="board-wrap"><img src="board.png" alt="Actual FireFLY castellated PCB render, with two LEDs, CH32X035 and USB tongue"><span class="led left" id="led0"></span><span class="led right" id="led1"></span></div><div class="cable" id="cable">USB</div></div>
+  <div class="control-row"><label class="switch"><input type="checkbox" id="usb" checked><span>USB connected</span></label><label class="switch"><input type="checkbox" id="suspend"><span>Host asleep</span></label></div>
+  <div class="battery-row"><label for="battery">Battery <output id="battery-value">3.0 V</output></label><input id="battery" type="range" min="2" max="3.3" step="0.1" value="3"></div>
+  <div class="pins"><p class="eyebrow">CASTELLATED PADS · ACTUAL PIN MAPPING</p><div id="pins"></div><button id="touch" type="button" aria-pressed="false">Touch electrode · PB1</button></div>
+  <div class="power-note" id="sleep-note">USB stays mounted while your sketch runs.</div>
+  <p class="fine">Functional simulation. USB electrical behavior, LED timing and battery current require measurements on the PCB. TOUCH is a raw digital input here.</p>
+ </section>
+ <section class="firmware-panel" aria-label="Firmware and USB disk">
+  <div class="panel-title"><h2>Resident USB drive</h2><span id="drive-state">FIREFLY mounted</span></div>
+  <div class="drive" id="drive"><div class="drive-icon">↳</div><div><strong>FIREFLY</strong><p>UF2 update drive · USB Serial alongside</p></div><span class="indicator" id="drive-indicator"></span></div>
+  <div class="files"><span>INFO_UF2.TXT <small>Board identity</small></span><span>INDEX.HTM <small>Board guide</small></span><span>README.TXT <small>Update instructions</small></span></div>
+  <div class="dropzone" id="dropzone"><strong>Drop a Runtime .uf2 here</strong><p>Your application pauses for flashing. The runtime stays.</p><label class="button secondary" for="upload">Choose UF2<input id="upload" type="file" accept=".uf2"></label><button id="demo" class="button" type="button">Load demo sketch</button></div>
+  <div class="update-progress"><div><span id="update-label">Waiting for firmware</span><span id="update-count">0 / 0 blocks</span></div><progress id="progress" max="1" value="0" aria-label="Firmware upload progress"></progress></div>
+  <div class="actions"><button id="interrupt" disabled>Interrupt upload</button><button id="reset">Reset board</button><button id="disk">Download disk image</button><a href="demo.uf2" download>Demo UF2 ↓</a><a href="FACTORY.UF2" download>Factory boot command ↓</a></div>
+  <details class="editor" open><summary>Sketch · compiled RISC-V code</summary><textarea id="source" aria-label="Sketch source" spellcheck="false"></textarea><div class="editor-actions"><button id="compile" class="button secondary">Compile &amp; run</button><span id="compile-note">Local compiler available through serve.py.</span></div></details>
+ </section>
+ </div>
+ <section class="console-panel"><div class="panel-title"><h2>Runtime console</h2><div><button id="hang">Test app hang</button><button id="clear">Clear</button></div></div><pre id="console" aria-live="polite"></pre><form id="serial-form"><label for="serial">USB Serial</label><input id="serial" placeholder="Send text to the running sketch" autocomplete="off"><button type="submit">Send ↵</button></form></section>
+ <footer><span>24 KiB resident · 37.75 KiB application · 6 KiB application data</span><span>Shared C update engine + RV32IM interpreter · development build</span></footer>
+</main><script type="module" src="app.js"></script></body></html>
